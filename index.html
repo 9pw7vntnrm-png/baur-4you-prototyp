@@ -1,0 +1,577 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BAUR App – Für Sabine</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* 01 – GRUNDEINSTELLUNGEN */
+* { box-sizing: border-box; }
+html, body, body *, button, input, select, textarea { font-family: "Montserrat", Arial, sans-serif !important; }
+body { margin: 0; background: #e7e7e7; color: #151515; }
+.app { max-width: 430px; margin: auto; background: #f7f7f7; min-height: 100vh; padding-bottom: 92px; }
+.hidden { display: none !important; }
+
+/* 02 – STATUSLEISTE UND HEADER */
+.status, .header, .sect-head { display:flex; align-items:center; justify-content:space-between; }
+.status { height:42px; padding:10px 22px; font-weight:700; }
+.status-icons { display:flex; align-items:center; gap:6px; overflow:hidden; }
+.status-icons img { width:20px; height:16px; object-fit:contain; border:0; outline:0; background:transparent; }
+.header { height:73px; padding:0 20px 0 30px; border-bottom:1px solid #ddd; }
+.logo { height:42px; display:flex; align-items:center; }
+.shop-logo { display:block; width:auto; height:auto; max-width:145px; max-height:42px; }
+.top-actions { display:flex; align-items:center; gap:12px; }
+.icon-btn { width:36px; height:36px; display:grid; place-items:center; border:0; background:none; position:relative; overflow:visible; cursor:pointer; }
+.ui-icon { width:24px; height:24px; transform:scale(1.10); clip-path:inset(8%); object-fit:contain; background:transparent; border:0; outline:0; box-shadow:none; pointer-events:none; }
+.badge { position:absolute; top:-3px; right:-4px; width:12px; height:12px; min-width:12px; padding:0; font-size:0; border-radius:50%; background:#f9bf20; z-index:5; }
+
+/* 03 – STARTSEITEN-SWITCH */
+.switch { display:flex; margin:13px 15px; background:#ebebeb; border-radius:12px; padding:4px; }
+.switch button { flex:1; border:0; border-radius:9px; background:transparent; padding:11px; font-weight:700; cursor:pointer; }
+.switch .active { background:#27272b; color:#fff; }
+
+/* 04 – SEITEN UND ÜBERSCHRIFTEN */
+.page { padding:8px 15px 24px; }
+.section { margin-bottom:27px; }
+h1 { font-size:23px; }
+h2 { font-size:17px; margin:0; }
+.sect-head { gap:8px; margin-bottom:12px; }
+.sect-head h1, .sect-head h2 { flex:1; }
+
+/* 05 – PRODUKTKARTEN */
+.recent, .brand-grid, .links { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+.recent { grid-auto-rows:250px; }
+.card { flex:0 0 182px; height:340px; border:1px solid #ddd; border-radius:10px; overflow:hidden; background:#fff; position:relative; padding-bottom:10px; }
+.recent .card { width:100%; height:270px; min-height:270px; max-height:270px; }
+.art { height:215px; overflow:hidden; background:#f1f1f1; display:grid; place-items:center; }
+.recent .card .art { height:200px; min-height:200px; max-height:200px; }
+.art img, .campaign .pic img, .context > img { width:100%; height:100%; object-fit:cover; object-position:center; display:block; transform:scale(1.08); transform-origin:center; }
+.card b, .brand, .old, .price { display:block; padding:5px 9px 0; font-size:12px; }
+.brand, .old { color:#777; font-size:11px; }
+.price { color:#c70036; font-size:14px; font-weight:bold; }
+
+/* 06 – MERKZETTEL-HERZEN */
+.heart { position:absolute; top:8px; right:8px; width:36px; height:36px; padding:6px; border:0; border-radius:50%; background:rgba(255,255,255,.76); backdrop-filter:blur(2px); box-shadow:0 1px 4px #0002; overflow:hidden; display:grid; place-items:center; cursor:pointer; }
+.heart-icon { width:24px; height:24px; object-fit:contain; border:0; outline:0; background:transparent; pointer-events:none; }
+.heart.saved { color:#d13459; background:rgba(255,239,185,.88); }
+
+/* 07 – HORIZONTALES SCROLLEN OHNE SCROLLBALKEN UND PFEILE */
+.strip, .classic-vouchers { display:flex; overflow-x:auto; overflow-y:hidden; scrollbar-width:none; -ms-overflow-style:none; -webkit-overflow-scrolling:touch; touch-action:auto; cursor:grab; }
+.strip::-webkit-scrollbar, .classic-vouchers::-webkit-scrollbar { display:none; }
+/* Milchiger Verlauf nur auf den Karten, nicht auf dem Hintergrund. */
+.scroll-card-fade {
+    position:absolute;
+    inset:0;
+    overflow:hidden;
+    border-radius:inherit;
+    pointer-events:none;
+    z-index:2;
+}
+.scroll-card-fade::before, .scroll-card-fade::after {
+    content:"";
+    position:absolute;
+    top:0;
+    bottom:0;
+    width:var(--fade-width,18px);
+    pointer-events:none;
+}
+.scroll-card-fade::before {
+    left:var(--left-fade-offset,0px);
+    opacity:var(--left-fade-visible,0);
+    background:linear-gradient(to right,rgba(255,255,255,.42),rgba(255,255,255,0));
+}
+.scroll-card-fade::after {
+    left:var(--right-fade-offset,0px);
+    opacity:var(--right-fade-visible,0);
+    background:linear-gradient(to left,rgba(255,255,255,.42),rgba(255,255,255,0));
+}
+.strip { gap:10px; padding-bottom:10px; scroll-snap-type:x proximity; }
+.strip .card { flex-shrink:0; scroll-snap-align:start; height:350px; min-height:350px; max-height:350px; }
+.strip .card .art { height:220px; min-height:220px; max-height:220px; }
+.slider-wrap { position:relative; overflow:hidden; }
+.is-dragging, .is-dragging * { cursor:grabbing !important; user-select:none; -webkit-user-select:none; }
+.strip.is-dragging { scroll-snap-type:none; }
+.strip img, .classic-vouchers img { -webkit-user-drag:none; }
+
+/* 08 – PASST ZU DEINEM PRODUKT */
+.order { background:#eeeae3; border-radius:13px; padding:13px; }
+.order-lead { display:flex; gap:12px; align-items:center; margin-bottom:12px; }
+.order-lead .art { width:96px; height:88px; flex:none; border-radius:9px; }
+.order-lead b { display:block; margin-top:4px; }
+.order-sub { display:block; margin-top:5px; color:#555; line-height:1.3; }
+.label { background:#ffefb9; border-radius:5px; font-size:10px; padding:4px 7px; }
+
+/* 09 – FÜR DICH AUSGEWÄHLT: BREITE KAMPAGNEN UNTEREINANDER */
+.occasions { display:grid; grid-template-columns:minmax(0,1fr); gap:16px; }
+.campaign { width:100%; min-width:0; display:block; height:auto; border:0; background:transparent; padding:0; text-align:left; cursor:pointer; }
+.campaign .pic { width:100%; aspect-ratio:3 / 2; overflow:hidden; background:#f1f1f1; border-radius:4px; border-top:3px solid #f9bf20; }
+.campaign b { display:block; color:#151515; font-size:16px; font-weight:600; margin:0; padding:6px 0 0; line-height:1.25; }
+.campaign b::after { content:" ›"; margin-left:3px; font-weight:400; }
+
+/* 10 – LIEBLINGSMARKEN */
+.brand-grid button, .links button { border:1px solid #ddd; border-radius:11px; background:#fff; padding:18px 8px; min-height:90px; font-weight:bold; cursor:pointer; }
+.brand-grid button { height:92px; min-height:92px; max-height:92px; }
+.brand-grid small { display:block; color:#777; margin-top:8px; }
+
+/* 11 – FÜR DICH AUSGEWÄHLT */
+.section:has(.context) { background:#eaf4f8; border-radius:13px; padding:13px; margin-left:0; margin-right:0; }
+.section:has(.context) .sect-head { margin-bottom:10px; }
+.context { width:100%; height:112px; min-height:112px; max-height:112px; border:1px solid #d6e7ef; border-radius:11px; background:rgba(255,255,255,.72); padding:0; overflow:hidden; position:relative; text-align:left; margin-bottom:9px; cursor:pointer; }
+.context:last-child { margin-bottom:0; }
+.context img { filter:brightness(.72); }
+.context .copy { position:absolute; inset:auto 12px 10px; color:#fff; text-shadow:0 1px 3px #000; }
+.context small { display:block; margin-top:5px; }
+
+/* 12 – APP-FUNKTIONEN */
+.links button { height:96px; min-height:96px; max-height:96px; }
+.app-link { display:flex; align-items:center; gap:10px; overflow:hidden; }
+.links .ui-icon { width:26px; height:26px; }
+
+/* 13 – UNTERE NAVIGATION */
+.nav { position:fixed; z-index:5; bottom:0; left:50%; transform:translateX(-50%); max-width:430px; width:100%; height:77px; background:#fafafaf2; border:1px solid #ddd; border-radius:38px 38px 0 0; display:flex; justify-content:space-around; }
+.nav button { display:flex; flex-direction:column; align-items:center; justify-content:center; height:68px; min-width:70px; border:0; outline:0; background:transparent; box-shadow:none; font-size:10px; font-weight:500; cursor:pointer; }
+.nav-asset { display:block; width:27px; height:27px; margin:4px auto 3px; transform:scale(1.08); clip-path:inset(7%); object-fit:contain; border:0; outline:0; background:transparent; box-shadow:none; pointer-events:none; }
+
+/* 14 – MODAL / DETAILANSICHT */
+.overlay { display:none; position:fixed; inset:0; background:#0008; z-index:10; align-items:flex-end; justify-content:center; }
+.overlay.open { display:flex; }
+.modal { width:min(430px,100%); max-height:85vh; overflow:auto; background:#fff; border-radius:24px 24px 0 0; padding:22px; }
+.modal-head { position:sticky; top:-22px; background:#fff; display:flex; justify-content:space-between; align-items:center; }
+.close { cursor:pointer; border:0; border-radius:50%; background:#eee; width:44px; height:44px; font-size:24px; }
+.primary { background:#f9bf20; border:0; border-radius:24px; padding:13px; width:100%; margin-top:16px; cursor:pointer; }
+.missing { padding:12px; font-size:11px; color:#777; text-align:center; }
+
+/* 15 – GUTSCHEINE: GEMEINSAMER TICKET-SLIDER OBERHALB DES SWITCHES */
+.classic-vouchers { gap:12px; margin:9px 0 0; padding:6px 15px 9px; scroll-padding-inline:15px; scroll-snap-type:x proximity; }
+.classic-vouchers.is-dragging { scroll-snap-type:none; }
+.voucher { position:relative; flex:0 0 min(260px, calc(100% - 22px)); min-width:0; min-height:112px; display:flex; align-items:stretch; background:#fff; border:1px solid #e0e0e0; border-radius:11px; box-shadow:0 2px 6px #0002; text-align:left; scroll-snap-align:start; cursor:grab; }
+.voucher::before, .voucher::after { content:""; position:absolute; z-index:3; left:66px; width:16px; height:16px; border-radius:50%; background:#f7f7f7; pointer-events:none; }
+.voucher::before { top:-9px; box-shadow:0 2px 2px #0002; }
+.voucher::after { bottom:-9px; box-shadow:0 -2px 2px #0002; }
+.voucher-stub { flex:0 0 74px; align-self:stretch; display:grid; place-items:center; border-right:1px dashed #a3a3a3; margin:9px 0; }
+.voucher-disc { width:56px; height:56px; border-radius:50%; background:linear-gradient(145deg,#ffd400,#ffba00); color:#161616; display:flex; align-items:center; justify-content:center; flex-direction:column; text-align:center; font-size:17px; font-weight:700; line-height:1.04; }
+.voucher-disc.shipping { font-size:16px; }
+.voucher-disc.shipping span { font-size:11px; }
+.voucher-copy { flex:1; min-width:0; padding:7px 10px; display:flex; flex-direction:column; align-items:flex-start; }
+.voucher-copy b { display:block; font-size:13px; line-height:1.18; }
+.voucher-copy small { display:block; margin:3px 0 5px; color:#555; font-size:11px; line-height:1.2; }
+.voucher-activate { border:0; border-radius:8px; background:#ffc000; padding:5px 10px; font-size:12px; color:#151515; margin-top:auto; cursor:pointer; }
+.voucher-activate:hover { background:#ffb900; }
+
+/* 16 – KLASSISCHE STARTSEITE */
+.classic-hero { min-height:230px; border-radius:13px; background:linear-gradient(120deg,#1c1c1c,#755a43); color:white; padding:34px 22px; display:flex; flex-direction:column; justify-content:flex-end; }
+.classic-hero span { font-size:15px; }
+.classic-hero strong { font-size:28px; margin:5px 0 15px; }
+.classic-hero button { width:max-content; border:0; border-radius:20px; padding:10px 15px; background:#f9bf20; font-weight:bold; cursor:pointer; }
+.classic-title { margin:22px 0 12px; }
+.classic-cats { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+.classic-cats button { height:90px; border:1px solid #ddd; border-radius:12px; background:white; font-weight:bold; cursor:pointer; }
+.classic-benefits { margin-top:18px; padding:18px; border-radius:12px; background:#fff; }
+.classic-benefits span { display:block; color:#666; margin:5px 0 12px; }
+.classic-benefits div { display:flex; gap:7px; flex-wrap:wrap; }
+.classic-benefits small { background:#f4f1e9; border-radius:12px; padding:7px 9px; }
+</style>
+</head>
+
+<body>
+<main class="app">
+    <!-- STATUSLEISTE -->
+    <div class="status">
+        <span>08:30</span>
+        <span class="status-icons">
+            <img src="Images_Prototyp/wiFiSignalLight3Bars.pdf.png" alt="WLAN">
+            <img src="Images_Prototyp/networkSignalLight3Bars.pdf.png" alt="Signal">
+            <img src="Images_Prototyp/batteryLightNormal100.pdf.png" alt="Batterie">
+        </span>
+    </div>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="logo">
+            <img class="shop-logo" src="Images_Prototyp/BAUR_Logo.png" alt="BAUR">
+        </div>
+        <div class="top-actions">
+            <button class="icon-btn" onclick="detail('Benachrichtigungen')" aria-label="Benachrichtigungen">
+                <img class="ui-icon" src="Images_Prototyp/iconAppSpecificNotifications.pdf.png" alt="">
+                <span class="badge" aria-label="Neue Benachrichtigung"></span>
+            </button>
+            <button class="icon-btn" onclick="detail('Suche')" aria-label="Suche">
+                <img class="ui-icon" src="Images_Prototyp/iconActionsSearch.pdf.png" alt="">
+            </button>
+        </div>
+    </header>
+
+    <!-- GUTSCHEINE: AUF BEIDEN STARTSEITEN SICHTBAR -->
+    <section class="classic-vouchers" tabindex="0" aria-label="Gutscheine">
+        <article class="voucher">
+            <div class="voucher-stub">
+                <span class="voucher-disc">120€</span>
+            </div>
+            <div class="voucher-copy">
+                <b>120€ für Wohnen bei Ratenkauf</b>
+                <small>Achtung! Finanzieren kostet Geld und erfordert Bonität.</small>
+                <button class="voucher-activate" onclick="detail('120€ für Wohnen bei Ratenkauf')">Aktivieren</button>
+            </div>
+        </article>
+        <article class="voucher">
+            <div class="voucher-stub">
+                <span class="voucher-disc">20%</span>
+            </div>
+            <div class="voucher-copy">
+                <b>20% auf Tommy Hilfiger</b>
+                <small>Gültig bis 17.12.2026</small>
+                <button class="voucher-activate" onclick="detail('20% auf Tommy Hilfiger')">Aktivieren</button>
+            </div>
+        </article>
+        <article class="voucher">
+            <div class="voucher-stub">
+                <span class="voucher-disc shipping">Gratis <span>Versand</span></span>
+            </div>
+            <div class="voucher-copy">
+                <b>5,95€ Gutschein</b>
+                <small>Gültig bis 17.12.2026</small>
+                <button class="voucher-activate" onclick="detail('5,95€ Gutschein')">Aktivieren</button>
+            </div>
+        </article>
+    </section>
+
+    <!-- STARTSEITEN-SWITCH -->
+    <div class="switch">
+        <button id="tabClassic" onclick="switchPage(false)">Startseite</button>
+        <button id="tabPersonal" class="active" onclick="switchPage(true)">Für Sabine</button>
+    </div>
+
+    <!-- KLASSISCHE STARTSEITE -->
+    <div id="classic" class="page hidden">
+        <section class="classic-hero">
+            <span>Glanzvolle Momente</span>
+            <strong>zur Weihnachtszeit</strong>
+            <button onclick="detail('Aktionswelt')">Jetzt entdecken</button>
+        </section>
+        <h2 class="classic-title">Aktuelle Kategorien</h2>
+        <div class="classic-cats">
+            <button>Mode</button><button>Schuhe</button><button>Möbel</button><button>Technik</button>
+        </div>
+        <section class="classic-benefits">
+            <b>Dein Wunschzettel im Blick</b>
+            <span>Flexibel und sicher shoppen</span>
+            <div><small>30 Tage Rückgaberecht</small><small>Rechnung & Ratenzahlung</small></div>
+        </section>
+    </div>
+
+    <!-- PERSONALISIERTE STARTSEITE -->
+    <div id="personal" class="page">
+        <!-- BEGRÜSSUNG -->
+        <section class="section">
+            <div class="sect-head"><h1>Schön, dass du da bist!</h1></div>
+        </section>
+
+        <!-- SHOPPE HIER WEITER -->
+        <section class="section">
+            <div class="sect-head">
+                <h2>Shoppe hier weiter</h2>
+            </div>
+            <div class="recent">
+                <article class="card" onclick="detail('Lederjacke')">
+                    <div class="art"><img src="Images_Prototyp/Jacke.jpg" alt="Lederjacke"></div>
+                    <b>Lederjacke</b><span class="price">99,99 €</span>
+                </article>
+                <article class="card" onclick="detail('Bettwäsche')">
+                    <div class="art"><img src="Images_Prototyp/Bettwäsche.jpg" alt="Bettwäsche"></div>
+                    <b>Bettwäsche</b><span class="price">34,99 €</span>
+                </article>
+            </div>
+        </section>
+
+        <!-- PASST ZU DEINEM PRODUKT -->
+        <section class="section">
+            <div class="sect-head"><h2>Passt zu Deinem Produkt</h2></div>
+            <div class="order">
+                <div class="order-lead">
+                    <div class="art"><img src="Images_Prototyp/Ecksofa.jpg" alt="Ecksofa in Grau"></div>
+                    <div>
+                        <span class="label">Zuletzt gekauft</span><br>
+                        <b>Ecksofa in Grau</b>
+                        <small class="order-sub">Ergänzungen für dein Zuhause</small>
+                    </div>
+                </div>
+                <div class="slider-wrap">
+                    <div class="strip" id="matches" tabindex="0" aria-label="Passende Ergänzungsprodukte"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- LIEBLINGSMARKEN -->
+        <section class="section">
+            <div class="sect-head"><h2>Neues von Deinen Lieblingsmarken</h2></div>
+            <div class="brand-grid">
+                <button>adidas<small>Neuheiten ansehen ›</small></button>
+                <button>OTTO Home<small>Neuheiten ansehen ›</small></button>
+                <button>LeGer<small>Neuheiten ansehen ›</small></button>
+                <button>Home Affaire<small>Neuheiten ansehen ›</small></button>
+            </div>
+        </section>
+
+        <!-- FÜR DICH AUSGEWÄHLT: KAMPAGNEN -->
+        <section class="section">
+            <div class="sect-head"><h2>Für Dich ausgewählt</h2></div>
+            <div class="occasions">
+                <button class="campaign" onclick="detail('Bereit für den Frühling')">
+                    <div class="pic"><img src="Images_Prototyp/Kampagne Frühling.jpg" alt="Frühlingskampagne"></div>
+                    <b>Bereit für den Frühling</b>
+                </button>
+                <button class="campaign" onclick="detail('Ausgerüstet für jedes Wetter')">
+                    <div class="pic"><img src="Images_Prototyp/Kampagne Regen.jpeg" alt="Regenkampagne"></div>
+                    <b>Ausgerüstet für jedes Wetter</b>
+                </button>
+                <button class="campaign" onclick="detail('Homeoffice einrichten')">
+                    <div class="pic"><img src="Images_Prototyp/Kamapagne Homeoffice.jpg" alt="Homeoffice"></div>
+                    <b>Homeoffice einrichten</b>
+                </button>
+            </div>
+        </section>
+
+        <!-- EMPFEHLUNGEN -->
+        <section class="section">
+            <div class="sect-head">
+                <h2>Empfehlungen für Dich</h2>
+            </div>
+            <div class="slider-wrap">
+                <div class="strip" id="recommendations" tabindex="0" aria-label="Produktempfehlungen"></div>
+            </div>
+        </section>
+
+        <!-- BISHERIGER BLOCK FÜR DICH AUSGEWÄHLT – AUSGEBLENDET -->
+        <section class="section hidden">
+            <div class="sect-head"><h2>Für dich ausgewählt</h2></div>
+            <button class="context" onclick="detail('Wohlfühlen an kühlen Tagen')">
+                <img src="Images_Prototyp/Kamapgne Berge.jpg" alt="Berge">
+                <span class="copy"><b>Wohlfühlen an kühlen Tagen</b><small>Mode und Wohnideen für die Saison ›</small></span>
+            </button>
+            <button class="context" onclick="detail('Ideen für dein Zuhause')">
+                <img src="Images_Prototyp/Kampagne Wohnzimmer.jpg" alt="Wohnzimmer">
+                <span class="copy"><b>Ideen für dein Zuhause</b><small>Ausgewählte Wohntrends ›</small></span>
+            </button>
+        </section>
+
+        <!-- APP-FUNKTIONEN -->
+        <section class="section">
+            <div class="sect-head"><h2>Entdecke Deine App</h2></div>
+            <div class="links">
+                <button class="app-link" onclick="detail('Merkzettel')">
+                    <img class="ui-icon" src="Images_Prototyp/iconNavigationWishlist.pdf.png" alt="">Dein Merkzettel
+                </button>
+                <button class="app-link" onclick="detail('Service & Ratgeber')">
+                    <img class="ui-icon" src="Images_Prototyp/iconServiceServiceHelp.pdf.png" alt="">Service & Ratgeber
+                </button>
+            </div>
+        </section>
+    </div>
+</main>
+
+<!-- UNTERE NAVIGATION -->
+<nav class="nav">
+    <button onclick="switchPage(false)"><img class="nav-asset" src="Images_Prototyp/iconNavigationCatHome.pdf.png" alt="">Startseite</button>
+    <button><img class="nav-asset" src="Images_Prototyp/iconNavigationBurgerBurger.pdf.png" alt="">Sortiment</button>
+    <button><img class="nav-asset" src="Images_Prototyp/iconNavigationWishlist.pdf.png" alt="">Merkzettel</button>
+    <button><img class="nav-asset" src="Images_Prototyp/iconNavigationCheckout.pdf.png" alt="">Warenkorb</button>
+    <button><img class="nav-asset" src="Images_Prototyp/iconMapped.pdf.png" alt="">Mein Konto</button>
+</nav>
+
+<!-- DETAIL-MODAL -->
+<div class="overlay" id="overlay">
+    <div class="modal">
+        <div class="modal-head">
+            <h2 id="modalTitle"></h2>
+            <button id="modalClose" class="close" aria-label="Schließen">×</button>
+        </div>
+        <div id="modalBody"></div>
+    </div>
+</div>
+
+<script>
+/* 01 – PRODUKTDATEN */
+const products = [
+    ['Kissenhülle','Images_Prototyp/Sofakissen.jpg','24,99 €','HOME AFFAIRE','UVP 39,99 €'],
+    ['Stehleuchte','Images_Prototyp/Stehlampe.jpg','119,99 €','OTTO home','UVP 159,99 €'],
+    ['Teppich','Images_Prototyp/Teppich.jpg','89,99 €','my home','UVP 129,99 €'],
+    ['Beistelltisch','Images_Prototyp/Couchtisch.jpg','79,99 €','andas','UVP 99,99 €']
+];
+const recs = [
+    ['Laptop','Images_Prototyp/Laptop.jpg','799,99 €','Lenovo','UVP 999,99 €'],
+    ['Sofa','Images_Prototyp/Sofa.jpg','489,99 €','OTTO home','UVP 929,00 €'],
+    ['T-Shirt','Images_Prototyp/T-Shirt.jpg','19,99 €','s.Oliver','UVP 29,99 €'],
+    ['Sneaker','Images_Prototyp/Sneaker.jpg','79,99 €','adidas','UVP 109,99 €']
+];
+
+/* 02 – MERKZETTEL SPEICHERN */
+let saved = [];
+try { saved = JSON.parse(localStorage.getItem('saved') || '[]'); } catch (e) {}
+
+/* 03 – PRODUKTKARTEN ERSTELLEN */
+function cards(items) {
+    return items.map(([n, img, p, b, o]) => `
+        <article class="card">
+            <div class="art" onclick="detail('${n}')">
+                <img src="${img}" alt="${n}" onerror="this.parentElement.innerHTML='<span class=missing>Bild fehlt:<br>${img}</span>'">
+            </div>
+            <button class="heart ${saved.includes(n) ? 'saved' : ''}" onclick="event.stopPropagation();save('${n}')" aria-label="Merkzettel: ${n}">
+                <img class="heart-icon" src="Images_Prototyp/iconNavigationWishlist.pdf.png" alt="">
+            </button>
+            <span class="brand">${b}</span>
+            <b>${n}</b>
+            <span class="old">${o}</span>
+            <span class="price">ab ${p}</span>
+        </article>`).join('');
+}
+function render() {
+    document.getElementById('matches').innerHTML = cards(products);
+    document.getElementById('recommendations').innerHTML = cards(recs);
+    requestAnimationFrame(updateAllScrollFades);
+}
+
+/* 04 – SEITENWECHSEL */
+function switchPage(p) {
+    document.getElementById('personal').classList.toggle('hidden', !p);
+    document.getElementById('classic').classList.toggle('hidden', p);
+    document.getElementById('tabPersonal').classList.toggle('active', p);
+    document.getElementById('tabClassic').classList.toggle('active', !p);
+    requestAnimationFrame(updateAllScrollFades);
+}
+
+/* 05 – DETAILANSICHTEN */
+function showModal(t, h) {
+    document.getElementById('modalTitle').textContent = t;
+    document.getElementById('modalBody').innerHTML = h;
+    document.getElementById('overlay').classList.add('open');
+}
+function closeModal() { document.getElementById('overlay').classList.remove('open'); }
+function detail(n) {
+    showModal(n, `<p>Interaktive Demo-Zielfläche für <b>${n}</b>.</p><button class="primary" onclick="closeModal()">Zurück</button>`);
+}
+
+/* 06 – PRODUKTE MERKEN */
+function save(n) {
+    saved = saved.includes(n) ? saved.filter(x => x !== n) : [...saved, n];
+    try { localStorage.setItem('saved', JSON.stringify(saved)); } catch (e) {}
+    render();
+}
+
+/* 07 – MODAL SCHLIESSEN */
+document.getElementById('modalClose').addEventListener('click', e => { e.stopPropagation(); closeModal(); });
+document.getElementById('overlay').addEventListener('click', e => { if (e.target === document.getElementById('overlay')) closeModal(); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
+
+/* 08 – DYNAMISCHER FADE AN DEN SCROLLRÄNDERN */
+const scrollContainers = document.querySelectorAll('.strip, .classic-vouchers');
+
+function updateScrollFade(container) {
+    const fadeWidth = 18;
+    const maxScroll = container.scrollWidth - container.clientWidth;
+    const hasOverflow = container.clientWidth > 0 && maxScroll > 2;
+    const canScrollLeft = hasOverflow && container.scrollLeft > 2;
+    const canScrollRight = hasOverflow && container.scrollLeft < maxScroll - 2;
+    const viewportLeft = container.getBoundingClientRect().left + container.clientLeft;
+    const viewportRight = viewportLeft + container.clientWidth;
+
+    container.querySelectorAll(':scope > .card, :scope > .voucher').forEach(card => {
+        let overlay = card.querySelector('.scroll-card-fade');
+        if (!overlay) {
+            overlay = document.createElement('span');
+            overlay.className = 'scroll-card-fade';
+            overlay.setAttribute('aria-hidden', 'true');
+            card.appendChild(overlay);
+        }
+
+        const bounds = card.getBoundingClientRect();
+        const cardOrigin = bounds.left + card.clientLeft;
+        const fadeOnLeft = canScrollLeft &&
+            bounds.right > viewportLeft &&
+            bounds.left < viewportLeft + fadeWidth;
+        const fadeOnRight = canScrollRight &&
+            bounds.left < viewportRight &&
+            bounds.right > viewportRight - fadeWidth;
+
+        overlay.style.setProperty('--fade-width', fadeWidth + 'px');
+        overlay.style.setProperty('--left-fade-offset', (viewportLeft - cardOrigin) + 'px');
+        overlay.style.setProperty('--right-fade-offset', (viewportRight - fadeWidth - cardOrigin) + 'px');
+        overlay.style.setProperty('--left-fade-visible', fadeOnLeft ? '1' : '0');
+        overlay.style.setProperty('--right-fade-visible', fadeOnRight ? '1' : '0');
+    });
+}
+
+function updateAllScrollFades() {
+    scrollContainers.forEach(updateScrollFade);
+}
+
+const fadeObserver = typeof ResizeObserver !== 'undefined'
+    ? new ResizeObserver(updateAllScrollFades)
+    : null;
+
+scrollContainers.forEach(container => {
+    container.addEventListener('scroll', () => updateScrollFade(container), { passive:true });
+    if (fadeObserver) fadeObserver.observe(container);
+});
+window.addEventListener('resize', updateAllScrollFades);
+
+/* 09 – HORIZONTALES SCROLLEN DURCH ZIEHEN */
+scrollContainers.forEach(container => {
+    let isDown = false;
+    let dragged = false;
+    let startX = 0;
+    let startScroll = 0;
+    let activePointer = null;
+
+    container.addEventListener('pointerdown', e => {
+        dragged = false;
+        if (e.pointerType !== 'mouse' || e.button !== 0) return;
+        if (container.scrollWidth <= container.clientWidth) return;
+        isDown = true;
+        activePointer = e.pointerId;
+        startX = e.clientX;
+        startScroll = container.scrollLeft;
+    });
+
+    window.addEventListener('pointermove', e => {
+        if (!isDown || e.pointerId !== activePointer) return;
+        const movement = e.clientX - startX;
+        if (!dragged && Math.abs(movement) < 6) return;
+        if (!dragged) {
+            dragged = true;
+            container.classList.add('is-dragging');
+            try { container.setPointerCapture(e.pointerId); } catch (error) {}
+        }
+        container.scrollLeft = startScroll - movement;
+        e.preventDefault();
+    }, { passive: false });
+
+    function stopDragging(e) {
+        if (!isDown) return;
+        if (e && e.pointerId !== undefined && e.pointerId !== activePointer) return;
+        isDown = false;
+        container.classList.remove('is-dragging');
+        if (container.hasPointerCapture(activePointer)) container.releasePointerCapture(activePointer);
+        activePointer = null;
+    }
+
+    window.addEventListener('pointerup', stopDragging);
+    window.addEventListener('pointercancel', stopDragging);
+    window.addEventListener('blur', stopDragging);
+    container.addEventListener('dragstart', e => { e.preventDefault(); });
+    container.addEventListener('click', e => {
+        if (dragged && e.detail !== 0) {
+            e.preventDefault();
+            e.stopImmediatePropagation();
+            dragged = false;
+        }
+    }, true);
+});
+
+/* 10 – INITIALISIERUNG */
+render();
+</script>
+</body>
+</html>
