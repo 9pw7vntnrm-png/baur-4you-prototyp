@@ -1,4 +1,4 @@
-# BAUR 4You-Page – Klickprototyp
+# BAUR 4You-Page – Klickprototyp (GitHub Pages)
 
 HTML-Klickprototyp für Kundentests im Prototyplab.
 
