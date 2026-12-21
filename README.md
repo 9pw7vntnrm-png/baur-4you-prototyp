@@ -6,3 +6,13 @@ HTML-Klickprototyp für Kundentests im Prototyplab.
 - `index.html` ist der Prototyp, die Bilder liegen in `Images_Prototyp/`.
 - Wenn du eine Datei änderst und speicherst („Commit changes“), ist die Änderung nach ca. 1–2 Minuten unter dem Link sichtbar.
 - Bildnamen müssen exakt so heißen wie im Code (inkl. Groß-/Kleinschreibung und Leerzeichen).
+
+## Startseite (Stand 21.12.2026, nach App-Screenshots)
+
+Der Bereich „Startseite“ ist nach Screenshots der BAUR-App aufgebaut. „Für Sabine“ ist unverändert.
+
+- **Klickpfade:** Glocke → Nachrichten · Lupe → Suche (letzte Suchen; Vorschläge für „Jacke“) · „Aktivieren“ → „Wähle deinen Vorteil“ → Gutschein „Aktiviert“ · Info-i → Hinweistext · 6 Kategorie-Kreise → Produktlisten · „Mode & Beauty“ (XMAS-Deals) → Liste · XMAS-Deals-Banner und „Günstig Geschenke kaufen“ → Weihnachtssale · Bruno Banani Strickpullover → Produktdetailseite · Tabs Sortiment, Merkzettel, Warenkorb, Mein Konto → erster Bildschirm.
+- Alle übrigen Klicks → Seite „Im Prototyp nicht verfügbar“.
+- Entfernt: „Persönliche Empfehlungen für dich“ und der PAYBACK-Coupon-Block (gehören künftig zur For-You-Seite).
+- **Platzhalter:** Viele Produkt- und Bannerbilder sind neutrale Flächen („Bild: …“) oder vorhandene Bilder aus `Images_Prototyp/`. Kundendaten in „Mein Konto“, Merkzettel und Suchverlauf sind Fantasiewerte.
+- Ein aktivierter Gutschein wird nicht gespeichert: Neu laden setzt ihn zurück.

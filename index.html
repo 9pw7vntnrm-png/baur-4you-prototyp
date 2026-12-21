@@ -173,6 +173,267 @@ h2 { font-size:17px; margin:0; }
 .classic-benefits span { display:block; color:#666; margin:5px 0 12px; }
 .classic-benefits div { display:flex; gap:7px; flex-wrap:wrap; }
 .classic-benefits small { background:#f4f1e9; border-radius:12px; padding:7px 9px; }
+
+/* ============================================================
+   17 – STARTSEITE NACH APP-SCREENSHOTS (Stand 21.12.2026)
+   ============================================================ */
+:root { --yellow:#ffc000; --yellow-soft:#f9d24a; --red:#c70036; --beige:#f3eee4; --line:#e3e3e3; --green:#2e9e48; }
+
+/* Glocke mit Zahl */
+.badge { width:17px; height:17px; min-width:17px; font-size:10px; font-weight:700; line-height:17px; text-align:center; color:#151515; top:-2px; right:-3px; }
+
+/* Schwebende untere Navigation */
+.nav { bottom:10px; width:calc(min(430px, 100%) - 20px); height:66px; border-radius:34px; background:rgba(250,248,244,.88); backdrop-filter:blur(14px); -webkit-backdrop-filter:blur(14px); border:1px solid rgba(0,0,0,.06); box-shadow:0 6px 22px rgba(0,0,0,.14); padding:0 6px; align-items:center; }
+.nav button { height:58px; min-width:0; flex:1; white-space:nowrap; border-radius:28px; position:relative; color:#151515; }
+.nav button.on { background:rgba(0,0,0,.055); font-weight:700; text-decoration:underline; text-underline-offset:2px; }
+.nav-asset { width:25px; height:25px; margin:2px auto 3px; }
+.nav-count { position:absolute; top:5px; left:calc(50% + 4px); width:15px; height:15px; border-radius:50%; background:var(--yellow); font-size:9px; font-weight:700; line-height:15px; text-align:center; text-decoration:none; }
+
+/* Gutscheine: Aktiviert-Zustand und kompakte Leiste */
+.voucher-disc.points { background:#1d3f9a; color:#fff; font-size:15px; }
+.voucher-disc.points span { font-size:9px; font-weight:600; }
+.voucher-activate.points { background:#1d3f9a; color:#fff; }
+.voucher-on { margin-top:auto; display:inline-flex; align-items:center; gap:5px; padding:4px 9px; border-radius:7px; background:#e6f5e9; color:#1f7a35; font-size:12px; font-weight:600; }
+.voucher-on::before, .check-dot { content:"✓"; display:inline-grid; place-items:center; width:15px; height:15px; border-radius:50%; background:var(--green); color:#fff; font-size:10px; font-weight:700; }
+.vouchers-mini { display:flex; gap:10px; overflow-x:auto; cursor:grab; scroll-snap-type:x proximity; scrollbar-width:none; padding:10px 12px 12px; }
+.vouchers-mini::-webkit-scrollbar { display:none; }
+.vmini { flex:0 0 250px; display:flex; align-items:center; gap:10px; background:#fff; border:1px solid var(--line); border-radius:11px; box-shadow:0 2px 6px #0001; padding:8px 10px; text-align:left; cursor:pointer; }
+.vmini .voucher-disc { width:42px; height:42px; font-size:13px; flex:none; }
+.vmini b { display:block; font-size:12px; }
+.vmini small { color:#666; font-size:10px; }
+.vmini .txt { flex:1; min-width:0; }
+.vmini .check-dot { width:22px; height:22px; font-size:13px; flex:none; }
+
+/* Startseite: Abschnitte */
+#classic { padding:4px 0 30px; }
+#classic .hs { margin:0 0 30px; }
+#classic .hs-title { font-size:19px; font-weight:600; margin:0 15px 14px; }
+.tap { cursor:pointer; }
+.more { display:flex; align-items:center; gap:6px; font-size:12px; margin-top:7px; cursor:pointer; background:none; border:0; padding:0; color:#151515; text-align:left; }
+.more::after { content:"›"; font-size:16px; line-height:1; }
+
+/* Placeholder-Bildflächen (keine Original-Bilder im öffentlichen Repo) */
+.ph { width:100%; height:100%; display:grid; place-items:center; text-align:center; background:linear-gradient(150deg,#f1eee8,#e3ddd2); color:#8a8173; font-size:11px; font-weight:600; letter-spacing:.02em; padding:8px; }
+.ph.dark { background:linear-gradient(150deg,#4b4540,#2b2724); color:#e9e2d8; }
+.ph.cool { background:linear-gradient(150deg,#eef0f2,#d7dbe0); color:#6d747c; }
+.ph.wine { background:linear-gradient(150deg,#6d2a3a,#3a1420); color:#f3d9de; }
+.ph.green { background:linear-gradient(150deg,#e3ebe3,#c9d6c8); color:#5d6f5c; }
+img.cover { width:100%; height:100%; object-fit:cover; display:block; }
+
+/* Hero mit Info-i */
+.hero { position:relative; height:220px; overflow:hidden; border-top:3px solid var(--yellow); background:linear-gradient(110deg,#5a1622 0%,#8e2433 55%,#3d0f18 100%); cursor:pointer; }
+.hero img { position:absolute; right:0; top:0; height:100%; width:55%; object-fit:cover; }
+.hero-disc { position:absolute; left:16px; top:28px; width:150px; height:150px; border-radius:50%; background:var(--yellow-soft); display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; color:#3a2a00; }
+.hero-disc small { font-size:12px; font-weight:600; }
+.hero-disc strong { font-size:44px; font-weight:500; line-height:1; margin:3px 0; }
+.hero-disc span { font-size:12px; font-weight:600; line-height:1.2; }
+.info-i { position:absolute; left:8px; top:7px; z-index:3; width:20px; height:20px; border-radius:50%; border:1.5px solid #fff; background:rgba(0,0,0,.25); color:#fff; font-size:12px; font-weight:700; line-height:16px; text-align:center; cursor:pointer; padding:0; font-family:Georgia,serif !important; }
+.info-i.right { left:auto; right:8px; }
+.tooltip { position:absolute; left:30px; right:12px; top:-8px; z-index:4; background:rgba(245,245,245,.96); color:#222; font-size:10.5px; line-height:1.35; border-radius:8px; padding:8px 10px; box-shadow:0 3px 12px #0003; display:none; }
+.tooltip.open { display:block; }
+.tip-wrap { position:relative; }
+
+/* Kategorie-Kreise */
+.circles { display:grid; grid-template-columns:repeat(3,1fr); gap:16px 10px; padding:0 12px; }
+.circle { border:0; background:none; padding:0; cursor:pointer; text-align:center; font-size:12px; color:#151515; }
+.circle .rnd { width:100%; aspect-ratio:1; border-radius:50%; overflow:hidden; border:1px solid var(--line); background:#fff; margin-bottom:6px; }
+
+/* Produktkarten (App-Stil) */
+.pstrip { display:flex; gap:8px; overflow-x:auto; scrollbar-width:none; padding:0 15px 4px; }
+.pstrip::-webkit-scrollbar { display:none; }
+.pc { position:relative; flex:0 0 140px; background:#fff; border:1px solid var(--line); border-radius:4px; overflow:hidden; cursor:pointer; text-align:left; font-size:11px; padding-bottom:9px; }
+.pgrid { display:grid; grid-template-columns:1fr 1fr; gap:8px; padding:0 10px; }
+.pgrid .pc { flex:none; }
+.pc .pimg { height:150px; overflow:hidden; background:#fff; }
+.pgrid .pc .pimg { height:200px; }
+.pc .pb { display:block; color:#777; font-size:10px; padding:8px 7px 1px; }
+.pc .pn { display:-webkit-box; -webkit-line-clamp:3; -webkit-box-orient:vertical; overflow:hidden; padding:0 7px; line-height:1.3; min-height:43px; }
+.pc .uvp { display:flex; align-items:center; gap:5px; padding:4px 7px 0; color:#555; font-size:9.5px; }
+.off { background:var(--red); color:#fff; font-size:9px; font-weight:600; padding:1px 4px; border-radius:2px; }
+.pc .pp { display:block; padding:1px 7px 0; color:var(--red); font-size:14px; font-weight:600; }
+.pc .pp.plain { color:#151515; }
+.pc .unit { display:block; padding:0 7px; color:#777; font-size:9px; }
+.dealtag { position:absolute; left:4px; top:4px; z-index:2; background:var(--red); color:#fff; font-size:8px; font-weight:700; line-height:1; padding:3px 4px; border-radius:2px; }
+.dealtag b { font-size:11px; margin-right:2px; }
+.pct { position:absolute; left:4px; top:4px; z-index:2; background:var(--red); color:#fff; font-size:9px; font-weight:600; padding:2px 5px; border-radius:2px; }
+.pheart { position:absolute; right:5px; top:5px; z-index:2; width:28px; height:28px; border-radius:50%; border:0; background:rgba(255,255,255,.85); font-size:17px; line-height:28px; cursor:pointer; padding:0; color:#151515; }
+.pheart.on { color:var(--red); }
+.swatches { display:flex; align-items:center; gap:5px; padding:6px 7px 0; font-size:9px; color:#555; }
+.swatches i { width:15px; height:15px; border-radius:50%; border:1px solid #ccc; display:inline-block; }
+
+/* XMAS-Deals */
+.xmas { background:#1e5a3b; padding:0 0 14px; }
+.xmas-banner { height:150px; display:grid; place-items:center; background:radial-gradient(circle at 80% 30%,#2f7b52,#1e5a3b 60%); cursor:pointer; }
+.xmas-disc { width:128px; height:128px; border-radius:50%; background:#b3123a; color:#fff; display:flex; flex-direction:column; align-items:center; justify-content:center; box-shadow:0 0 0 4px rgba(255,255,255,.15); }
+.xmas-disc span { font-size:24px; font-weight:400; letter-spacing:.04em; }
+.xmas-disc strong { font-size:28px; font-weight:800; line-height:1; }
+
+/* Listen-Buttons */
+.btnlist { display:grid; gap:10px; padding:0 12px; }
+.btnlist button { border:1px solid var(--line); background:#fff; padding:13px; font-size:13px; cursor:pointer; border-radius:2px; }
+
+/* Marken & Banner */
+.brandbox { margin:0 15px 20px; }
+.brandpic { position:relative; height:205px; overflow:hidden; border-top:3px solid var(--yellow); cursor:pointer; }
+.brandpic .wm { position:absolute; right:12px; bottom:10px; color:#fff; font-size:22px; letter-spacing:.06em; text-shadow:0 1px 6px #0007; font-weight:500; }
+.brandpic .wm.dark { color:#151515; text-shadow:none; font-weight:700; }
+.brandpic .tipp { position:absolute; left:0; bottom:0; background:#fff; padding:7px 10px; font-size:10px; }
+.finbar { margin:0 15px 20px; display:flex; align-items:center; gap:12px; background:#5c514b; color:#fff; padding:8px 12px; cursor:pointer; }
+.finbar .ico { width:42px; height:42px; flex:none; border-radius:50%; background:#fff; color:#5c514b; display:grid; place-items:center; font-size:20px; border:2px solid var(--yellow); }
+.finbar b { display:block; font-size:12px; line-height:1.25; }
+.finbar small { font-size:8.5px; opacity:.85; }
+
+/* Beige Module */
+.beige { background:var(--beige); padding:20px 0 22px; }
+.beige .hs-title { margin-top:0; }
+.tiles { display:grid; grid-template-columns:1fr 1fr; gap:14px 10px; padding:0 18px; }
+.tile { cursor:pointer; text-align:left; border:0; background:none; padding:0; color:#151515; }
+.tile .tpic { height:170px; overflow:hidden; border-top:3px solid var(--yellow); }
+.tile .more { margin-top:7px; }
+.bigtile { margin:16px 18px 0; }
+.bigtile .tpic { height:240px; }
+.logos { display:grid; grid-template-columns:repeat(3,1fr); gap:8px; padding:18px 12px 0; }
+.logos button { height:56px; border:1px solid #cfcfcf; background:#fff; font-size:13px; cursor:pointer; letter-spacing:.04em; }
+
+/* Weihnachten */
+.wsale { height:200px; display:grid; place-items:center; background:linear-gradient(160deg,#f4f4f4,#dfe3e8); border-top:3px solid var(--yellow); position:relative; overflow:hidden; cursor:pointer; }
+.wsale::after { content:""; position:absolute; right:-30px; top:30px; width:150px; height:150px; border-radius:50%; background:radial-gradient(circle at 35% 35%,#e0485f,#8e1022); opacity:.9; }
+.wsale .xmas-disc { width:150px; height:150px; position:relative; z-index:1; margin-right:60px; }
+.wsale .xmas-disc span { font-size:22px; line-height:1; }
+.wsale .xmas-disc strong { font-size:30px; }
+.returnbar { margin:0 15px; background:linear-gradient(180deg,#c4192f,#9d0f22); color:#fff; text-align:center; padding:22px 10px 14px; border-top:3px solid var(--yellow); }
+.returnbar b { display:block; font-size:21px; font-weight:500; letter-spacing:.04em; line-height:1.15; }
+.returnbar small { font-size:12px; font-weight:600; }
+
+/* Newsletter */
+.newsletter { margin:0 15px; display:flex; height:140px; border-top:3px solid var(--yellow); position:relative; cursor:pointer; }
+.newsletter .nl-copy { width:50%; background:#5c514b; color:#fff; padding:14px 12px; font-family:Georgia,serif !important; }
+.newsletter .nl-copy * { font-family:Georgia,serif !important; }
+.newsletter .nl-copy strong { display:block; font-size:30px; font-weight:400; color:#f9c64a; }
+.newsletter .nl-copy span { font-size:15px; line-height:1.15; display:block; font-style:italic; }
+.newsletter .nl-pic { width:50%; overflow:hidden; }
+
+/* Footer */
+.foot-links { display:grid; grid-template-columns:1fr 1fr; gap:14px; text-align:center; padding:6px 30px 24px; font-size:12px; }
+.foot-links button, .linkbtn { border:0; background:none; cursor:pointer; font-size:12px; color:#151515; padding:0; }
+.feedback { display:flex; gap:12px; align-items:center; margin:0 22px 22px; padding:14px; border-radius:10px; background:#fff; cursor:pointer; }
+.feedback .bubble { font-size:26px; }
+.feedback b { display:block; font-size:12px; font-weight:500; }
+.feedback small { color:#777; font-size:10px; }
+.cookie { text-align:center; font-size:10px; padding-bottom:10px; }
+
+/* Unterseiten (Screens) */
+.screen { background:#f7f7f7; min-height:calc(100vh - 42px); }
+.scr-head { position:sticky; top:0; z-index:4; height:58px; display:flex; align-items:center; gap:6px; padding:0 12px; background:#fff; border-bottom:1px solid #eee; }
+.scr-head h2 { flex:1; text-align:center; font-size:15px; font-weight:700; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.scr-head .spacer { width:36px; }
+.round { width:36px; height:36px; border-radius:50%; border:1px solid #e5e5e5; background:#fff; cursor:pointer; font-size:20px; line-height:1; display:grid; place-items:center; padding:0 0 2px; }
+.count-line { text-align:center; font-size:11px; color:#333; padding:2px 0 10px; }
+.filterbar { display:flex; align-items:center; gap:10px; margin:0 10px 10px; padding:10px 12px; background:#fff; font-size:12px; border:0; width:calc(100% - 20px); cursor:pointer; }
+.filterbar u { flex:1; text-align:left; }
+.filterbar small { color:#777; font-size:9px; }
+.filter-fab { position:fixed; z-index:6; bottom:90px; left:50%; transform:translateX(15%); background:var(--yellow-soft); border:0; border-radius:24px; padding:12px 18px; font-size:12px; box-shadow:0 3px 10px #0003; cursor:pointer; }
+.chip-on { display:inline-flex; align-items:center; gap:8px; border:1px solid #999; border-radius:16px; padding:4px 10px; font-size:10px; margin:0 12px 12px; background:#fff; }
+
+/* Platzhalter-Screen */
+.na { text-align:center; padding:70px 30px; color:#444; }
+.na .na-ico { width:64px; height:64px; border-radius:50%; background:#fff2c4; display:grid; place-items:center; margin:0 auto 16px; font-size:28px; }
+.na h3 { margin:0 0 8px; font-size:17px; }
+.na p { font-size:13px; line-height:1.45; color:#666; }
+.btn-yellow { display:block; width:100%; border:0; border-radius:3px; background:var(--yellow-soft); padding:13px; font-size:13px; cursor:pointer; }
+.btn-outline { display:block; width:100%; border:1px solid #888; border-radius:3px; background:#fff; padding:11px; font-size:13px; cursor:pointer; }
+
+/* Suche */
+.search-head { display:flex; align-items:center; gap:10px; padding:10px 12px; background:#fff; border-bottom:1px solid #eee; position:sticky; top:0; z-index:4; }
+.search-field { flex:1; display:flex; align-items:center; gap:8px; background:#f0f0f0; border-radius:20px; padding:0 12px; height:38px; }
+.search-field input { flex:1; border:0; background:none; font-size:15px; outline:none; min-width:0; }
+.search-field .clr { border:0; width:20px; height:20px; border-radius:50%; background:#222; color:#fff; font-size:12px; line-height:20px; cursor:pointer; padding:0; }
+.sec-label { font-size:10px; letter-spacing:.06em; color:#444; padding:22px 12px 8px; text-transform:uppercase; }
+.srow { display:flex; align-items:center; gap:12px; width:100%; padding:11px 12px; border:0; border-bottom:1px solid #e9e9e9; background:#fff; font-size:13px; text-align:left; cursor:pointer; color:#151515; }
+.srow .lbl { flex:1; }
+.srow .x, .srow .arr { color:#555; font-size:16px; }
+
+/* Sheets (Nachrichten, Vorteil) */
+.modal.sheet { padding:0; max-height:92vh; background:#f2f2f2; }
+.modal.sheet .modal-head { padding:16px 16px 12px; top:0; background:#fff; border-radius:24px 24px 0 0; }
+.modal.sheet .modal-head h2 { flex:1; text-align:center; font-size:15px; margin-left:44px; }
+.modal.sheet .close { background:none; width:36px; height:36px; font-size:26px; }
+.sheet-body { padding:16px; }
+.note-list { background:#fff; border-radius:12px; overflow:hidden; }
+.note-row { display:flex; align-items:center; gap:10px; width:100%; padding:16px 14px; border:0; border-bottom:1px solid #eee; background:#fff; font-size:13px; text-align:left; cursor:pointer; }
+.note-row:last-child { border-bottom:0; }
+.note-row .lbl { flex:1; }
+.dot { width:7px; height:7px; border-radius:50%; background:#f39200; }
+.adv-hint { display:flex; gap:8px; background:#fff4d2; border:1px solid #f1cf6b; border-radius:6px; padding:8px 10px; font-size:11px; margin-bottom:14px; }
+.adv-hint .ex { width:16px; height:16px; flex:none; border-radius:50%; background:#f39200; color:#fff; font-size:11px; font-weight:700; text-align:center; line-height:16px; }
+.adv { display:flex; align-items:center; gap:12px; width:100%; padding:12px; background:#fff; border:1px solid #e3e3e3; border-radius:6px; margin-bottom:10px; cursor:pointer; text-align:left; }
+.adv.sel { border:2px solid var(--yellow); }
+.adv .radio { width:20px; height:20px; flex:none; border-radius:50%; border:1.5px solid #888; display:grid; place-items:center; }
+.adv.sel .radio::after { content:""; width:12px; height:12px; border-radius:50%; background:#151515; }
+.adv .voucher-disc { width:48px; height:48px; font-size:15px; flex:none; }
+.adv b { display:block; font-size:12px; font-weight:600; }
+.adv small { display:block; font-size:10px; color:#666; }
+.adv .st { display:inline-block; margin-top:3px; font-size:8.5px; padding:1px 5px; border-radius:3px; background:#e6f5e9; color:#1f7a35; font-weight:600; }
+.adv .st.new { background:#e3effb; color:#1d5fa8; }
+.sheet-foot { text-align:center; font-size:9.5px; color:#666; margin-top:12px; }
+
+/* PDP */
+.pdp-img { height:360px; background:#fff; }
+.thumbs { display:flex; gap:8px; padding:10px 12px; background:#fff; overflow-x:auto; }
+.thumbs div { flex:0 0 48px; height:54px; border:1px solid #ddd; border-radius:4px; overflow:hidden; }
+.thumbs div.on { border:2px solid #151515; }
+.box { background:#fff; margin:10px 0; padding:14px 12px; }
+.box h3 { font-size:13px; margin:0 0 10px; font-weight:600; }
+.stars { color:#151515; letter-spacing:2px; }
+.sizes { display:flex; gap:8px; flex-wrap:wrap; }
+.sizes button { border:1px solid #bbb; background:#fff; border-radius:4px; padding:8px 8px; font-size:11px; cursor:pointer; }
+.sizes button.on { border:2px solid #151515; }
+.sizes button.na { color:#bbb; text-decoration:line-through; }
+.tipp-box { display:flex; align-items:center; gap:8px; margin-top:10px; padding:8px; border:1px solid #ddd; border-radius:6px; font-size:12px; }
+.tipp-box .t { background:#e6f5e9; color:#1f7a35; border-radius:10px; padding:2px 7px; font-size:9px; font-weight:700; }
+.bars div { display:flex; align-items:center; gap:8px; font-size:10px; margin-bottom:4px; }
+.bars span.bar { flex:1; height:8px; background:#eee; position:relative; }
+.bars span.bar i { position:absolute; left:0; top:0; bottom:0; background:#888; }
+.review { border-top:1px solid #eee; padding:12px 0; font-size:12px; }
+.review small { color:#777; font-size:10px; display:block; margin:3px 0 6px; }
+.buybar { position:sticky; bottom:84px; z-index:5; background:#fff; border-top:1px solid #e5e5e5; padding:8px 12px 10px; box-shadow:0 -3px 10px #0001; }
+.buybar .row1 { display:flex; gap:10px; align-items:center; font-size:10px; margin-bottom:8px; }
+.buybar .row1 .ph, .buybar .row1 img { width:38px; height:44px; }
+.buybar .row2 { display:flex; gap:8px; }
+.buybar .row2 .btn-yellow { flex:1; }
+.buybar .hbtn { width:46px; border:1px solid #888; background:#fff; border-radius:3px; font-size:20px; cursor:pointer; }
+.desc { font-size:12px; line-height:1.5; }
+.kv { display:grid; grid-template-columns:1fr 1fr; gap:8px; font-size:11px; background:#f5f5f5; padding:10px; }
+
+/* Tab-Screens */
+.assort { padding:0 10px; }
+.assort h3 { text-align:center; font-weight:500; font-size:16px; margin:12px 0 16px; }
+.assort .grid { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+.assort .grid button { background:#fff; border:1px solid #e8e8e8; padding:0 0 12px; cursor:pointer; font-size:13px; }
+.assort .grid .pic { height:104px; margin-bottom:10px; }
+.acct-hello { background:#fff; text-align:center; padding:24px 12px 22px; }
+.acct-hello h3 { font-weight:500; font-size:16px; margin:0 0 18px; }
+.acct-hello dl { display:grid; grid-template-columns:auto 1fr; gap:6px 14px; text-align:left; font-size:11px; margin:0; }
+.acct-hello dd { margin:0; }
+.ok-pill { display:inline-block; border:1px solid var(--green); color:#1f7a35; border-radius:10px; padding:0 6px; font-size:9px; margin-top:3px; }
+.menu { background:#fff; margin:0 10px; border-radius:8px; overflow:hidden; }
+.menu .srow { border-bottom:1px solid #eee; }
+.steps { display:flex; justify-content:space-between; margin:12px 30px 14px; position:relative; }
+.steps::before { content:""; position:absolute; left:0; right:0; top:5px; height:1px; background:#ccc; }
+.steps i { width:11px; height:11px; border-radius:50%; background:#ccc; position:relative; }
+.steps i.on { background:var(--yellow); }
+.cart-empty { background:#eee; text-align:center; padding:26px 12px 30px; font-size:13px; }
+.cart-empty .bag { font-size:40px; margin-bottom:10px; }
+.artnr { background:#fff; margin:16px 8px; border:1px solid #e3e3e3; border-radius:8px; padding:14px; font-size:11px; }
+.artnr .fld { display:flex; gap:8px; margin:8px 0; }
+.artnr input { flex:1; border:1px solid #999; padding:9px; font-size:12px; border-radius:3px; }
+.artnr button { width:38px; border:1px solid #999; border-radius:3px; background:#fff; cursor:pointer; }
+.wish { background:#fff; margin:12px 10px; padding:14px; display:flex; gap:12px; border-radius:6px; }
+.wish .wimg { width:84px; height:84px; flex:none; overflow:hidden; }
+.wish .wtxt { font-size:11px; line-height:1.35; flex:1; }
+.wish .sold { color:#c70036; margin-top:6px; }
+.wish .wprice { text-align:right; font-size:12px; margin-top:6px; }
+
 </style>
 </head>
 
@@ -188,55 +449,26 @@ h2 { font-size:17px; margin:0; }
         </span>
     </div>
 
+    <!-- STARTSEITEN-BEREICH (Header, Gutscheine, Switch, beide Startseiten) -->
+    <div id="homeScreen">
     <!-- HEADER -->
     <header class="header">
         <div class="logo">
             <img class="shop-logo" src="Images_Prototyp/BAUR_Logo.png" alt="BAUR">
         </div>
         <div class="top-actions">
-            <button class="icon-btn" onclick="detail('Benachrichtigungen')" aria-label="Benachrichtigungen">
+            <button class="icon-btn" onclick="openNotes()" aria-label="Benachrichtigungen">
                 <img class="ui-icon" src="Images_Prototyp/iconAppSpecificNotifications.pdf.png" alt="">
-                <span class="badge" aria-label="Neue Benachrichtigung"></span>
+                <span class="badge" aria-label="3 neue Benachrichtigungen">3</span>
             </button>
-            <button class="icon-btn" onclick="detail('Suche')" aria-label="Suche">
+            <button class="icon-btn" onclick="go('search')" aria-label="Suche">
                 <img class="ui-icon" src="Images_Prototyp/iconActionsSearch.pdf.png" alt="">
             </button>
         </div>
     </header>
 
-    <!-- GUTSCHEINE: AUF BEIDEN STARTSEITEN SICHTBAR -->
-    <section class="classic-vouchers" tabindex="0" aria-label="Gutscheine">
-        <article class="voucher">
-            <div class="voucher-stub">
-                <span class="voucher-disc">120€</span>
-            </div>
-            <div class="voucher-copy">
-                <b>120€ für Wohnen bei Ratenkauf</b>
-                <small>Achtung! Finanzieren kostet Geld und erfordert Bonität.</small>
-                <button class="voucher-activate" onclick="detail('120€ für Wohnen bei Ratenkauf')">Aktivieren</button>
-            </div>
-        </article>
-        <article class="voucher">
-            <div class="voucher-stub">
-                <span class="voucher-disc">20%</span>
-            </div>
-            <div class="voucher-copy">
-                <b>20% auf Tommy Hilfiger</b>
-                <small>Gültig bis 17.12.2026</small>
-                <button class="voucher-activate" onclick="detail('20% auf Tommy Hilfiger')">Aktivieren</button>
-            </div>
-        </article>
-        <article class="voucher">
-            <div class="voucher-stub">
-                <span class="voucher-disc shipping">Gratis <span>Versand</span></span>
-            </div>
-            <div class="voucher-copy">
-                <b>5,95€ Gutschein</b>
-                <small>Gültig bis 17.12.2026</small>
-                <button class="voucher-activate" onclick="detail('5,95€ Gutschein')">Aktivieren</button>
-            </div>
-        </article>
-    </section>
+    <!-- GUTSCHEINE: AUF BEIDEN STARTSEITEN SICHTBAR (Inhalte per JavaScript, siehe VOUCHERS) -->
+    <section class="classic-vouchers" id="voucherStrip" tabindex="0" aria-label="Gutscheine"></section>
 
     <!-- STARTSEITEN-SWITCH -->
     <div class="switch">
@@ -244,23 +476,170 @@ h2 { font-size:17px; margin:0; }
         <button id="tabPersonal" class="active" onclick="switchPage(true)">Für Sabine</button>
     </div>
 
-    <!-- KLASSISCHE STARTSEITE -->
+    <!-- KLASSISCHE STARTSEITE (nach App-Screenshots vom 21.12.2026) -->
     <div id="classic" class="page hidden">
-        <section class="classic-hero">
-            <span>Glanzvolle Momente</span>
-            <strong>zur Weihnachtszeit</strong>
-            <button onclick="detail('Aktionswelt')">Jetzt entdecken</button>
+
+        <!-- TOP GESTYLT FÜR DIE FEIERTAGE -->
+        <section class="hs">
+            <h2 class="hs-title">Top gestylt für die Feiertage</h2>
+            <div class="tip-wrap">
+                <button class="info-i" onclick="event.stopPropagation();toggleTip('tipHero')" aria-label="Info zur Aktion">i</button>
+                <div class="tooltip" id="tipHero">Der 25% Rabatt gilt bis 21.12.26 mehrmalig auf Pullover, Jacken &amp; Mäntel. Ausgenommen sind Artikel der Marken Cecil, Street One und mit DEALS gekennzeichnete Artikel. Nicht kombinierbar mit anderen Vorteilen. Keine Barauszahlung oder nachträgliche Verrechnung möglich.</div>
+                <div class="hero" onclick="go('list','bekleidung')">
+                    <img src="Images_Prototyp/Jacke.jpg" alt="Jacke">
+                    <div class="hero-disc"><small>Bis 21.12.2026</small><strong>25%</strong><span>auf Pullover,<br>Jacken &amp; Mäntel</span></div>
+                </div>
+            </div>
         </section>
-        <h2 class="classic-title">Aktuelle Kategorien</h2>
-        <div class="classic-cats">
-            <button>Mode</button><button>Schuhe</button><button>Möbel</button><button>Technik</button>
-        </div>
-        <section class="classic-benefits">
-            <b>Dein Wunschzettel im Blick</b>
-            <span>Flexibel und sicher shoppen</span>
-            <div><small>30 Tage Rückgaberecht</small><small>Rechnung & Ratenzahlung</small></div>
+
+        <!-- AKTUELLE KATEGORIEN -->
+        <section class="hs">
+            <h2 class="hs-title">Aktuelle Kategorien</h2>
+            <div class="circles">
+                <button class="circle" onclick="go('list','bekleidung')"><div class="rnd"><img class="cover" src="Images_Prototyp/Jacke.jpg" alt=""></div>Mode</button>
+                <button class="circle" onclick="go('list','damenschuhe')"><div class="rnd"><img class="cover" src="Images_Prototyp/Sneaker.jpg" alt="" style="object-fit:contain"></div>Schuhe</button>
+                <button class="circle" onclick="go('list','sofas')"><div class="rnd"><img class="cover" src="Images_Prototyp/Sofa.jpg" alt=""></div>Möbel</button>
+                <button class="circle" onclick="go('list','kueche')"><div class="rnd"><img class="cover" src="Images_Prototyp/Handtuchset.jpg" alt=""></div>Haushalt</button>
+                <button class="circle" onclick="go('list','smartphone')"><div class="rnd"><img class="cover" src="Images_Prototyp/Laptop.jpg" alt="" style="object-fit:contain"></div>Multimedia</button>
+                <button class="circle" onclick="go('list','bettwaesche')"><div class="rnd"><img class="cover" src="Images_Prototyp/Bettwäsche.jpg" alt=""></div>Heimtextilien</button>
+            </div>
+        </section>
+
+        <!-- ENTFERNT: "Persönliche Empfehlungen für dich" (wandert auf die For-You-Seite)
+             ENTFERNT: "Du vermisst deine PAYBACK Coupons?" (evtl. später auf die For-You-Seite) -->
+
+        <!-- SCHNÄPPCHEN ZUM FEST -->
+        <section class="hs">
+            <h2 class="hs-title">Schnäppchen zum Fest</h2>
+            <div class="xmas">
+                <div class="xmas-banner" onclick="go('list','weihnachtssale')">
+                    <div class="xmas-disc"><span>XMAS %</span><strong>DEALS</strong></div>
+                </div>
+                <div class="pstrip" id="xmasStrip"></div>
+            </div>
+        </section>
+
+        <!-- SHOPPE XMAS-DEALS NACH KATEGORIE -->
+        <section class="hs">
+            <h2 class="hs-title">Shoppe XMAS-Deals nach Kategorie</h2>
+            <div class="btnlist">
+                <button onclick="go('list','modebeauty')">Mode &amp; Beauty</button>
+                <button onclick="ph('XMAS-Deals: Technik')">Technik</button>
+                <button onclick="ph('XMAS-Deals: Sport')">Sport</button>
+                <button onclick="ph('XMAS-Deals: Spielwaren')">Spielwaren</button>
+                <button onclick="ph('XMAS-Deals: Wohnen')">Wohnen</button>
+                <button onclick="ph('Alle XMAS-Deals')">Alle XMAS-Deals</button>
+            </div>
+        </section>
+
+        <!-- MARKEN-HIGHLIGHTS -->
+        <section class="hs">
+            <h2 class="hs-title">Marken-Highlights</h2>
+            <div class="brandbox">
+                <div class="brandpic" onclick="ph('Mode von LAURA SCOTT')"><img class="cover" src="Images_Prototyp/Kampagne Frühling.jpg" alt=""><span class="wm">LAURA SCOTT</span></div>
+                <button class="more" onclick="ph('Mode von LAURA SCOTT')">Mode von LAURA SCOTT</button>
+            </div>
+            <div class="brandbox">
+                <div class="brandpic" onclick="ph('Möbel von OTTO home')"><img class="cover" src="Images_Prototyp/Kampagne Wohnzimmer.jpg" alt=""><span class="wm">OTTO home</span></div>
+                <button class="more" onclick="ph('Möbel von OTTO home')">Möbel von OTTO home</button>
+            </div>
+            <div class="finbar" onclick="ph('Finanzierung / Ratenkauf')">
+                <span class="ico">%</span>
+                <span><b>Alle Weihnachtswünsche erfüllen und in kleinen Raten zahlen</b><small>Achtung! Finanzieren kostet Geld und erfordert Bonität.</small></span>
+            </div>
+            <div class="brandbox">
+                <div class="brandpic" onclick="ph('Haushalts-Technik von Hanseatic')"><div class="ph cool">Bild: Haushaltsgeräte</div><span class="wm dark" style="top:12px;bottom:auto">hanseatic</span><span class="tipp"><b>TIPP:</b> Kostenlose Altgeräte-Mitnahme</span></div>
+                <button class="more" onclick="ph('Haushalts-Technik von Hanseatic')">Haushalts-Technik von Hanseatic</button>
+            </div>
+            <div class="brandbox">
+                <div class="brandpic" onclick="ph('Qualität genießen mit WMF')"><div class="ph dark">Bild: Raclette / Grill</div><span class="wm">WMF</span></div>
+                <button class="more" onclick="ph('Qualität genießen mit WMF')">Qualität genießen mit WMF</button>
+            </div>
+        </section>
+
+        <!-- FÜHLT SICH EINFACH GUT AN -->
+        <section class="hs beige">
+            <h2 class="hs-title">Fühlt sich einfach gut an</h2>
+            <div class="brandbox" style="margin-bottom:16px">
+                <div class="brandpic" onclick="ph('Mode & Wäsche von LASCANA')"><div class="ph wine" style="font-size:26px;font-family:Georgia,serif;font-weight:400">Xmas-Style.<br>Lieben Wir.</div><span class="wm" style="left:0;right:0;text-align:center">LASCANA</span></div>
+                <button class="more" onclick="ph('Mode & Wäsche von LASCANA')">Mode &amp; Wäsche von LASCANA</button>
+            </div>
+            <div class="pstrip" id="lascanaStrip"></div>
+            <div class="logos">
+                <button onclick="ph('Marke: LASCANA')">LASCANA</button>
+                <button onclick="ph('Marke: Home affaire')" style="font-family:Georgia,serif">Home affaire</button>
+                <button onclick="ph('Marke: TOM TAILOR')" style="font-size:11px;font-weight:700">TOM TAILOR</button>
+                <button onclick="ph('Marke: Apple')" style="font-size:10px">Apple<br>Autorisierter Händler</button>
+                <button onclick="ph('Marke: hanseatic')" style="font-style:italic;font-weight:700">hanseatic</button>
+                <button onclick="ph('Marke: Rieker')" style="font-weight:700">rieker</button>
+            </div>
+        </section>
+
+        <!-- WARME WINTER-BASICS -->
+        <section class="hs beige">
+            <h2 class="hs-title">Warme Winter-Basics</h2>
+            <div class="tiles">
+                <button class="tile" onclick="ph('Wintermäntel')"><div class="tpic"><img class="cover" src="Images_Prototyp/Jacke.jpg" alt=""></div><span class="more">Wintermäntel</span></button>
+                <button class="tile" onclick="ph('Kleider')"><div class="tpic"><div class="ph wine">Bild: Kleid</div></div><span class="more">Kleider</span></button>
+                <button class="tile" onclick="ph('Winterschuhe')"><div class="tpic"><div class="ph">Bild: Winterschuhe</div></div><span class="more">Winterschuhe</span></button>
+                <button class="tile" onclick="ph('Schmuck & Uhren')"><div class="tpic"><div class="ph cool">Bild: Schmuck &amp; Uhren</div></div><span class="more">Schmuck &amp; Uhren</span></button>
+            </div>
+        </section>
+
+        <!-- WEIHNACHTEN STEHT VOR DER TÜR -->
+        <section class="hs">
+            <h2 class="hs-title">Weihnachten steht vor der Tür</h2>
+            <div class="brandbox">
+                <div class="wsale" onclick="go('list','weihnachtssale')"><div class="xmas-disc"><span>WEIH%<br>NACHTS</span><strong>SALE</strong></div></div>
+                <button class="more" onclick="go('list','weihnachtssale')">Günstig Geschenke kaufen</button>
+            </div>
+            <div class="brandbox">
+                <div class="brandpic" onclick="ph('Geschenkideen')"><div class="ph">Bild: Geschenkidee (Kaffeevollautomat)</div></div>
+                <button class="more" onclick="ph('Geschenkideen')">Geschenkideen</button>
+            </div>
+            <div class="returnbar"><b>VERLÄNGERTES<br>RÜCKGABERECHT</b><small>Retouren bis 15.01.2027 möglich</small></div>
+        </section>
+
+        <!-- GEMÜTLICHKEIT ZIEHT IN DEIN ZUHAUSE -->
+        <section class="hs beige">
+            <h2 class="hs-title">Gemütlichkeit zieht in dein Zuhause</h2>
+            <div class="tiles">
+                <button class="tile" onclick="ph('Esszimmer')"><div class="tpic"><div class="ph">Bild: Esszimmer</div></div><span class="more">Esszimmer</span></button>
+                <button class="tile" onclick="ph('Wohnzimmer')"><div class="tpic"><img class="cover" src="Images_Prototyp/Kampagne Wohnzimmer.jpg" alt=""></div><span class="more">Wohnzimmer</span></button>
+                <button class="tile" onclick="ph('Schlafzimmer')"><div class="tpic"><img class="cover" src="Images_Prototyp/Bettwäsche.jpg" alt=""></div><span class="more">Schlafzimmer</span></button>
+                <button class="tile" onclick="ph('Geschirr & Co')"><div class="tpic"><div class="ph cool">Bild: Geschirr</div></div><span class="more">Geschirr &amp; Co</span></button>
+            </div>
+            <div class="tile bigtile" onclick="ph('Winterbettwäsche')"><div class="tpic"><img class="cover" src="Images_Prototyp/Sofakissen.jpg" alt=""></div><span class="more">Winterbettwäsche</span></div>
+            <div class="pstrip" id="cozyStrip" style="margin-top:16px"></div>
+        </section>
+
+        <!-- NICHTS VERPASSEN & 20% RABATT SICHERN -->
+        <section class="hs">
+            <h2 class="hs-title">Nichts verpassen &amp; 20% Rabatt sichern</h2>
+            <div class="tip-wrap" style="margin:0 15px">
+                <button class="info-i right" onclick="event.stopPropagation();toggleTip('tipNews')" aria-label="Info zum Newsletter">i</button>
+                <div class="tooltip" id="tipNews" style="left:12px;right:34px">*Der 20% Rabatt ist einmalig, innerhalb 4 Wochen ab Erhalt pro Newsletter-Abonnent in Verbindung mit einem Einkauf auf baur.de für die Sortimente Mode, Schuhe und Möbel gültig. Ausgenommen sind Heimtextilien &amp; Bademäntel, Schmuck, Uhren, Beauty- &amp; Drogerieartikel, Lampen &amp; Leuchten, Matratzen, Lattenroste, Wohnaccessoires, Gartendekoration, Haushaltswaren, Elektroartikel, Multimedia, Baumarkt, Artikel der Marken Cecil, Hauck, Samsonite, Street One und travelite sowie mit DEALS gekennzeichnete Artikel. Nicht kombinierbar mit anderen Vorteilen. Keine Barauszahlung oder nachträgliche Verrechnung möglich.</div>
+                <div class="newsletter" style="margin:0" onclick="ph('Newsletter-Anmeldung')">
+                    <div class="nl-copy"><strong>20%</strong><span>für deine<br><b>NEWSLETTER</b><br>Anmeldung</span></div>
+                    <div class="nl-pic"><img class="cover" src="Images_Prototyp/Kamapagne Homeoffice.jpg" alt=""></div>
+                </div>
+            </div>
+            <button class="more" style="margin:8px 15px 0" onclick="ph('Newsletter-Anmeldung')">Zur Newsletter-Anmeldung</button>
+        </section>
+
+        <!-- FOOTER -->
+        <section>
+            <div class="foot-links">
+                <button onclick="ph('Impressum')">Impressum</button>
+                <button onclick="ph('Datenschutz')">Datenschutz</button>
+                <button onclick="ph('Vertrag widerrufen')">Vertrag widerrufen</button>
+                <button onclick="ph('AGB')">AGB</button>
+            </div>
+            <div class="feedback" onclick="ph('Feedback zur Startseite')"><span class="bubble">💬</span><span><b>Wie gefällt dir die Startseite?</b><small>Hilf uns, besser zu werden!</small></span></div>
+            <div class="cookie"><button class="linkbtn" style="font-size:10px" onclick="ph('Cookie-Einstellungen')">Cookie-Einstellungen</button></div>
         </section>
     </div>
+
 
     <!-- PERSONALISIERTE STARTSEITE -->
     <div id="personal" class="page">
@@ -370,16 +749,21 @@ h2 { font-size:17px; margin:0; }
             </div>
         </section>
     </div>
+    </div><!-- /homeScreen -->
+
+    <!-- UNTERSEITEN (Listen, Produktdetail, Suche, Tabs, Platzhalter) -->
+    <section class="screen hidden" id="screen"></section>
 </main>
 
-<!-- UNTERE NAVIGATION -->
+<!-- UNTERE NAVIGATION (schwebend) -->
 <nav class="nav">
-    <button onclick="switchPage(false)"><img class="nav-asset" src="Images_Prototyp/iconNavigationCatHome.pdf.png" alt="">Startseite</button>
-    <button><img class="nav-asset" src="Images_Prototyp/iconNavigationBurgerBurger.pdf.png" alt="">Sortiment</button>
-    <button><img class="nav-asset" src="Images_Prototyp/iconNavigationWishlist.pdf.png" alt="">Merkzettel</button>
-    <button><img class="nav-asset" src="Images_Prototyp/iconNavigationCheckout.pdf.png" alt="">Warenkorb</button>
-    <button><img class="nav-asset" src="Images_Prototyp/iconMapped.pdf.png" alt="">Mein Konto</button>
+    <button data-tab="home" class="on" onclick="goHome()"><img class="nav-asset" src="Images_Prototyp/iconNavigationCatHome.pdf.png" alt="">Startseite</button>
+    <button data-tab="sortiment" onclick="goTab('sortiment')"><img class="nav-asset" src="Images_Prototyp/iconNavigationBurgerBurger.pdf.png" alt="">Sortiment</button>
+    <button data-tab="merkzettel" onclick="goTab('merkzettel')"><img class="nav-asset" src="Images_Prototyp/iconNavigationWishlist.pdf.png" alt=""><span class="nav-count">1</span>Merkzettel</button>
+    <button data-tab="warenkorb" onclick="goTab('warenkorb')"><img class="nav-asset" src="Images_Prototyp/iconNavigationCheckout.pdf.png" alt="">Warenkorb</button>
+    <button data-tab="konto" onclick="goTab('konto')"><img class="nav-asset" src="Images_Prototyp/iconMapped.pdf.png" alt="">Mein Konto</button>
 </nav>
+
 
 <!-- DETAIL-MODAL -->
 <div class="overlay" id="overlay">
@@ -444,6 +828,7 @@ function switchPage(p) {
 
 /* 05 – DETAILANSICHTEN */
 function showModal(t, h) {
+    document.querySelector('#overlay .modal').classList.remove('sheet');
     document.getElementById('modalTitle').textContent = t;
     document.getElementById('modalBody').innerHTML = h;
     document.getElementById('overlay').classList.add('open');
@@ -466,7 +851,7 @@ document.getElementById('overlay').addEventListener('click', e => { if (e.target
 document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
 
 /* 08 – DYNAMISCHER FADE AN DEN SCROLLRÄNDERN */
-const scrollContainers = document.querySelectorAll('.strip, .classic-vouchers');
+const scrollContainers = document.querySelectorAll('.strip, .classic-vouchers, .pstrip');
 
 function updateScrollFade(container) {
     const fadeWidth = 18;
@@ -517,8 +902,10 @@ scrollContainers.forEach(container => {
 });
 window.addEventListener('resize', updateAllScrollFades);
 
-/* 09 – HORIZONTALES SCROLLEN DURCH ZIEHEN */
-scrollContainers.forEach(container => {
+/* 09 – HORIZONTALES SCROLLEN DURCH ZIEHEN (auch für später erzeugte Leisten, siehe bindDrag) */
+function bindDrag(container) {
+    if (container.dataset.drag) return;
+    container.dataset.drag = '1';
     let isDown = false;
     let dragged = false;
     let startX = 0;
@@ -568,9 +955,472 @@ scrollContainers.forEach(container => {
             dragged = false;
         }
     }, true);
-});
+}
+scrollContainers.forEach(bindDrag);
+
+
+/* ============================================================
+   11 – STARTSEITE, UNTERSEITEN UND KLICKPFADE (Stand 21.12.2026)
+   Grundlage: Screenshots der BAUR-App. Alle personenbezogenen Daten
+   sind Fantasiewerte (Sabine Muster, sabine.muster@example.com, 000000000).
+   ============================================================ */
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+const IMG = 'Images_Prototyp/';
+
+/* 11.1 – GUTSCHEINE */
+const VOUCHERS = [
+    { id:'v25', disc:'25%', title:'25% auf Pullover, Jacken & Mäntel', valid:'Gültig bis 21.12.2026' },
+    { id:'v20', disc:'20%', title:'20% auf Schmuck & Uhren', valid:'Gültig bis 21.12.2026' },
+    { id:'p4',  disc:'4', points:true, title:'4fach °P Technik, Freizeit & Baumarkt', valid:'Gültig bis 03.01.2027' }
+];
+let activeVoucher = null;      // bewusst ohne Speicherung: jede Testperson startet ohne aktivierten Vorteil
+let sheetChoice = null;
+const vById = id => VOUCHERS.find(v => v.id === id);
+const discHtml = v => v.points
+    ? `<span class="voucher-disc points">${v.disc}<span>FACH °P</span></span>`
+    : `<span class="voucher-disc">${v.disc}</span>`;
+
+function renderVouchers() {
+    $('voucherStrip').innerHTML = VOUCHERS.map(v => `
+        <article class="voucher">
+            <div class="voucher-stub">${discHtml(v)}</div>
+            <div class="voucher-copy">
+                <b>${esc(v.title)}</b>
+                <small>${v.valid}</small>
+                ${activeVoucher === v.id
+                    ? '<span class="voucher-on">Aktiviert</span>'
+                    : `<button class="voucher-activate ${v.points ? 'points' : ''}" onclick="openVoucherSheet('${v.id}')">Aktivieren</button>`}
+            </div>
+        </article>`).join('');
+    document.querySelectorAll('.vouchers-mini').forEach(el => el.innerHTML = miniVouchers());
+    requestAnimationFrame(updateAllScrollFades);
+}
+function miniVouchers() {
+    return VOUCHERS.map(v => `
+        <button class="vmini" onclick="${activeVoucher === v.id ? '' : `openVoucherSheet('${v.id}')`}">
+            ${discHtml(v)}
+            <span class="txt"><b>${esc(v.title)}</b><small>${v.valid}</small></span>
+            ${activeVoucher === v.id ? '<span class="check-dot">✓</span>' : ''}
+        </button>`).join('');
+}
+function openVoucherSheet(id) {
+    sheetChoice = id;
+    drawVoucherSheet(id);
+}
+function drawVoucherSheet(id) {
+    const list = activeVoucher && activeVoucher !== id ? [activeVoucher, id] : [id];
+    const rows = list.map(vid => {
+        const v = vById(vid);
+        const state = vid === activeVoucher ? '<span class="st">AKTUELL AKTIV</span>' : '<span class="st new">NEU</span>';
+        return `<button class="adv ${sheetChoice === vid ? 'sel' : ''}" onclick="sheetChoice='${vid}';drawVoucherSheet('${id}')">
+            <span class="radio"></span>${discHtml(v)}
+            <span><b>${esc(v.title)}</b><small>${v.valid}</small>${state}</span>
+        </button>`;
+    }).join('');
+    openSheet('Wähle deinen Vorteil', `
+        ${list.length > 1 ? '<div class="adv-hint"><span class="ex">!</span><span>Diese Vorteile sind nicht kombinierbar. Welchen möchtest du für deine Bestellung aktivieren?</span></div>' : ''}
+        ${rows}
+        <button class="btn-yellow" style="margin-top:10px" onclick="activateVoucher()">Auswahl aktivieren</button>
+        <button class="linkbtn" style="display:block;margin:16px auto 0;font-size:13px" onclick="closeModal()">Abbrechen</button>
+        ${list.length > 1 ? '<p class="sheet-foot">Der nicht gewählte Vorteil wird deaktiviert und kann später erneut aktiviert werden.</p>' : ''}`);
+}
+function activateVoucher() {
+    activeVoucher = sheetChoice;
+    closeModal();
+    renderVouchers();
+}
+
+/* 11.2 – SHEETS (Nachrichten, Vorteil) */
+function openSheet(title, html) {
+    document.querySelector('#overlay .modal').classList.add('sheet');
+    $('modalTitle').textContent = title;
+    $('modalBody').innerHTML = `<div class="sheet-body">${html}</div>`;
+    $('overlay').classList.add('open');
+}
+function openNotes() {
+    const rows = ['App-Special: -25% 🎁', '🎄 XMAS DEALS 🎄', 'Schön, dass du da bist!']
+        .map(t => `<button class="note-row" onclick="closeModal();ph('Nachricht: ${t.replace(/'/g, '')}')"><span class="lbl">${t}</span><span class="dot"></span><span>›</span></button>`).join('');
+    openSheet('Nachrichten', `<div style="font-size:12px;color:#555;margin:0 0 8px 4px">Neu</div><div class="note-list">${rows}</div>`);
+}
+function toggleTip(id) {
+    const el = $(id), open = !el.classList.contains('open');
+    document.querySelectorAll('.tooltip.open').forEach(t => t.classList.remove('open'));
+    el.classList.toggle('open', open);
+}
+document.addEventListener('click', () => document.querySelectorAll('.tooltip.open').forEach(t => t.classList.remove('open')));
+
+/* 11.3 – PRODUKTE (Inhalte aus den App-Screenshots; Bilder = vorhandene Prototyp-Bilder oder Platzhalter) */
+const REG = [];
+const P = (b, n, price, o = {}) => ({ b, n, price, ...o });
+function pcard(p) {
+    const i = REG.push(p) - 1;
+    const media = p.img
+        ? `<img class="cover" src="${IMG + p.img}" alt="" ${p.fit ? 'style="object-fit:contain"' : ''}>`
+        : `<div class="ph ${p.phc || ''}">${esc(p.ph || 'Produktbild')}</div>`;
+    const sw = p.colors ? `<div class="swatches">${p.colors.map(c => `<i style="background:${c}"></i>`).join('')}${p.more ? `<span>${p.more}</span>` : ''}</div>` : '';
+    return `<article class="pc" onclick="openProd(${i})">
+        ${p.deal ? '<span class="dealtag"><b>%</b>X-MAS<br>DEALS</span>' : p.pct ? `<span class="pct">${p.pct}</span>` : ''}
+        <button class="pheart" onclick="event.stopPropagation();this.classList.toggle('on');this.textContent=this.classList.contains('on')?'♥':'♡'" aria-label="Merken">♡</button>
+        <div class="pimg">${media}</div>
+        <span class="pb">${esc(p.b)}</span>
+        <span class="pn">${esc(p.n)}</span>
+        ${p.uvp ? `<span class="uvp">UVP ${p.uvp}${p.off ? ` <span class="off">${p.off}</span>` : ''}</span>` : ''}
+        <span class="pp ${p.uvp ? '' : 'plain'}">${p.ab ? 'ab ' : ''}${p.price}</span>
+        ${p.unit ? `<span class="unit">${p.unit}</span>` : ''}
+        ${sw}
+    </article>`;
+}
+function openProd(i) {
+    const p = REG[i];
+    if (p.pdp) go('pdp'); else ph(`${p.b} ${p.n}`);
+}
+
+const PULLI = P('Bruno Banani', 'Strickpullover im modischen Look', '26,99 €', { uvp:'29,99 €', off:'-10%', ab:true, unit:'26,99 € / Stk', pct:'-10%', ph:'Strickpullover', phc:'dark', pdp:true });
+
+const STRIPS = {
+    xmasStrip: [
+        PULLI,
+        P('Samsung', 'LED-Fernseher »GU65U7099HU«', '469,00 €', { uvp:'949,00 €', pct:'-50%', ph:'LED-Fernseher', phc:'cool' }),
+        P('Philips', 'Kaffeevollautomat »EP5447/90 5400 Series«', '439,00 €', { uvp:'799,99 €', pct:'-45%', ph:'Kaffeevollautomat' })
+    ],
+    lascanaStrip: [
+        P('LASCANA', 'Pyjama Set, 2 tlg. mit kuscheliger Hose', '34,99 €', { uvp:'44,99 €', pct:'-22%', ph:'Pyjama', phc:'wine' }),
+        P('LASCANA', 'Pyjama Set, 2 tlg. mit weihnachtlichem Print', '39,99 €', { ab:true, ph:'Pyjama', phc:'wine' }),
+        P('LASCANA', 'Sleepshirt mit Wellensaum', '19,99 €', { uvp:'29,99 €', pct:'-33%', ph:'Sleepshirt', phc:'cool' })
+    ],
+    cozyStrip: [
+        P('TOM TAILOR HOME', 'Bettwäsche »Ellja« in Gr. 135x200 oder 155x220 cm', '25,99 €', { uvp:'39,99 €', pct:'-35%', ph:'Bettwäsche', phc:'cool' }),
+        P('OTTO home', 'Bettwäsche »Desner3, Fleece«', '17,99 €', { uvp:'33,00 €', pct:'-45%', ph:'Bettwäsche', phc:'cool' })
+    ]
+};
+
+const BLK = '#151515', WHT = '#f6f3ea', GRY = '#8a8a8a', BRN = '#7a5a3a', BLU = '#1d3f7a', GRN = '#6c8b3c', RED = '#8e1b2c', PUR = '#6b2a7a', NAVY = '#232a44', YEL = '#e9c23a';
+const LISTS = {
+    bekleidung: { title:'Bekleidung', count:'65.227', items:[
+        P('khujo', 'Steppmantel »DIDOS« Reißverschlusstaschen mit Fleecefutter', '176,99 €', { uvp:'189,95 €', off:'-6%', ab:true, img:'Jacke.jpg', colors:[BLK, BLK] }),
+        P('Jack Wolfskin', 'Wintermantel »HEIDELSTEIN 2 INS JKT W« mit langärmeliger Form', '150,99 €', { uvp:'200,00 €', off:'-24%', ab:true, ph:'Wintermantel', colors:[BRN, BLU], more:'+2 Farben' }),
+        P('Bruno Banani', 'Rollkragenpullover aus weichem Feinstrick mit Viskose', '29,99 €', { uvp:'39,99 €', off:'-25%', deal:true, unit:'29,99 € / Stk', ph:'Rollkragenpullover', phc:'dark', colors:[NAVY, GRY], more:'+6 Farben' }),
+        P('KangaROOS', 'Steppmantel mit abnehmbarer Kapuze', '107,99 €', { ab:true, unit:'107,99 € / Stk', ph:'Steppmantel', colors:[WHT, BLK] }),
+        P('G.I.G.A. DX by killtec', 'Funktionsparka »MANOLARA« mit Kapuze und wasserdichter Funktion', '139,99 €', { uvp:'199,95 €', off:'-59,96 €', ph:'Funktionsparka', phc:'dark', colors:[BLK, PUR], more:'+2 Farben' }),
+        P('Levi\'s®', 'Weite Jeans »Jeans 318 SHAPING« im Five-Pocket Style', '77,99 €', { uvp:'99,95 €', off:'-21%', ab:true, img:'Jeans.jpg', colors:[BLK, BLU], more:'+6 Farben' })
+    ]},
+    damenschuhe: { title:'Damenschuhe', count:'17.545', items:[
+        P('Remonte', 'Keilsneaker Casual-Boots, Stiefelette, Plateauboots mit Soft Ausstattung', '59,95 €', { uvp:'79,95 €', off:'-25%', deal:true, ph:'Keilsneaker', phc:'cool', colors:[BLK, YEL], more:'+1 Farbe' }),
+        P('Rieker', 'Winterboots, Winterstiefelette, Schnürstiefelette', '64,95 €', { uvp:'84,95 €', off:'-23%', deal:true, ph:'Winterboots', colors:[BLK] }),
+        P('DR. MARTENS', 'Schnürboots »1460 Serena« Chunky Boots, Plateau Schuh', '185,00 €', { uvp:'210,00 €', off:'-11%', ph:'Schnürboots', phc:'dark', colors:[BLK, BRN], more:'+1 Farbe' }),
+        P('DR. MARTENS', 'Stiefelette »1460 Zip WL« Blockabsatz, Warmfutter', '210,00 €', { ph:'Stiefelette', phc:'dark', colors:[BLK] }),
+        P('DR. MARTENS', 'Chelseaboots »Leonore« Chunky Boots, Plateau Schuh, mit Warmfutter', '166,06 €', { uvp:'210,00 €', off:'-20%', ab:true, ph:'Chelseaboots', phc:'dark', colors:[BLK, BRN] }),
+        P('Sneaker', 'Beispielartikel (Platzhalter)', '79,99 €', { img:'Sneaker.jpg', fit:true, colors:[NAVY] })
+    ]},
+    sofas: { title:'Sofas & Couches', count:'3.191', items:[
+        P('ED EXCITING DESIGN', '»CASHFIELD«, Doppelbett mit Bettkasten und Taschenfederkernmatratze', '1.299,99 €', { uvp:'2.529,00 €', off:'-1.229,01 €', ab:true, deal:true, ph:'Boxspringbett', colors:[GRY, WHT], more:'+2 Farben' }),
+        P('COLLECTION AB', 'Ecksofa »Funtastic L-Form«, Sofa mit Schlaffunktion, Stauraum', '679,99 €', { uvp:'999,00 €', off:'-319,01 €', ab:true, deal:true, img:'Ecksofa.jpg', colors:[BLK, WHT], more:'+7 Farben' }),
+        P('Jockenhöfer Gruppe', 'Ecksofa »Kampen XL, L-Form«, Schlaffunktion, Dauerschläfer', '894,99 €', { uvp:'1.749,99 €', off:'-855,00 €', ab:true, img:'Couchtisch.jpg', colors:[WHT, GRY], more:'+6 Farben' }),
+        P('OTTO home', 'Wohnlandschaft »Jessy U-Form, B: 313 cm«, Schlaffunktion', '699,99 €', { uvp:'1.439,00 €', off:'-739,01 €', ab:true, img:'Sofa.jpg', colors:[GRN, YEL], more:'+7 Farben' }),
+        P('OTTO home', 'Ecksofa »Orell L-Form«, Trendige Bubble-Optik, Teddy-Struktur', '579,99 €', { uvp:'804,00 €', off:'-224,01 €', deal:true, unit:'579,99 € / Stk', ph:'Ecksofa', colors:[GRY] }),
+        P('COLLECTION AB', 'Wohnlandschaft »Toni U-Form, B: 298 cm«, XXL-Liegefläche', '999,99 €', { uvp:'2.099,00 €', off:'-1.099,01 €', deal:true, ph:'Wohnlandschaft', phc:'cool', colors:[GRY, GRY], more:'+7 Farben' })
+    ]},
+    kueche: { title:'Küchenkleingeräte', count:'1.814', items:[
+        P('JURA', 'Kaffeevollautomat »15802 E6 Full Black (EC)«', '669,00 €', { uvp:'899,00 €', off:'-230,00 €', deal:true, ph:'Kaffeevollautomat', phc:'dark', colors:[BLK] }),
+        P('KitchenAid', 'Küchenmaschine »5KSM125EER«', '399,00 €', { uvp:'769,00 €', off:'-370,00 €', ph:'Küchenmaschine', phc:'wine', colors:[RED, BLK], more:'+2 Farben' }),
+        P('NINJA', 'Multikocher »MultiPot XL 11-in-1« DualZone-Technologie', '242,53 €', { uvp:'279,99 €', off:'-13%', ph:'Multikocher', phc:'cool', colors:[WHT, GRY] }),
+        P('Kenwood', 'Küchenmaschine »Titanium Chef Patissier XL KWL90.594SI«', '949,00 €', { uvp:'1.049,00 €', off:'-100,00 €', ph:'Küchenmaschine', phc:'cool', colors:[GRY] }),
+        P('Hanseatic', 'Mikrowelle »634711« Mikrowelle 700 W inkl. 3 Jahre Herstellergarantie', '59,90 €', { uvp:'119,99 €', off:'-60,09 €', deal:true, ph:'Mikrowelle', colors:[GRY, WHT], more:'+3 Farben' }),
+        P('WMF', 'Raclette »LONO«, inkl. Parkebene für unbenutzte Pfännchen', '114,90 €', { uvp:'189,99 €', off:'-75,09 €', deal:true, ph:'Raclette', phc:'dark', colors:[GRY] })
+    ]},
+    smartphone: { title:'Smartphone & Handy', count:'1.116', items:[
+        P('Apple', 'Smartphone »iPhone 18 Pro« Burgunder', '1.401,36 €', { ab:true, deal:true, ph:'Smartphone', phc:'wine', colors:[PUR, BLU, WHT], more:'+1 Farbe' }),
+        P('Apple', 'Smartphone »iPhone 17 Pro Max« Cosmic Orange', '1.329,99 €', { uvp:'1.449,00 €', off:'-119,01 €', ab:true, ph:'Smartphone', colors:['#e07a2c', BLU, WHT] }),
+        P('Apple', 'Smartphone »iPhone 17« Schwarz', '1.099,00 €', { ab:true, deal:true, ph:'Smartphone', phc:'dark', colors:[BLK, PUR, GRN] }),
+        P('Apple', 'Smartphone »iPhone 18 Pro Max« Burgunder', '1.534,63 €', { uvp:'1.599,00 €', off:'-64,37 €', ab:true, deal:true, ph:'Smartphone', phc:'wine', colors:[PUR, WHT, BLK], more:'+1 Farbe' }),
+        P('Samsung', 'Smartphone »Z Flip8« pink', '868,71 €', { uvp:'1.299,00 €', off:'-430,29 €', ph:'Smartphone', phc:'cool' }),
+        P('Notebook', 'Beispielartikel (Platzhalter)', '799,99 €', { img:'Laptop.jpg', fit:true })
+    ]},
+    bettwaesche: { title:'Bettwäsche', count:'3.282', items:[
+        P('bellana', 'Spannbettlaken »bellana Aqua mit Elasthan, 160 g/m²«', '16,99 €', { uvp:'29,95 €', off:'-43%', ab:true, deal:true, ph:'Spannbettlaken', phc:'wine', colors:[RED, NAVY], more:'+30 Farben' }),
+        P('Bruno Banani', 'Bettwäsche »Jassen mit feinen Streifen, Renforcé oder Biber«', '19,99 €', { uvp:'43,99 €', off:'-54%', ab:true, deal:true, ph:'Bettwäsche', phc:'dark', colors:[GRY, BLU], more:'+4 Farben' }),
+        P('Schiesser', 'Wendebettwäsche »Doubleface aus weicher Baumwolle«', '39,99 €', { uvp:'69,95 €', off:'-42%', ab:true, ph:'Wendebettwäsche', phc:'green', colors:[GRN, GRY], more:'+12 Farben' }),
+        P('OTTO home', 'Wendebettwäsche »Greta in verschiedenen Qualitäten« mit Streifen', '15,99 €', { uvp:'43,99 €', off:'-63%', ab:true, img:'Bettwäsche.jpg', colors:[GRY, '#cfe0ea'], more:'+11 Farben' }),
+        P('TOM TAILOR HOME', 'Bettwäsche »Ole« 2 Stk. karierte Bettwäsche aus Baumwolle', '20,99 €', { uvp:'39,99 €', off:'-47%', deal:true, ph:'Bettwäsche', phc:'wine', colors:[RED, GRY], more:'+5 Farben' }),
+        P('Heimtextilien', 'Beispielartikel (Platzhalter)', '24,99 €', { img:'Handtuchset.jpg' })
+    ]},
+    modebeauty: { title:'Mode & Beauty', count:'3.043', items:[
+        P('Polarino', 'Steppmantel aus wasserdichtem & windabweisendem Obermaterial', '103,99 €', { uvp:'129,99 €', off:'-20%', deal:true, unit:'103,99 € / Stk', ph:'Steppmantel', phc:'dark', colors:[BLK, GRN], more:'+2 Farben' }),
+        P('KangaROOS', 'Steppmantel mit abnehmbarer Kapuze', '107,99 €', { ab:true, unit:'107,99 € / Stk', ph:'Steppmantel', colors:[WHT, BLK] }),
+        P('khujo', 'Steppmantel »TIONE« elastische Bündchen am Ärmelfutter', '124,99 €', { uvp:'199,95 €', off:'-74,96 €', deal:true, ph:'Steppmantel', phc:'dark', colors:[BLK, BRN], more:'+2 Farben' }),
+        P('Polarino', 'Steppmantel mit Kapuze und moderner Steppung', '64,99 €', { uvp:'99,99 €', off:'-35%', deal:true, ph:'Steppmantel', phc:'cool', colors:[GRY, BLK] }),
+        P('GANG', 'Slim-fit-Jeans »94MARGE« mit besonderem 4-Knopf-Verschluss', '78,95 €', { uvp:'109,95 €', off:'-28%', deal:true, img:'Jeans.jpg', colors:[BLU, NAVY], more:'+7 Farben' }),
+        P('Gabor', 'Chelseaboots Blockabsatz, Stiefelette mit dekorativem Ziernieten', '85,00 €', { uvp:'120,00 €', off:'-29%', deal:true, ph:'Chelseaboots', phc:'dark', colors:[BLK] })
+    ]},
+    weihnachtssale: { title:'Weihnachtssale', count:'3.784', filter:'4 € - 1005 €', items:[
+        P('LASCANA', 'Paillettenshirt mit halblangen, weiten Ärmeln, festlich', '59,99 €', { uvp:'63,99 €', off:'-6%', ph:'Paillettenshirt', phc:'cool', colors:[NAVY] }),
+        P('LASCANA', 'Strickkleid aus weicher Rippstrickware, leicht ausgestellter Rock', '49,99 €', { uvp:'79,99 €', off:'-37%', ph:'Strickkleid', colors:['#c9b8a6', BLK] }),
+        P('Aniston CASUAL', 'Strickpullover im farbharmonischem Patch-Dessin', '34,99 €', { uvp:'49,99 €', off:'-30%', deal:true, unit:'34,99 € / Stk', ph:'Strickpullover', phc:'cool', colors:[GRY] }),
+        P('Melrose', 'Rundhalspullover mit Spitze und Zierknöpfen', '25,99 €', { uvp:'39,99 €', off:'-35%', deal:true, unit:'25,99 € / Stk', ph:'Rundhalspullover', phc:'dark', colors:[BLK] }),
+        P('OTTO home', 'Wendebettwäsche »Greta in verschiedenen Qualitäten«', '15,99 €', { uvp:'43,99 €', off:'-63%', ab:true, deal:true, img:'Bettwäsche.jpg', colors:[GRY, '#cfe0ea'], more:'+11 Farben' }),
+        P('Melrose', 'Shirtkleid »mit Spitze« für festliche Anlässe, kurzes Kleid', '32,99 €', { uvp:'59,99 €', off:'-45%', deal:true, unit:'32,99 € / Stk', ph:'Shirtkleid', phc:'dark', colors:[BLK] })
+    ]}
+};
+
+/* 11.4 – NAVIGATION ZWISCHEN STARTSEITE UND UNTERSEITEN */
+let stack = [];
+let homeScroll = 0;
+const TABS = ['sortiment', 'merkzettel', 'warenkorb', 'konto'];
+
+function ph(label) { go('na', label); }
+function go(name, arg) {
+    if (!stack.length) homeScroll = window.scrollY;
+    stack.push({ name, arg });
+    showScreen();
+}
+function back() {
+    stack.pop();
+    if (stack.length) showScreen(); else showHome();
+}
+function goHome() {
+    stack = [];
+    switchPage(false);
+    showHome(true);
+}
+function goTab(t) {
+    if (!stack.length) homeScroll = window.scrollY;
+    stack = [{ name: t }];
+    showScreen();
+}
+function markNav() {
+    const t = stack.length && TABS.includes(stack[0].name) ? stack[0].name : 'home';
+    document.querySelectorAll('.nav button').forEach(b => b.classList.toggle('on', b.dataset.tab === t));
+}
+function showHome(toTop) {
+    closeModal();
+    $('screen').classList.add('hidden');
+    $('homeScreen').classList.remove('hidden');
+    markNav();
+    window.scrollTo(0, toTop ? 0 : homeScroll);
+    requestAnimationFrame(updateAllScrollFades);
+}
+function showScreen() {
+    closeModal();
+    const top = stack[stack.length - 1];
+    const s = SCREENS[top.name](top.arg);
+    $('homeScreen').classList.add('hidden');
+    $('screen').classList.remove('hidden');
+    $('screen').innerHTML = s;
+    markNav();
+    $('screen').querySelectorAll('.vouchers-mini, .pstrip').forEach(bindDrag);
+    window.scrollTo(0, 0);
+    if (top.name === 'search') { const q = $('q'); updateSearch(); setTimeout(() => q.focus(), 50); }
+}
+
+const ICON_BELL = `<button class="icon-btn" onclick="openNotes()" aria-label="Benachrichtigungen"><img class="ui-icon" src="${IMG}iconAppSpecificNotifications.pdf.png" alt=""><span class="badge">3</span></button>`;
+const ICON_SEARCH = `<button class="icon-btn" onclick="go('search')" aria-label="Suche"><img class="ui-icon" src="${IMG}iconActionsSearch.pdf.png" alt=""></button>`;
+const subHead = (title, icons = ICON_BELL + ICON_SEARCH) =>
+    `<div class="scr-head"><button class="round" onclick="back()" aria-label="Zurück">‹</button><h2>${esc(title)}</h2>${icons}</div>`;
+const tabHead = (title, icons = ICON_SEARCH) =>
+    `<div class="scr-head"><span class="spacer"></span><span class="spacer"></span><h2>${esc(title)}</h2>${icons}</div>`;
+const strip = items => `<div class="pstrip">${items.map(pcard).join('')}</div>`;
+
+/* 11.5 – SCREENS */
+const SCREENS = {};
+
+SCREENS.na = label => subHead(label) + `
+    <div class="na">
+        <div class="na-ico">🚧</div>
+        <h3>Im Prototyp nicht verfügbar</h3>
+        <p>„${esc(label)}“ ist in diesem Klickprototyp nicht hinterlegt.</p>
+        <button class="btn-yellow" style="max-width:240px;margin:22px auto 0" onclick="back()">Zurück</button>
+    </div>`;
+
+SCREENS.list = key => {
+    const L = LISTS[key];
+    return subHead(L.title) + `
+    <div class="vouchers-mini">${miniVouchers()}</div>
+    <div class="count-line">${L.count} Artikel für „${esc(L.title)}“</div>
+    <button class="filterbar" onclick="ph('Filtern & Sortieren')"><span>☰</span><u>Filtern &amp; Sortieren</u><small>${L.filter ? '1 Filter gesetzt' : 'keine Filter gesetzt'}</small></button>
+    ${L.filter ? `<span class="chip-on">${L.filter} <b>⊗</b></span>` : ''}
+    <div class="pgrid">${L.items.map(pcard).join('')}</div>
+    <p class="count-line" style="padding:20px 0 30px">Weitere Artikel sind im Prototyp nicht hinterlegt.</p>
+    <button class="filter-fab" onclick="ph('Filtern & Sortieren')">☰ Filtern &amp; Sortieren</button>`;
+};
+
+let pdpSize = null;
+SCREENS.pdp = () => {
+    const sizes = ['S (44/46)', 'M (48/50)', 'L (52/54)', 'XL (56/58)', 'XXL (60/62)'];
+    const similar = [
+        P('Bruno Banani', 'Rundhalspullover aus Feinstrick, modisch', '19,49 €', { uvp:'29,99 €', pct:'-35%', unit:'19,49 € / Stk', ph:'Pullover', phc:'dark' }),
+        P('Bruno Banani', 'Stehkragenpullover in Rippstrick-Optik', '24,99 €', { uvp:'29,99 €', pct:'-16%', ab:true, ph:'Pullover', phc:'dark' }),
+        P('Bruno Banani', 'Strickpullover gewaschene Optik', '23,99 €', { uvp:'29,99 €', pct:'-20%', ab:true, ph:'Pullover', phc:'cool' })
+    ];
+    const series = [
+        P('Bruno Banani', 'Strickpullover mit modischer Struktur', '24,99 €', { uvp:'29,99 €', pct:'-16%', ab:true, ph:'Pullover', phc:'cool' }),
+        P('Bruno Banani', 'Jacquardpullover', '32,99 €', { uvp:'39,99 €', pct:'-17%', ab:true, ph:'Pullover', phc:'cool' }),
+        P('Bruno Banani', 'Troyer mit Reißverschluss', '37,99 €', { ph:'Troyer', phc:'dark' })
+    ];
+    const others = [
+        P('Bruno Banani', 'Strickpullover', '26,99 €', { pct:'-40%', ph:'Pullover', phc:'dark' }),
+        P('Bruno Banani', 'Rundhalspullover', '19,49 €', { pct:'-35%', ph:'Pullover', phc:'dark' }),
+        P('Man\'s World', 'Rundhalspullover »Bis Größe 5 XL«', '21,12 €', { uvp:'34,99 €', pct:'-39%', ph:'Pullover', phc:'cool' })
+    ];
+    return subHead('Bruno Banani Strickpullover im modischen Look', ICON_SEARCH + `<button class="icon-btn" onclick="ph('Teilen')" aria-label="Teilen" style="font-size:18px">⇪</button>`) + `
+    <div class="pdp-img"><div class="ph dark" style="font-size:13px">Produktbild<br>Strickpullover (Platzhalter)</div></div>
+    <div class="thumbs">${[1,2,3,4,5,6].map(n => `<div class="${n === 1 ? 'on' : ''}"><div class="ph ${n % 2 ? 'dark' : 'cool'}"></div></div>`).join('')}</div>
+    <div class="box" style="margin-top:0">
+        <div style="font-size:16px;font-weight:600;line-height:1.3">Bruno Banani Strickpullover im modischen Look</div>
+        <div style="margin:6px 0"><span class="stars">★★★★★</span> <small>(3)</small></div>
+        <div class="uvp" style="font-size:11px;color:#555">UVP 29,99 € <span class="off">-10%</span></div>
+        <div style="color:var(--red);font-size:20px;font-weight:600">26,99 €</div>
+        <small style="font-size:10px;color:#666">26,99 € / Stk · inkl. gesetzl. Steuer, zzgl. <u>Service- &amp; Versandkosten</u></small>
+        <div style="margin-top:10px;font-size:12px">🅿 13 PAYBACK Punkte</div>
+        <div class="tipp-box"><span class="t">TIPP</span><span>Oder ab 9,23 € mtl. in 3 Raten<br><u style="font-size:11px" onclick="ph('Wunschrate berechnen')">Wunschrate berechnen</u></span></div>
+    </div>
+    <div class="box"><h3>Farbe</h3><div style="font-size:12px;margin:-6px 0 8px">Black Mel</div>
+        <div class="thumbs" style="padding:0"><div class="on"><div class="ph dark"></div></div><div><div class="ph cool"></div></div><div><div class="ph"></div></div></div></div>
+    <div class="box"><h3>Größe</h3><div class="sizes">${sizes.map((s, i) => `<button class="${pdpSize === s ? 'on' : ''} ${i === 4 ? 'na' : ''}" ${i === 4 ? 'disabled' : `onclick="pdpSize='${s}';showScreen()"`}>${s}</button>`).join('')}</div></div>
+    <div class="box"><h3>Lieferinformationen</h3><div style="font-size:12px"><span style="color:var(--green)">●</span> vorrätig – kommt in 2 bis 3 Werktagen</div></div>
+    <div class="sec-label" style="padding-top:12px">Produktdetails &amp; Serviceinfos</div>
+    <div class="box">
+        <h3>Artikelbeschreibung</h3>
+        <div style="font-weight:700;letter-spacing:.05em;margin-bottom:10px">bruno banani</div>
+        <div class="desc">Art. Nr. 8936831739<br>• Hochwertiges Markenbadge auf der Brust<br>• Baumwollmix<br>• Regular-fit</div>
+        <p class="desc">Klassischer Strickpullover für Männer von Bruno Banani. Mit einem normalen Schnitt. Die Ärmel sind lang. Er ist mit einem modischen Badge versehen. Durch die hautfreundliche und dehnbare Baumwoll-Qualität ist das Oberteil angenehm zu tragen.</p>
+        <h3>Material</h3>
+        <div class="kv"><span>Materialzusammensetzung</span><span>Obermaterial: 50% Baumwolle, 50% Polyacryl</span></div>
+        <button class="linkbtn" style="display:block;margin:12px auto 0" onclick="ph('Mehr Produkteigenschaften')">Mehr Produkteigenschaften ⌄</button>
+    </div>
+    <div class="box"><h3>Rechtliche Hinweise</h3><div class="desc">⟳ Gesetzliche Gewährleistung<br>↩ Rückgabegarantie mit kostenlosem Rückversand</div></div>
+    <div class="sec-label" style="padding-top:12px">Empfehlungen für dich</div>
+    <div class="box" style="padding-left:0;padding-right:0"><h3 style="padding:0 12px">Andere Kunden interessiert auch</h3>${strip(others)}</div>
+    <div class="box" style="padding-left:0;padding-right:0"><h3 style="padding:0 12px">Mehr aus dieser Serie</h3>${strip(series)}</div>
+    <div class="sec-label" style="padding-top:12px">Kundenbewertungen</div>
+    <div class="box">
+        <h3>Bewertungsübersicht</h3>
+        <div style="margin-bottom:8px"><span class="stars">★★★★★</span> <small>(3)</small></div>
+        <div class="bars">
+            <div>5 Sterne <span class="bar"><i style="width:67%"></i></span> (2)</div>
+            <div>4 Sterne <span class="bar"><i style="width:33%"></i></span> (1)</div>
+            <div>3 Sterne <span class="bar"></span> (0)</div>
+            <div>2 Sterne <span class="bar"></span> (0)</div>
+            <div>1 Stern <span class="bar"></span> (0)</div>
+        </div>
+        <p style="text-align:center;font-size:12px;margin:18px 0 8px">Möchtest du das Produkt bewerten?</p>
+        <button class="btn-outline" onclick="ph('Neue Bewertung schreiben')">Neue Bewertung schreiben ✎</button>
+        <div class="review" style="margin-top:14px"><span class="stars">★★★★★</span><small>von Kundin | 17.11.2025</small><b>Top Pulli</b><br>Habe schon eine in anderen Farben. Angenehm zu tragen weich und stabil nach dem waschen.top!!!</div>
+        <div class="review"><span class="stars">★★★★★</span><small>von Kunde | 17.11.2025</small><b>Klasse Pulli</b><br>Modernes Pullover sieht gut aus und angenehm zu tragen</div>
+        <div class="review"><span class="stars">★★★★☆</span><small>von Kunde</small><b>Guter Kauf</b><br>Der Pullover ist durch das Material und der längeren Form sehr bequem zu Tragen. Er trägt nicht so auf. Nach der Wäsche formstabil.</div>
+        <button class="btn-outline" onclick="ph('Alle Bewertungen')">Alle (3) Bewertungen anzeigen</button>
+    </div>
+    <div class="box" style="padding-left:0;padding-right:0"><h3 style="padding:0 12px">Ähnliche Artikel</h3>${strip(similar)}</div>
+    <div class="feedback" onclick="ph('Feedback zur Produktdetailseite')" style="margin:10px"><span class="bubble">💬</span><span><b>Wie gefällt dir die Produktdetailseite?</b><small>Hilf uns, besser zu werden!</small></span></div>
+    <div class="buybar">
+        <div class="row1"><div class="ph dark"></div><span><span style="color:#555">UVP 29,99 € <span class="off">-10%</span></span><br><b style="color:var(--red);font-size:15px">26,99 €</b><br>26,99 € / Stk · inkl. gesetzl. Steuer</span></div>
+        <div class="row2"><button class="btn-yellow" onclick="ph(pdpSize ? 'Warenkorb: Strickpullover Größe ' + pdpSize : 'Bitte zuerst eine Größe wählen')">In den Warenkorb 🛍</button><button class="hbtn" onclick="this.textContent=this.textContent==='♡'?'♥':'♡'">♡</button></div>
+    </div>`;
+};
+
+/* Suche */
+let recentSearches = ['winterstiefel damen', 'ecksofa grau', 'bettwäsche 135x200', 'kaffeevollautomat', 'strickpullover herren'];
+const JACKE = {
+    sugg: ['winterjacke damen', 'winterjacke herren', 'strickjacke damen', 'fleecejacke damen', 'wellensteyn jacken damen'],
+    cats: ['Sweatshirts & -jacken', 'Kunstlederjacken', 'Jacken & Mäntel']
+};
+SCREENS.search = () => `
+    <div class="search-head">
+        <div class="search-field"><img class="ui-icon" src="${IMG}iconActionsSearch.pdf.png" alt="" style="width:18px;height:18px">
+            <input id="q" type="text" enterkeyhint="search" placeholder="Suchbegriff oder Artikelnr." autocomplete="off" oninput="updateSearch()" onkeydown="if(event.key==='Enter')submitSearch(this.value)">
+            <button class="clr hidden" id="qClear" onclick="$('q').value='';updateSearch();$('q').focus()" aria-label="Eingabe löschen">×</button>
+        </div>
+        <button class="linkbtn" style="font-size:13px;text-decoration:underline" onclick="back()">Abbrechen</button>
+    </div>
+    <div id="sres"></div>`;
+function hl(text, q) {
+    const i = text.toLowerCase().indexOf(q.toLowerCase());
+    return i < 0 ? esc(text) : esc(text.slice(0, i)) + '<b>' + esc(text.slice(i, i + q.length)) + '</b>' + esc(text.slice(i + q.length));
+}
+function updateSearch() {
+    const q = $('q').value.trim();
+    $('qClear').classList.toggle('hidden', !q);
+    if (!q) {
+        $('sres').innerHTML = recentSearches.length ? `<div class="sec-label">Deine letzten Suchanfragen</div>` +
+            recentSearches.map((r, i) => `<button class="srow" onclick="$('q').value='${r}';updateSearch()"><span class="x" onclick="event.stopPropagation();recentSearches.splice(${i},1);updateSearch()">✕</span><span class="lbl">${esc(r)}</span><span class="arr">↖</span></button>`).join('') +
+            `<button class="srow" onclick="recentSearches=[];updateSearch()"><span class="x">✕</span><span class="lbl">Alle Sucheinträge löschen</span></button>` : '';
+        return;
+    }
+    const isJacke = /jack/i.test(q);
+    const sugg = isJacke ? JACKE.sugg : [q + ' damen', q + ' herren', q + ' sale'];
+    const cats = isJacke ? JACKE.cats : [];
+    $('sres').innerHTML = `<div class="sec-label">Suchvorschläge</div>` +
+        sugg.map(s => `<button class="srow" onclick="submitSearch('${s.replace(/'/g, '')}')"><span class="lbl">${hl(s, q)}</span><span class="arr">›</span></button>`).join('') +
+        (cats.length ? `<div class="sec-label">Kategorien</div>` + cats.map(c => `<button class="srow" onclick="submitSearch('${c}')"><span class="lbl">${esc(c)}</span><span class="arr">›</span></button>`).join('') : '');
+}
+function submitSearch(q) {
+    q = String(q).trim();
+    if (!q) return;
+    if (/jack|mäntel|mantel/i.test(q)) go('list', 'bekleidung');
+    else ph('Suchergebnis für „' + q + '“');
+}
+
+/* Tabs: nur der erste Bildschirm */
+SCREENS.sortiment = () => {
+    const cats = [['Weihnachten', '', 'Weihnachtsdeko'], ['Damen', 'Jacke.jpg'], ['Herren', 'T-Shirt.jpg'], ['Kinder', '', 'Kinder'], ['Wäsche', '', 'Wäsche'],
+        ['Schuhe', 'Sneaker.jpg'], ['Möbel', 'Sofa.jpg'], ['Haushalt', '', 'Kaffeevollautomat'], ['Heimtextilien', 'Bettwäsche.jpg'], ['Baumarkt', '', 'Baumarkt']];
+    return tabHead('Sortiment') + `<div class="assort"><h3>Entdecke unsere Sortimentsvielfalt</h3><div class="grid">` +
+        cats.map(([n, img, lbl]) => `<button onclick="ph('Sortiment: ${n}')"><div class="pic">${img ? `<img class="cover" src="${IMG + img}" alt="" style="object-fit:contain;background:#fff">` : `<div class="ph">${lbl}</div>`}</div>${n}</button>`).join('') +
+        `</div></div>`;
+};
+SCREENS.merkzettel = () => tabHead('Merkzettel') + `
+    <div class="vouchers-mini">${miniVouchers()}</div>
+    <div class="wish">
+        <div class="wimg"><img class="cover" src="${IMG}Sneaker.jpg" alt="" style="object-fit:contain"></div>
+        <div class="wtxt"><b>Sneaker »Beispielmodell«</b><br>Farbe: Navy-Weiß | Größe: 38<div class="sold">● ausverkauft</div><div class="wprice">79,99 €</div></div>
+        <span>⋮</span>
+    </div>
+    <div style="margin:0 10px"><button class="btn-outline" onclick="ph('Ähnliche Produkte')">Ähnliche Produkte</button></div>
+    <h3 style="margin:22px 12px 12px;font-size:16px;font-weight:500">Das könnte dir gefallen</h3>
+    ${strip(STRIPS.xmasStrip)}
+    <div class="feedback" onclick="ph('Feedback zum Merkzettel')" style="margin:16px 10px"><span class="bubble">💬</span><span><b>Wie gefällt dir der Merkzettel?</b><small>Hilf uns, besser zu werden!</small></span></div>`;
+SCREENS.warenkorb = () => `<div class="scr-head"><span class="spacer"></span><h2></h2>${ICON_SEARCH}</div>
+    <div style="background:#fff;padding:4px 0 16px;text-align:center">
+        <div class="steps"><i class="on"></i><i></i><i></i><i></i><i></i></div>
+        <div style="font-size:17px">Warenkorb</div><small style="font-size:11px">Schritt 1 von 5</small>
+    </div>
+    <div class="cart-empty">
+        <div class="bag">🛍</div>
+        <div style="font-size:15px;margin-bottom:8px">Dein Warenkorb ist leider leer</div>
+        Das kann man ganz leicht ändern – schau dich einfach bei uns um!
+        <button class="btn-yellow" style="margin-top:40px" onclick="goHome()">Weiter im Shop</button>
+    </div>
+    <div class="artnr"><b>Artikelnummer direkt suchen</b>
+        <div style="margin-top:10px">Artikelnummer</div>
+        <div class="fld"><input placeholder="Artikelnummer deines Artikels"><button onclick="ph('Artikelnummer-Suche')">⌕</button></div>
+        Schnell und einfach – suche deinen Artikel anhand der Artikelnummer und füge ihn hinzu
+    </div>
+    <h3 style="margin:18px 10px 12px;font-size:16px;font-weight:500">Empfehlungen für dich</h3>
+    ${strip(LISTS.modebeauty.items.slice(0, 4))}`;
+SCREENS.konto = () => {
+    const row = (ico, t, dot) => `<button class="srow" onclick="ph('${t.replace(/'/g, '')}')"><span>${ico}</span><span class="lbl">${t}</span>${dot ? '<span class="dot"></span>' : ''}<span class="arr">›</span></button>`;
+    return tabHead('Mein Konto') + `
+    <div class="acct-hello">
+        <h3>Hallo Sabine,<br>schön, dass du da bist!</h3>
+        <dl><dt>E-Mail-Adresse</dt><dd>sabine.muster@example.com<br><span class="ok-pill">✓ Bestätigt</span></dd><dt>Kundennummer</dt><dd>000000000</dd></dl>
+    </div>
+    <div class="sec-label">Mein Konto</div>
+    <div class="menu">${row('📦', 'Bestellungen und Lieferungen')}${row('🧾', 'Buchungen')}${row('👤', 'Persönliche Daten & Einstellungen')}${row('🏠', 'Lieferanschriften')}${row('🅿', 'Mein PAYBACK')}</div>
+    <div class="sec-label">Meine App</div>
+    <div class="menu">${row('🔔', 'Nachrichten', true)}${row('⚙', 'App-Einstellungen')}</div>
+    <div class="sec-label">Service</div>
+    <div class="menu" style="margin-bottom:20px">${row('💬', 'Beratung und Hilfe')}${row('♿', 'Barriere melden')}</div>`;
+};
+
+/* 11.6 – START */
+function initHome() {
+    renderVouchers();
+    Object.entries(STRIPS).forEach(([id, items]) => { $(id).innerHTML = items.map(pcard).join(''); });
+    markNav();
+}
 
 /* 10 – INITIALISIERUNG */
+initHome();
 render();
 </script>
 </body>
