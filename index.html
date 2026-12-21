@@ -195,7 +195,7 @@ h2 { font-size:17px; margin:0; }
 .voucher-activate.points { background:#1d3f9a; color:#fff; }
 .voucher-on { margin-top:auto; display:inline-flex; align-items:center; gap:5px; padding:4px 9px; border-radius:7px; background:#e6f5e9; color:#1f7a35; font-size:12px; font-weight:600; }
 .voucher-on::before, .check-dot { content:"✓"; display:inline-grid; place-items:center; width:15px; height:15px; border-radius:50%; background:var(--green); color:#fff; font-size:10px; font-weight:700; }
-.vouchers-mini { display:flex; gap:10px; overflow-x:auto; scrollbar-width:none; padding:10px 12px 12px; }
+.vouchers-mini { display:flex; gap:10px; overflow-x:auto; cursor:grab; scroll-snap-type:x proximity; scrollbar-width:none; padding:10px 12px 12px; }
 .vouchers-mini::-webkit-scrollbar { display:none; }
 .vmini { flex:0 0 250px; display:flex; align-items:center; gap:10px; background:#fff; border:1px solid var(--line); border-radius:11px; box-shadow:0 2px 6px #0001; padding:8px 10px; text-align:left; cursor:pointer; }
 .vmini .voucher-disc { width:42px; height:42px; font-size:13px; flex:none; }
@@ -902,8 +902,10 @@ scrollContainers.forEach(container => {
 });
 window.addEventListener('resize', updateAllScrollFades);
 
-/* 09 – HORIZONTALES SCROLLEN DURCH ZIEHEN */
-scrollContainers.forEach(container => {
+/* 09 – HORIZONTALES SCROLLEN DURCH ZIEHEN (auch für später erzeugte Leisten, siehe bindDrag) */
+function bindDrag(container) {
+    if (container.dataset.drag) return;
+    container.dataset.drag = '1';
     let isDown = false;
     let dragged = false;
     let startX = 0;
@@ -953,7 +955,8 @@ scrollContainers.forEach(container => {
             dragged = false;
         }
     }, true);
-});
+}
+scrollContainers.forEach(bindDrag);
 
 
 /* ============================================================
@@ -1205,6 +1208,7 @@ function showScreen() {
     $('screen').classList.remove('hidden');
     $('screen').innerHTML = s;
     markNav();
+    $('screen').querySelectorAll('.vouchers-mini, .pstrip').forEach(bindDrag);
     window.scrollTo(0, 0);
     if (top.name === 'search') { const q = $('q'); updateSearch(); setTimeout(() => q.focus(), 50); }
 }
