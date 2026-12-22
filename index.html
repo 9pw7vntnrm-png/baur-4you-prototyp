@@ -485,6 +485,26 @@ img.cover { width:100%; height:100%; object-fit:cover; display:block; }
 .wish-box .wish { margin:0; }
 .white-box h3 { font-size:17px; font-weight:500; margin:0; padding:14px 12px 12px; }
 .white-box .pstrip { padding-bottom:14px; }
+
+/* 20 – GELBE FLÄCHEN, MARKEN-KACHELN, PAYBACK-PUNKTESTAND (22.12.2026) */
+.yellow-box { margin:0 15px; background:var(--yellow-soft); border-radius:13px; padding:14px 0 14px; }
+#personal .yellow-box .hs-title { margin:0 13px 12px; }
+.yellow-box .menu { margin:0 13px; }
+.brand-strip { padding:0 13px 2px; gap:10px; cursor:grab; }
+.brand-tile { flex:0 0 128px; height:196px; background:#fff; border:0; border-radius:10px; overflow:hidden; display:flex; flex-direction:column; align-items:center; padding:0 0 10px; cursor:pointer; color:#151515; box-shadow:0 1px 4px #0001; }
+.brand-tile .bt-pic { width:100%; height:120px; background:#f4f4f4; margin-bottom:10px; }
+.brand-tile b { font-size:15px; }
+.brand-tile small { font-size:10px; color:#555; margin-top:5px; }
+.brand-tile small::after { content:" ›"; }
+.pts-card { margin:0 15px; background:#fff; border:1px solid var(--line); border-top:3px solid var(--yellow); padding:14px; cursor:pointer; }
+.pts-top { display:flex; justify-content:space-between; align-items:center; gap:8px; }
+.pts-linked { font-size:10px; color:#1f7a35; }
+.pts-balance { margin-top:14px; font-size:14px; color:#0a3c8c; }
+.pts-balance strong { font-size:34px; font-weight:700; margin-right:4px; }
+.pts-worth { font-size:11px; color:#666; margin-top:2px; }
+.pts-hint { display:flex; gap:10px; align-items:center; background:#eef4fb; padding:9px 10px; margin-top:12px; font-size:11px; line-height:1.35; color:#0a3c8c; }
+.pts-actions { display:flex; justify-content:space-between; align-items:center; margin-top:14px; }
+#classic .payback { margin:0 15px; }
 </style>
 </head>
 
@@ -556,8 +576,22 @@ img.cover { width:100%; height:100%; object-fit:cover; display:block; }
             </div>
         </section>
 
-        <!-- ENTFERNT: "Persönliche Empfehlungen für dich" (wandert auf die For-You-Seite)
-             ENTFERNT: "Du vermisst deine PAYBACK Coupons?" (evtl. später auf die For-You-Seite) -->
+        <!-- ENTFERNT: "Persönliche Empfehlungen für dich" (wandert auf die For-You-Seite) -->
+
+        <!-- DU VERMISST DEINE PAYBACK COUPONS? (wieder auf der Startseite, 22.12.2026) -->
+        <section class="hs">
+            <h2 class="hs-title">Du vermisst deine PAYBACK Coupons?</h2>
+            <div class="payback" onclick="ph('Meine PAYBACK Coupons')">
+                <div class="pb-copy">
+                    <strong>Jetzt °Punkteboost sichern!</strong>
+                    <span>Checke, ob du in deinem BAUR Konto angemeldet und mit PAYBACK verknüpft bist. Und dann ab zum °Punkte sammeln!</span>
+                </div>
+                <div class="pb-actions">
+                    <button class="pb-btn" onclick="event.stopPropagation();ph('Meine PAYBACK Coupons')">Zu deinen Coupons</button>
+                    <span class="pb-logo">PAYBACK</span>
+                </div>
+            </div>
+        </section>
 
         <!-- SCHNÄPPCHEN ZUM FEST -->
         <section class="hs">
@@ -729,29 +763,35 @@ img.cover { width:100%; height:100%; object-fit:cover; display:block; }
             <div class="pstrip" id="recommendations" aria-label="Produktempfehlungen"></div>
         </section>
 
-        <!-- PAYBACK (von der Startseite hierher verschoben, über den Lieblingsmarken) -->
-        <section class="hs">
-            <h2 class="hs-title">Du vermisst deine PAYBACK Coupons?</h2>
-            <div class="payback" onclick="ph('Meine PAYBACK Coupons')">
-                <div class="pb-copy">
-                    <strong>Jetzt °Punkteboost sichern!</strong>
-                    <span>Checke, ob du in deinem BAUR Konto angemeldet und mit PAYBACK verknüpft bist. Und dann ab zum °Punkte sammeln!</span>
-                </div>
-                <div class="pb-actions">
-                    <button class="pb-btn" onclick="event.stopPropagation();ph('Meine PAYBACK Coupons')">Zu deinen Coupons</button>
+        <!-- PAYBACK-PUNKTESTAND (VORLÄUFIG – zum Entfernen diesen ganzen <section>-Block löschen) -->
+        <section class="hs" id="fyPayback">
+            <h2 class="hs-title">Deine PAYBACK °Punkte</h2>
+            <div class="pts-card" onclick="ph('Mein PAYBACK: Punkteübersicht')">
+                <div class="pts-top">
                     <span class="pb-logo">PAYBACK</span>
+                    <span class="pts-linked">✓ Mit deinem BAUR Konto verknüpft</span>
+                </div>
+                <div class="pts-balance"><strong>1.248</strong> °Punkte</div>
+                <div class="pts-worth">entspricht 12,48 € · 1 °Punkt = 1 Cent</div>
+                <div class="pts-hint"><span class="voucher-disc points" style="width:38px;height:38px;font-size:12px;flex:none">4<span style="font-size:7px">FACH °P</span></span><span>Mit deinem 4fach °P Coupon sammelst du bei Technik, Freizeit &amp; Baumarkt jetzt 4-mal so viele °Punkte.</span></div>
+                <div class="pts-actions">
+                    <button class="pb-btn" onclick="event.stopPropagation();ph('Meine PAYBACK Coupons')">Zu deinen Coupons</button>
+                    <button class="linkbtn" style="text-decoration:underline" onclick="event.stopPropagation();ph('Mein PAYBACK: Punkteübersicht')">Punkteübersicht</button>
                 </div>
             </div>
         </section>
 
-        <!-- LIEBLINGSMARKEN -->
+        <!-- LIEBLINGSMARKEN (gelbe Fläche, Hochformat-Kacheln zum Wischen) -->
         <section class="hs">
-            <h2 class="hs-title">Neues von Deinen Lieblingsmarken</h2>
-            <div class="logos fy-brands">
-                <button onclick="ph('Neuheiten von adidas')"><b style="font-weight:800">adidas</b><small>Neuheiten ansehen</small></button>
-                <button onclick="ph('Neuheiten von OTTO Home')"><b>OTTO home</b><small>Neuheiten ansehen</small></button>
-                <button onclick="ph('Neuheiten von LeGer')"><b style="font-family:Georgia,serif">LeGer</b><small>Neuheiten ansehen</small></button>
-                <button onclick="ph('Neuheiten von Home Affaire')"><b style="font-family:Georgia,serif">Home affaire</b><small>Neuheiten ansehen</small></button>
+            <div class="yellow-box">
+                <h2 class="hs-title">Neues von Deinen Lieblingsmarken</h2>
+                <div class="pstrip brand-strip" aria-label="Lieblingsmarken">
+                <button class="brand-tile" onclick="ph('Neuheiten von adidas')"><span class="bt-pic"><img class="cover" src="Images_Prototyp/Sneaker.jpg" alt=""></span><b style="font-weight:800">adidas</b><small>Neuheiten ansehen</small></button>
+                <button class="brand-tile" onclick="ph('Neuheiten von OTTO home')"><span class="bt-pic"><img class="cover" src="Images_Prototyp/Sofa.jpg" alt=""></span><b style="">OTTO home</b><small>Neuheiten ansehen</small></button>
+                <button class="brand-tile" onclick="ph('Neuheiten von LeGer')"><span class="bt-pic"><img class="cover" src="Images_Prototyp/T-Shirt.jpg" alt=""></span><b style="font-family:Georgia,serif">LeGer</b><small>Neuheiten ansehen</small></button>
+                <button class="brand-tile" onclick="ph('Neuheiten von Home affaire')"><span class="bt-pic"><img class="cover" src="Images_Prototyp/Sofakissen.jpg" alt=""></span><b style="font-family:Georgia,serif">Home affaire</b><small>Neuheiten ansehen</small></button>
+                <button class="brand-tile" onclick="ph('Neuheiten von s.Oliver')"><span class="bt-pic"><img class="cover" src="Images_Prototyp/Jeans.jpg" alt=""></span><b style="font-weight:700">s.Oliver</b><small>Neuheiten ansehen</small></button>
+                </div>
             </div>
         </section>
 
@@ -789,10 +829,12 @@ img.cover { width:100%; height:100%; object-fit:cover; display:block; }
 
         <!-- APP-FUNKTIONEN -->
         <section class="hs">
+            <div class="yellow-box">
             <h2 class="hs-title">Entdecke Deine App</h2>
             <div class="menu">
                 <button class="srow" onclick="goTab('merkzettel')"><img class="ui-icon" src="Images_Prototyp/iconNavigationWishlist.pdf.png" alt=""><span class="lbl">Dein Merkzettel</span><span class="arr">›</span></button>
                 <button class="srow" onclick="ph('Service & Ratgeber')"><img class="ui-icon" src="Images_Prototyp/iconServiceServiceHelp.pdf.png" alt=""><span class="lbl">Service &amp; Ratgeber</span><span class="arr">›</span></button>
+            </div>
             </div>
         </section>
     </div>
