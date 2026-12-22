@@ -1009,7 +1009,8 @@ function openVoucherSheet(id) {
     drawVoucherSheet(id);
 }
 function drawVoucherSheet(id) {
-    const list = activeVoucher && activeVoucher !== id ? [activeVoucher, id] : [id];
+    // Immer beide %-Angebote zur Wahl stellen (nicht kombinierbar): aktives zuerst, dann das angeklickte.
+    const list = [...new Set([activeVoucher, id, 'v25', 'v20'].filter(Boolean))];
     const rows = list.map(vid => {
         const v = vById(vid);
         const state = vid === activeVoucher ? '<span class="st">AKTUELL AKTIV</span>' : '<span class="st new">NEU</span>';
