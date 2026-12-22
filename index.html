@@ -505,6 +505,30 @@ img.cover { width:100%; height:100%; object-fit:cover; display:block; }
 .pts-hint { display:flex; gap:10px; align-items:center; background:#eef4fb; padding:9px 10px; margin-top:12px; font-size:11px; line-height:1.35; color:#0a3c8c; }
 .pts-actions { display:flex; justify-content:space-between; align-items:center; margin-top:14px; }
 #classic .payback { margin:0 15px; }
+
+/* 21 – VARIANTEN OBERER BEREICH „FÜR SABINE“ (Vergleich, ?variante=a|b|c) */
+.fy-hello, .fy-sub, .fy-vouchers { display:none !important; }
+/* A: Begrüßungskarte */
+.fy-a .fy-greet { margin:6px 15px 30px !important; padding:20px 18px; background:var(--beige); border-radius:13px; }
+.fy-a .fy-greet .hs-title { margin:2px 0 6px !important; font-size:24px !important; font-weight:700; }
+.fy-a .fy-hello { display:block !important; font-size:14px; color:#555; }
+.fy-a .fy-sub { display:block !important; margin:0; font-size:13px; line-height:1.4; color:#444; }
+.fy-a .switch { margin-bottom:18px; }
+/* B: Ruhiger Kopf – Gutscheine kompakt unter der Begrüßung */
+.fy-b.on-personal #voucherStrip { display:none !important; }
+.fy-b .switch { margin:14px 15px 6px; }
+.fy-b .fy-greet { margin:18px 15px 8px !important; }
+.fy-b .fy-greet .hs-title { margin:2px 0 6px !important; font-size:26px !important; font-weight:700; }
+.fy-b .fy-hello { display:block !important; font-size:15px; color:#555; }
+.fy-b .fy-sub { display:block !important; margin:0; font-size:13px; line-height:1.4; color:#555; }
+.fy-b .fy-vouchers { display:flex !important; margin:6px 0 26px; padding-left:15px; padding-right:15px; }
+/* C: Gelbes Begrüßungsband */
+.fy-c .fy-greet { margin:0 0 30px !important; padding:24px 20px 22px; background:var(--yellow-soft); }
+.fy-c .fy-greet .hs-title { margin:2px 0 8px !important; font-size:27px !important; font-weight:700; color:#151515; }
+.fy-c .fy-hello { display:block !important; font-size:15px; font-weight:600; color:#3a2a00; }
+.fy-c .fy-sub { display:block !important; margin:0; font-size:13px; line-height:1.4; color:#3a2a00; }
+.fy-c.on-personal .switch { margin-bottom:0; border-radius:12px 12px 0 0; }
+.fy-c #personal { padding-top:0; }
 </style>
 </head>
 
@@ -728,10 +752,13 @@ img.cover { width:100%; height:100%; object-fit:cover; display:block; }
 
     <!-- PERSONALISIERTE STARTSEITE (optisch an die Startseite angeglichen, 22.12.2026) -->
     <div id="personal" class="page">
-        <!-- BEGRÜSSUNG -->
-        <section class="hs">
+        <!-- BEGRÜSSUNG (Varianten A/B/C per URL-Parameter ?variante=a|b|c, ohne Parameter = bisheriger Stand) -->
+        <section class="hs fy-greet">
+            <small class="fy-hello">Hallo Sabine,</small>
             <h1 class="hs-title" style="font-size:23px;margin-top:6px">Schön, dass du da bist!</h1>
+            <p class="fy-sub">Hier findest du alles, was zu dir passt: Empfehlungen, Vorteile und Neues von deinen Lieblingsmarken.</p>
         </section>
+        <div class="vouchers-mini fy-vouchers" aria-label="Deine Vorteile"></div>
 
         <!-- SHOPPE HIER WEITER -->
         <section class="hs">
@@ -915,6 +942,7 @@ function switchPage(p) {
     document.getElementById('classic').classList.toggle('hidden', p);
     document.getElementById('tabPersonal').classList.toggle('active', p);
     document.getElementById('tabClassic').classList.toggle('active', !p);
+    document.body.classList.toggle('on-personal', p);
     requestAnimationFrame(updateAllScrollFades);
 }
 
@@ -1559,6 +1587,9 @@ function initHome() {
 }
 
 /* 10 – INITIALISIERUNG */
+// Gestaltungsvarianten für den oberen Bereich von „Für Sabine“ (nur zum Vergleichen)
+(function () { const v = (new URLSearchParams(location.search).get('variante') || '').toLowerCase(); if (['a','b','c'].includes(v)) document.body.classList.add('fy-' + v); })();
+document.body.classList.toggle('on-personal', !document.getElementById('personal').classList.contains('hidden'));
 initHome();
 render();
 </script>
