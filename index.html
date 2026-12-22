@@ -515,6 +515,22 @@ img.cover { width:100%; height:100%; object-fit:cover; display:block; }
 
 /* 22 – Abgerundete Produktkarten wie bei „Passt zu Deinem Produkt“ */
 #recent .pc, #recommendations .pc { border-radius:10px; }
+
+/* 23 – PAYBACK-Punkte-Karte abgerundet */
+.pts-card { border-radius:13px; border-top:1px solid var(--line); overflow:hidden; }
+.pts-card .pb-logo { border-radius:8px; }
+.pts-hint { border-radius:10px; }
+.pts-card .pb-btn { border-radius:8px; }
+
+/* 24 – VERGLEICH LIEBLINGSMARKEN-FLÄCHE (?marken=a|b|c, ohne Parameter = gelb) */
+.mk-a .yellow-box { background:var(--beige); }
+.mk-b .yellow-box { background:transparent; padding-top:0; }
+.mk-b .yellow-box .hs-title { margin-left:0 !important; }
+.mk-b .brand-strip { padding-left:0; padding-right:0; }
+.mk-b .yellow-box .menu { margin:0; }
+.mk-b .brand-tile { border:1px solid var(--line); box-shadow:none; }
+.mk-b .brand-tile .bt-pic { border-bottom:3px solid var(--yellow); }
+.mk-c .yellow-box { background:#fff4cc; }
 </style>
 </head>
 
@@ -1571,6 +1587,8 @@ function initHome() {
 }
 
 /* 10 – INITIALISIERUNG */
+// Nur zum Vergleichen der Lieblingsmarken-Fläche: ?marken=a|b|c
+(function () { const v = (new URLSearchParams(location.search).get('marken') || '').toLowerCase(); if (['a','b','c'].includes(v)) document.body.classList.add('mk-' + v); })();
 initHome();
 render();
 </script>
