@@ -528,6 +528,8 @@ img.cover { width:100%; height:100%; object-fit:cover; display:block; }
 /* PAYBACK-Punkte-Karte: gelber Strich oben wieder da */
 .pts-card { position:relative; padding-top:17px; }
 .pts-card::before { content:""; position:absolute; left:0; right:0; top:0; height:3px; background:var(--yellow); }
+/* Entdecke Deine App im Design der Lieblingsmarken (beige Fläche, gelber Strich) */
+.app-box .menu { border-top:3px solid var(--yellow); border-radius:10px; }
 </style>
 </head>
 
@@ -854,7 +856,7 @@ img.cover { width:100%; height:100%; object-fit:cover; display:block; }
 
         <!-- APP-FUNKTIONEN -->
         <section class="hs">
-            <div class="yellow-box">
+            <div class="yellow-box brand-box app-box">
             <h2 class="hs-title">Entdecke Deine App</h2>
             <div class="menu">
                 <button class="srow" onclick="goTab('merkzettel')"><img class="ui-icon" src="Images_Prototyp/iconNavigationWishlist.pdf.png" alt=""><span class="lbl">Dein Merkzettel</span><span class="arr">›</span></button>
