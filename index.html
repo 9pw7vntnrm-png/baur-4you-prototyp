@@ -530,6 +530,84 @@ img.cover { width:100%; height:100%; object-fit:cover; display:block; }
 .pts-card::before { content:""; position:absolute; left:0; right:0; top:0; height:3px; background:var(--yellow); }
 /* Entdecke Deine App im Design der Lieblingsmarken (beige Fläche, gelber Strich) */
 .app-box .menu { border-top:3px solid var(--yellow); border-radius:10px; }
+
+/* 25 – ERSTE KLICK-EBENE: INHALTSSEITEN (Stand 22.12.2026, nach App-Screenshots IMG_3076–3120) */
+.pg { background:#fff; padding:18px 15px 22px; }
+.pg h1 { font-size:22px; font-weight:600; margin:0 0 10px; line-height:1.2; }
+.pg h2 { font-size:19px; font-weight:600; margin:26px 0 10px; line-height:1.25; }
+.pg h3 { font-size:15px; font-weight:700; margin:18px 0 6px; }
+.pg p, .pg li { font-size:12.5px; line-height:1.5; }
+.pg ul, .pg ol { padding-left:18px; margin:6px 0; }
+.pg li { margin-bottom:6px; }
+.pg u, .pg .lnk { cursor:pointer; text-decoration:underline; }
+.pg .btn-yellow, .pg .btn-outline { width:auto; display:inline-block; padding:11px 18px; }
+.pg-center { text-align:center; }
+.ph-img { height:190px; margin:14px 0; border-radius:4px; overflow:hidden; }
+.ph-img.tall { height:240px; }
+.ph-img .ph { font-size:11px; }
+.ph-note { display:block; font-weight:400; font-size:9px; opacity:.75; margin-top:4px; }
+.ph-hero { height:150px; border-top:3px solid var(--yellow); }
+.ph-hero .ph { font-family:Georgia,serif; font-size:24px; font-weight:400; line-height:1.15; color:#5b4b3a; }
+.grey-box { background:#ededed; padding:18px 15px; margin:16px -15px; }
+.grey-box p { margin:4px 0; }
+.ico-ring { width:84px; height:84px; margin:4px auto 10px; border-radius:50%; border:3px solid var(--yellow); display:grid; place-items:center; font-size:34px; }
+.calc { width:100%; border-collapse:collapse; font-size:11.5px; margin:8px 0 18px; }
+.calc td { border:2px solid #f2f2f2; padding:9px 10px; vertical-align:top; }
+.calc td:first-child { width:48%; }
+.rtab-wrap { overflow-x:auto; margin:0 -15px; padding:0 15px; }
+.rtab { border-collapse:collapse; font-size:10.5px; min-width:560px; }
+.rtab th { background:#9a9a9a; color:#151515; text-align:left; padding:8px; font-size:12px; }
+.rtab td { padding:7px 6px; text-align:right; white-space:nowrap; }
+.rtab td:first-child { text-align:left; white-space:normal; background:#e6e6e6; }
+.rtab tr td:nth-child(odd):not(:first-child) { background:#efefef; }
+.rtab .hd td { font-weight:700; text-align:left; vertical-align:top; }
+.faq-q { border-top:1px solid #ddd; }
+.faq-q:last-of-type { border-bottom:1px solid #ddd; }
+.faq-q button { display:flex; width:100%; gap:10px; align-items:center; text-align:left; border:0; background:none; padding:14px 2px; font-size:13px; cursor:pointer; color:#151515; }
+.faq-q button span { flex:1; }
+.faq-q button i { font-style:normal; font-size:20px; font-weight:300; }
+.faq-q .a { display:none; font-size:12px; color:#666; padding:0 2px 14px; }
+.faq-q.open .a { display:block; }
+.topic { text-align:center; padding:22px 0; border-bottom:1px solid #ccc; }
+.topic b { display:block; font-size:16px; font-weight:600; margin-bottom:6px; }
+.topic u { font-size:13px; }
+.faq-box { text-align:center; border-top:1px solid #bbb; border-bottom:1px solid #bbb; margin:26px 0 10px; padding:18px 6px; font-size:12px; line-height:1.45; }
+.faq-box button { margin-top:10px; }
+.svc { padding:10px 0 4px; }
+.svc .it > button { display:flex; gap:8px; width:100%; border:0; background:none; text-align:left; padding:8px 0; font-size:12.5px; cursor:pointer; color:#151515; }
+.svc .it > button .pm { width:10px; color:#555; }
+.svc .it.cur > button { font-weight:700; }
+.svc .sub { display:none; padding-left:30px; }
+.svc .it.open .sub { display:block; }
+.svc .sub button { display:block; border:0; background:none; padding:8px 0; font-size:12.5px; cursor:pointer; color:#151515; text-align:left; }
+.svc .sub button.cur { font-weight:700; }
+.tipps h3 { font-size:17px; font-weight:500; margin:26px 0 12px; }
+.tipps .cols { display:grid; grid-template-columns:1fr 1fr; gap:12px 10px; }
+.tipps button { border:0; background:none; padding:0; text-align:left; font-size:11px; text-decoration:underline; cursor:pointer; color:#151515; }
+.form-card { background:#fff; border:1px solid #e3e3e3; border-radius:6px; padding:16px 14px; margin:0 12px; box-shadow:0 1px 4px #0001; }
+.form-card label { display:block; font-size:12px; margin:14px 0 6px; }
+.form-card input { width:100%; border:1px solid #999; border-radius:3px; padding:11px 10px; font-size:14px; }
+.seg { display:inline-flex; border:1px solid #ccc; border-radius:3px; overflow:hidden; }
+.seg button { border:0; border-right:1px solid #ccc; background:#fff; padding:9px 8px; font-size:11.5px; color:#777; cursor:pointer; }
+.seg button:last-child { border-right:0; }
+.seg button.on { background:#eee; color:#151515; }
+.nl-head { text-align:center; padding:26px 22px 24px; background:#fff; }
+.nl-head .env { font-size:56px; line-height:1; margin-bottom:12px; }
+.nl-head h1 { font-size:20px; font-weight:400; margin:0 0 12px; }
+.nl-head p { font-size:13px; line-height:1.45; margin:0; }
+.pb-blue { color:#1a3fa0; }
+.pb-boxblue { background:#e9f0fa; margin:16px -15px; padding:18px 15px; }
+.coupon { display:flex; gap:12px; align-items:center; background:#fff; border:1px solid var(--line); border-radius:10px; padding:12px; margin-bottom:10px; }
+.coupon .voucher-disc { width:52px; height:52px; flex:none; font-size:15px; }
+.coupon .ctext { flex:1; font-size:12px; line-height:1.35; }
+.coupon .ctext small { display:block; color:#666; font-size:10px; margin-top:2px; }
+.coupon button { flex:none; }
+.fb-stars { display:flex; justify-content:center; gap:6px; margin:14px 0 18px; }
+.fb-stars button { border:0; background:none; cursor:pointer; width:54px; font-size:9px; color:#333; padding:0; }
+.fb-stars button span { display:block; font-size:30px; line-height:1.1; color:#151515; }
+.fb-stars button.on span { color:#e6a800; }
+.fb-dots { text-align:center; margin-top:14px; font-size:10px; letter-spacing:3px; color:#bbb; }
+.fb-dots b { color:#151515; }
 </style>
 </head>
 
@@ -606,13 +684,13 @@ img.cover { width:100%; height:100%; object-fit:cover; display:block; }
         <!-- DU VERMISST DEINE PAYBACK COUPONS? (wieder auf der Startseite, 22.12.2026) -->
         <section class="hs">
             <h2 class="hs-title">Du vermisst deine PAYBACK Coupons?</h2>
-            <div class="payback" onclick="ph('Meine PAYBACK Coupons')">
+            <div class="payback" onclick="go('mypb')">
                 <div class="pb-copy">
                     <strong>Jetzt °Punkteboost sichern!</strong>
                     <span>Checke, ob du in deinem BAUR Konto angemeldet und mit PAYBACK verknüpft bist. Und dann ab zum °Punkte sammeln!</span>
                 </div>
                 <div class="pb-actions">
-                    <button class="pb-btn" onclick="event.stopPropagation();ph('Meine PAYBACK Coupons')">Zu deinen Coupons</button>
+                    <button class="pb-btn" onclick="event.stopPropagation();go('mypb')">Zu deinen Coupons</button>
                     <span class="pb-logo">PAYBACK</span>
                 </div>
             </div>
@@ -634,11 +712,11 @@ img.cover { width:100%; height:100%; object-fit:cover; display:block; }
             <h2 class="hs-title">Shoppe XMAS-Deals nach Kategorie</h2>
             <div class="btnlist">
                 <button onclick="go('list','modebeauty')">Mode &amp; Beauty</button>
-                <button onclick="ph('XMAS-Deals: Technik')">Technik</button>
-                <button onclick="ph('XMAS-Deals: Sport')">Sport</button>
-                <button onclick="ph('XMAS-Deals: Spielwaren')">Spielwaren</button>
-                <button onclick="ph('XMAS-Deals: Wohnen')">Wohnen</button>
-                <button onclick="ph('Alle XMAS-Deals')">Alle XMAS-Deals</button>
+                <button onclick="go('plist','XMAS-Deals Technik')">Technik</button>
+                <button onclick="go('plist','XMAS-Deals Sport')">Sport</button>
+                <button onclick="go('plist','XMAS-Deals Spielwaren')">Spielwaren</button>
+                <button onclick="go('plist','XMAS-Deals Wohnen')">Wohnen</button>
+                <button onclick="go('plist','Alle XMAS-Deals')">Alle XMAS-Deals</button>
             </div>
         </section>
 
@@ -646,24 +724,24 @@ img.cover { width:100%; height:100%; object-fit:cover; display:block; }
         <section class="hs">
             <h2 class="hs-title">Marken-Highlights</h2>
             <div class="brandbox">
-                <div class="brandpic" onclick="ph('Mode von LAURA SCOTT')"><img class="cover" src="Images_Prototyp/Kampagne Frühling.jpg" alt=""><span class="wm">LAURA SCOTT</span></div>
-                <button class="more" onclick="ph('Mode von LAURA SCOTT')">Mode von LAURA SCOTT</button>
+                <div class="brandpic" onclick="go('list','laurascott')"><img class="cover" src="Images_Prototyp/Kampagne Frühling.jpg" alt=""><span class="wm">LAURA SCOTT</span></div>
+                <button class="more" onclick="go('list','laurascott')">Mode von LAURA SCOTT</button>
             </div>
             <div class="brandbox">
-                <div class="brandpic" onclick="ph('Möbel von OTTO home')"><img class="cover" src="Images_Prototyp/Kampagne Wohnzimmer.jpg" alt=""><span class="wm">OTTO home</span></div>
-                <button class="more" onclick="ph('Möbel von OTTO home')">Möbel von OTTO home</button>
+                <div class="brandpic" onclick="go('plist','Möbel von OTTO home|OTTO home')"><img class="cover" src="Images_Prototyp/Kampagne Wohnzimmer.jpg" alt=""><span class="wm">OTTO home</span></div>
+                <button class="more" onclick="go('plist','Möbel von OTTO home|OTTO home')">Möbel von OTTO home</button>
             </div>
-            <div class="finbar" onclick="ph('Finanzierung / Ratenkauf')">
+            <div class="finbar" onclick="go('raten')">
                 <span class="ico">%</span>
                 <span><b>Alle Weihnachtswünsche erfüllen und in kleinen Raten zahlen</b><small>Achtung! Finanzieren kostet Geld und erfordert Bonität.</small></span>
             </div>
             <div class="brandbox">
-                <div class="brandpic" onclick="ph('Haushalts-Technik von Hanseatic')"><div class="ph cool">Bild: Haushaltsgeräte</div><span class="wm dark" style="top:12px;bottom:auto">hanseatic</span><span class="tipp"><b>TIPP:</b> Kostenlose Altgeräte-Mitnahme</span></div>
-                <button class="more" onclick="ph('Haushalts-Technik von Hanseatic')">Haushalts-Technik von Hanseatic</button>
+                <div class="brandpic" onclick="go('plist','Haushalts-Technik von Hanseatic|Hanseatic')"><div class="ph cool">Bild: Haushaltsgeräte</div><span class="wm dark" style="top:12px;bottom:auto">hanseatic</span><span class="tipp"><b>TIPP:</b> Kostenlose Altgeräte-Mitnahme</span></div>
+                <button class="more" onclick="go('plist','Haushalts-Technik von Hanseatic|Hanseatic')">Haushalts-Technik von Hanseatic</button>
             </div>
             <div class="brandbox">
-                <div class="brandpic" onclick="ph('Qualität genießen mit WMF')"><div class="ph dark">Bild: Raclette / Grill</div><span class="wm">WMF</span></div>
-                <button class="more" onclick="ph('Qualität genießen mit WMF')">Qualität genießen mit WMF</button>
+                <div class="brandpic" onclick="go('plist','Qualität genießen mit WMF|WMF')"><div class="ph dark">Bild: Raclette / Grill</div><span class="wm">WMF</span></div>
+                <button class="more" onclick="go('plist','Qualität genießen mit WMF|WMF')">Qualität genießen mit WMF</button>
             </div>
         </section>
 
@@ -671,17 +749,17 @@ img.cover { width:100%; height:100%; object-fit:cover; display:block; }
         <section class="hs beige">
             <h2 class="hs-title">Fühlt sich einfach gut an</h2>
             <div class="brandbox" style="margin-bottom:16px">
-                <div class="brandpic" onclick="ph('Mode & Wäsche von LASCANA')"><div class="ph wine" style="font-size:26px;font-family:Georgia,serif;font-weight:400">Xmas-Style.<br>Lieben Wir.</div><span class="wm" style="left:0;right:0;text-align:center">LASCANA</span></div>
-                <button class="more" onclick="ph('Mode & Wäsche von LASCANA')">Mode &amp; Wäsche von LASCANA</button>
+                <div class="brandpic" onclick="go('plist','Mode & Wäsche von LASCANA|LASCANA')"><div class="ph wine" style="font-size:26px;font-family:Georgia,serif;font-weight:400">Xmas-Style.<br>Lieben Wir.</div><span class="wm" style="left:0;right:0;text-align:center">LASCANA</span></div>
+                <button class="more" onclick="go('plist','Mode & Wäsche von LASCANA|LASCANA')">Mode &amp; Wäsche von LASCANA</button>
             </div>
             <div class="pstrip" id="lascanaStrip"></div>
             <div class="logos">
-                <button onclick="ph('Marke: LASCANA')">LASCANA</button>
-                <button onclick="ph('Marke: Home affaire')" style="font-family:Georgia,serif">Home affaire</button>
-                <button onclick="ph('Marke: TOM TAILOR')" style="font-size:11px;font-weight:700">TOM TAILOR</button>
-                <button onclick="ph('Marke: Apple')" style="font-size:10px">Apple<br>Autorisierter Händler</button>
-                <button onclick="ph('Marke: hanseatic')" style="font-style:italic;font-weight:700">hanseatic</button>
-                <button onclick="ph('Marke: Rieker')" style="font-weight:700">rieker</button>
+                <button onclick="go('plist','LASCANA|LASCANA')">LASCANA</button>
+                <button onclick="go('plist','Home affaire|Home affaire')" style="font-family:Georgia,serif">Home affaire</button>
+                <button onclick="go('plist','TOM TAILOR|TOM TAILOR')" style="font-size:11px;font-weight:700">TOM TAILOR</button>
+                <button onclick="go('plist','Apple|Apple')" style="font-size:10px">Apple<br>Autorisierter Händler</button>
+                <button onclick="go('plist','hanseatic|hanseatic')" style="font-style:italic;font-weight:700">hanseatic</button>
+                <button onclick="go('plist','Rieker|Rieker')" style="font-weight:700">rieker</button>
             </div>
         </section>
 
@@ -689,10 +767,10 @@ img.cover { width:100%; height:100%; object-fit:cover; display:block; }
         <section class="hs beige">
             <h2 class="hs-title">Warme Winter-Basics</h2>
             <div class="tiles">
-                <button class="tile" onclick="ph('Wintermäntel')"><div class="tpic"><img class="cover" src="Images_Prototyp/Jacke.jpg" alt=""></div><span class="more">Wintermäntel</span></button>
-                <button class="tile" onclick="ph('Kleider')"><div class="tpic"><div class="ph wine">Bild: Kleid</div></div><span class="more">Kleider</span></button>
-                <button class="tile" onclick="ph('Winterschuhe')"><div class="tpic"><div class="ph">Bild: Winterschuhe</div></div><span class="more">Winterschuhe</span></button>
-                <button class="tile" onclick="ph('Schmuck & Uhren')"><div class="tpic"><div class="ph cool">Bild: Schmuck &amp; Uhren</div></div><span class="more">Schmuck &amp; Uhren</span></button>
+                <button class="tile" onclick="go('plist','Wintermäntel')"><div class="tpic"><img class="cover" src="Images_Prototyp/Jacke.jpg" alt=""></div><span class="more">Wintermäntel</span></button>
+                <button class="tile" onclick="go('plist','Kleider')"><div class="tpic"><div class="ph wine">Bild: Kleid</div></div><span class="more">Kleider</span></button>
+                <button class="tile" onclick="go('plist','Winterschuhe')"><div class="tpic"><div class="ph">Bild: Winterschuhe</div></div><span class="more">Winterschuhe</span></button>
+                <button class="tile" onclick="go('plist','Schmuck & Uhren')"><div class="tpic"><div class="ph cool">Bild: Schmuck &amp; Uhren</div></div><span class="more">Schmuck &amp; Uhren</span></button>
             </div>
         </section>
 
@@ -704,8 +782,8 @@ img.cover { width:100%; height:100%; object-fit:cover; display:block; }
                 <button class="more" onclick="go('list','weihnachtssale')">Günstig Geschenke kaufen</button>
             </div>
             <div class="brandbox">
-                <div class="brandpic" onclick="ph('Geschenkideen')"><div class="ph">Bild: Geschenkidee (Kaffeevollautomat)</div></div>
-                <button class="more" onclick="ph('Geschenkideen')">Geschenkideen</button>
+                <div class="brandpic" onclick="go('plist','Geschenkideen')"><div class="ph">Bild: Geschenkidee (Kaffeevollautomat)</div></div>
+                <button class="more" onclick="go('plist','Geschenkideen')">Geschenkideen</button>
             </div>
             <div class="returnbar"><b>VERLÄNGERTES<br>RÜCKGABERECHT</b><small>Retouren bis 15.01.2027 möglich</small></div>
         </section>
@@ -714,12 +792,12 @@ img.cover { width:100%; height:100%; object-fit:cover; display:block; }
         <section class="hs beige">
             <h2 class="hs-title">Gemütlichkeit zieht in dein Zuhause</h2>
             <div class="tiles">
-                <button class="tile" onclick="ph('Esszimmer')"><div class="tpic"><div class="ph">Bild: Esszimmer</div></div><span class="more">Esszimmer</span></button>
-                <button class="tile" onclick="ph('Wohnzimmer')"><div class="tpic"><img class="cover" src="Images_Prototyp/Kampagne Wohnzimmer.jpg" alt=""></div><span class="more">Wohnzimmer</span></button>
-                <button class="tile" onclick="ph('Schlafzimmer')"><div class="tpic"><img class="cover" src="Images_Prototyp/Bettwäsche.jpg" alt=""></div><span class="more">Schlafzimmer</span></button>
-                <button class="tile" onclick="ph('Geschirr & Co')"><div class="tpic"><div class="ph cool">Bild: Geschirr</div></div><span class="more">Geschirr &amp; Co</span></button>
+                <button class="tile" onclick="go('plist','Esszimmer')"><div class="tpic"><div class="ph">Bild: Esszimmer</div></div><span class="more">Esszimmer</span></button>
+                <button class="tile" onclick="go('plist','Wohnzimmer')"><div class="tpic"><img class="cover" src="Images_Prototyp/Kampagne Wohnzimmer.jpg" alt=""></div><span class="more">Wohnzimmer</span></button>
+                <button class="tile" onclick="go('plist','Schlafzimmer')"><div class="tpic"><img class="cover" src="Images_Prototyp/Bettwäsche.jpg" alt=""></div><span class="more">Schlafzimmer</span></button>
+                <button class="tile" onclick="go('plist','Geschirr & Co')"><div class="tpic"><div class="ph cool">Bild: Geschirr</div></div><span class="more">Geschirr &amp; Co</span></button>
             </div>
-            <div class="tile bigtile" onclick="ph('Winterbettwäsche')"><div class="tpic"><img class="cover" src="Images_Prototyp/Sofakissen.jpg" alt=""></div><span class="more">Winterbettwäsche</span></div>
+            <div class="tile bigtile" onclick="go('plist','Winterbettwäsche')"><div class="tpic"><img class="cover" src="Images_Prototyp/Sofakissen.jpg" alt=""></div><span class="more">Winterbettwäsche</span></div>
             <div class="pstrip" id="cozyStrip" style="margin-top:16px"></div>
         </section>
 
@@ -729,12 +807,12 @@ img.cover { width:100%; height:100%; object-fit:cover; display:block; }
             <div class="tip-wrap" style="margin:0 15px">
                 <button class="info-i right" onclick="event.stopPropagation();toggleTip('tipNews')" aria-label="Info zum Newsletter">i</button>
                 <div class="tooltip" id="tipNews" style="left:12px;right:34px">*Der 20% Rabatt ist einmalig, innerhalb 4 Wochen ab Erhalt pro Newsletter-Abonnent in Verbindung mit einem Einkauf auf baur.de für die Sortimente Mode, Schuhe und Möbel gültig. Ausgenommen sind Heimtextilien &amp; Bademäntel, Schmuck, Uhren, Beauty- &amp; Drogerieartikel, Lampen &amp; Leuchten, Matratzen, Lattenroste, Wohnaccessoires, Gartendekoration, Haushaltswaren, Elektroartikel, Multimedia, Baumarkt, Artikel der Marken Cecil, Hauck, Samsonite, Street One und travelite sowie mit DEALS gekennzeichnete Artikel. Nicht kombinierbar mit anderen Vorteilen. Keine Barauszahlung oder nachträgliche Verrechnung möglich.</div>
-                <div class="newsletter" style="margin:0" onclick="ph('Newsletter-Anmeldung')">
+                <div class="newsletter" style="margin:0" onclick="go('newsletter')">
                     <div class="nl-copy"><strong>20%</strong><span>für deine<br><b>NEWSLETTER</b><br>Anmeldung</span></div>
                     <div class="nl-pic"><img class="cover" src="Images_Prototyp/Kamapagne Homeoffice.jpg" alt=""></div>
                 </div>
             </div>
-            <button class="more" style="margin:8px 15px 0" onclick="ph('Newsletter-Anmeldung')">Zur Newsletter-Anmeldung</button>
+            <button class="more" style="margin:8px 15px 0" onclick="go('newsletter')">Zur Newsletter-Anmeldung</button>
         </section>
 
         <!-- FOOTER -->
@@ -745,7 +823,7 @@ img.cover { width:100%; height:100%; object-fit:cover; display:block; }
                 <button onclick="ph('Vertrag widerrufen')">Vertrag widerrufen</button>
                 <button onclick="ph('AGB')">AGB</button>
             </div>
-            <div class="feedback" onclick="ph('Feedback zur Startseite')"><span class="bubble">💬</span><span><b>Wie gefällt dir die Startseite?</b><small>Hilf uns, besser zu werden!</small></span></div>
+            <div class="feedback" onclick="openFeedback('unserer Startseite')"><span class="bubble">💬</span><span><b>Wie gefällt dir die Startseite?</b><small>Hilf uns, besser zu werden!</small></span></div>
             <div class="cookie"><button class="linkbtn" style="font-size:10px" onclick="ph('Cookie-Einstellungen')">Cookie-Einstellungen</button></div>
         </section>
     </div>
@@ -793,7 +871,7 @@ img.cover { width:100%; height:100%; object-fit:cover; display:block; }
         <!-- PAYBACK-PUNKTESTAND (VORLÄUFIG – zum Entfernen diesen ganzen <section>-Block löschen) -->
         <section class="hs" id="fyPayback">
             <h2 class="hs-title">Deine PAYBACK °Punkte</h2>
-            <div class="pts-card" onclick="ph('Mein PAYBACK: Punkteübersicht')">
+            <div class="pts-card" onclick="go('mypb')">
                 <div class="pts-top">
                     <span class="pb-logo">PAYBACK</span>
                     <span class="pts-linked">✓ Mit deinem BAUR Konto verknüpft</span>
@@ -802,8 +880,8 @@ img.cover { width:100%; height:100%; object-fit:cover; display:block; }
                 <div class="pts-worth">entspricht 12,48 € · 1 °Punkt = 1 Cent</div>
                 <div class="pts-hint"><span class="voucher-disc points" style="width:38px;height:38px;font-size:12px;flex:none">4<span style="font-size:7px">FACH °P</span></span><span>Mit deinem 4fach °P Coupon sammelst du bei Technik, Freizeit &amp; Baumarkt jetzt 4-mal so viele °Punkte.</span></div>
                 <div class="pts-actions">
-                    <button class="pb-btn" onclick="event.stopPropagation();ph('Meine PAYBACK Coupons')">Zu deinen Coupons</button>
-                    <button class="linkbtn" style="text-decoration:underline" onclick="event.stopPropagation();ph('Mein PAYBACK: Punkteübersicht')">Punkteübersicht</button>
+                    <button class="pb-btn" onclick="event.stopPropagation();go('mypb')">Zu deinen Coupons</button>
+                    <button class="linkbtn" style="text-decoration:underline" onclick="event.stopPropagation();go('mypb')">Punkteübersicht</button>
                 </div>
             </div>
         </section>
@@ -813,11 +891,11 @@ img.cover { width:100%; height:100%; object-fit:cover; display:block; }
             <div class="yellow-box brand-box">
                 <h2 class="hs-title">Neues von Deinen Lieblingsmarken</h2>
                 <div class="pstrip brand-strip" aria-label="Lieblingsmarken">
-                <button class="brand-tile" onclick="ph('Neuheiten von adidas')"><span class="bt-pic"><img class="cover" src="Images_Prototyp/Sneaker.jpg" alt=""></span><b style="font-weight:800">adidas</b><small>Neuheiten ansehen</small></button>
-                <button class="brand-tile" onclick="ph('Neuheiten von OTTO home')"><span class="bt-pic"><img class="cover" src="Images_Prototyp/Sofa.jpg" alt=""></span><b style="">OTTO home</b><small>Neuheiten ansehen</small></button>
-                <button class="brand-tile" onclick="ph('Neuheiten von LeGer')"><span class="bt-pic"><img class="cover" src="Images_Prototyp/T-Shirt.jpg" alt=""></span><b style="font-family:Georgia,serif">LeGer</b><small>Neuheiten ansehen</small></button>
-                <button class="brand-tile" onclick="ph('Neuheiten von Home affaire')"><span class="bt-pic"><img class="cover" src="Images_Prototyp/Sofakissen.jpg" alt=""></span><b style="font-family:Georgia,serif">Home affaire</b><small>Neuheiten ansehen</small></button>
-                <button class="brand-tile" onclick="ph('Neuheiten von s.Oliver')"><span class="bt-pic"><img class="cover" src="Images_Prototyp/Jeans.jpg" alt=""></span><b style="font-weight:700">s.Oliver</b><small>Neuheiten ansehen</small></button>
+                <button class="brand-tile" onclick="go('plist','Neuheiten von adidas|adidas')"><span class="bt-pic"><img class="cover" src="Images_Prototyp/Sneaker.jpg" alt=""></span><b style="font-weight:800">adidas</b><small>Neuheiten ansehen</small></button>
+                <button class="brand-tile" onclick="go('plist','Neuheiten von OTTO home|OTTO home')"><span class="bt-pic"><img class="cover" src="Images_Prototyp/Sofa.jpg" alt=""></span><b style="">OTTO home</b><small>Neuheiten ansehen</small></button>
+                <button class="brand-tile" onclick="go('plist','Neuheiten von LeGer|LeGer')"><span class="bt-pic"><img class="cover" src="Images_Prototyp/T-Shirt.jpg" alt=""></span><b style="font-family:Georgia,serif">LeGer</b><small>Neuheiten ansehen</small></button>
+                <button class="brand-tile" onclick="go('plist','Neuheiten von Home affaire|Home affaire')"><span class="bt-pic"><img class="cover" src="Images_Prototyp/Sofakissen.jpg" alt=""></span><b style="font-family:Georgia,serif">Home affaire</b><small>Neuheiten ansehen</small></button>
+                <button class="brand-tile" onclick="go('plist','Neuheiten von s.Oliver|s.Oliver')"><span class="bt-pic"><img class="cover" src="Images_Prototyp/Jeans.jpg" alt=""></span><b style="font-weight:700">s.Oliver</b><small>Neuheiten ansehen</small></button>
                 </div>
             </div>
         </section>
@@ -826,15 +904,15 @@ img.cover { width:100%; height:100%; object-fit:cover; display:block; }
         <section class="section fy-keep">
             <div class="sect-head"><h2>Für Dich ausgewählt</h2></div>
             <div class="occasions">
-                <button class="campaign" onclick="ph('Bereit für den Frühling')">
+                <button class="campaign" onclick="go('plist','Bereit für den Frühling')">
                     <div class="pic"><img src="Images_Prototyp/Kampagne Frühling.jpg" alt="Frühlingskampagne"></div>
                     <b>Bereit für den Frühling</b>
                 </button>
-                <button class="campaign" onclick="ph('Ausgerüstet für jedes Wetter')">
+                <button class="campaign" onclick="go('plist','Ausgerüstet für jedes Wetter')">
                     <div class="pic"><img src="Images_Prototyp/Kampagne Regen.jpeg" alt="Regenkampagne"></div>
                     <b>Ausgerüstet für jedes Wetter</b>
                 </button>
-                <button class="campaign" onclick="ph('Homeoffice einrichten')">
+                <button class="campaign" onclick="go('plist','Homeoffice einrichten')">
                     <div class="pic"><img src="Images_Prototyp/Kamapagne Homeoffice.jpg" alt="Homeoffice"></div>
                     <b>Homeoffice einrichten</b>
                 </button>
@@ -860,7 +938,7 @@ img.cover { width:100%; height:100%; object-fit:cover; display:block; }
             <h2 class="hs-title">Entdecke Deine App</h2>
             <div class="menu">
                 <button class="srow" onclick="goTab('merkzettel')"><img class="ui-icon" src="Images_Prototyp/iconNavigationWishlist.pdf.png" alt=""><span class="lbl">Dein Merkzettel</span><span class="arr">›</span></button>
-                <button class="srow" onclick="ph('Service & Ratgeber')"><img class="ui-icon" src="Images_Prototyp/iconServiceServiceHelp.pdf.png" alt=""><span class="lbl">Service &amp; Ratgeber</span><span class="arr">›</span></button>
+                <button class="srow" onclick="go('hilfe')"><img class="ui-icon" src="Images_Prototyp/iconServiceServiceHelp.pdf.png" alt=""><span class="lbl">Service &amp; Ratgeber</span><span class="arr">›</span></button>
             </div>
             </div>
         </section>
@@ -912,10 +990,11 @@ let saved = [];
 try { saved = JSON.parse(localStorage.getItem('saved') || '[]'); } catch (e) {}
 
 /* 03 – PRODUKTKARTEN ERSTELLEN */
+const toP = ([n, img, p, b, o]) => P(b, n, p, { img: img.replace('Images_Prototyp/', ''), uvp: o.replace('UVP ', ''), ab: true });
 function cards(items) {
     return items.map(([n, img, p, b, o]) => `
         <article class="card">
-            <div class="art" onclick="detail('${n}')">
+            <div class="art" onclick="openProd(${REG.push(toP([n, img, p, b, o])) - 1})">
                 <img src="${img}" alt="${n}" onerror="this.parentElement.innerHTML='<span class=missing>Bild fehlt:<br>${img}</span>'">
             </div>
             <button class="heart ${saved.includes(n) ? 'saved' : ''}" onclick="event.stopPropagation();save('${n}')" aria-label="Merkzettel: ${n}">
@@ -929,7 +1008,6 @@ function cards(items) {
 }
 function render() {
     // Karten im Stil der Startseite (pcard aus Abschnitt 11.3)
-    const toP = ([n, img, p, b, o]) => P(b, n, p, { img: img.replace('Images_Prototyp/', ''), uvp: o.replace('UVP ', ''), ab: true });
     document.getElementById('recent').innerHTML = [P('', 'Lederjacke', '99,99 €', { img:'Jacke.jpg' }), P('', 'Bettwäsche', '34,99 €', { img:'Bettwäsche.jpg' })].map(pcard).join('');
     document.getElementById('matches').innerHTML = cards(products);
     document.getElementById('recommendations').innerHTML = recs.map(toP).map(pcard).join('');
@@ -954,7 +1032,7 @@ function showModal(t, h) {
 }
 function closeModal() { document.getElementById('overlay').classList.remove('open'); }
 function detail(n) {
-    showModal(n, `<p>Interaktive Demo-Zielfläche für <b>${n}</b>.</p><button class="primary" onclick="closeModal()">Zurück</button>`);
+    go('plist', n);   // früher Demo-Fenster; Kacheln sind derzeit ausgeblendet
 }
 
 /* 06 – PRODUKTE MERKEN */
@@ -1215,7 +1293,9 @@ function pcard(p) {
 }
 function openProd(i) {
     const p = REG[i];
-    if (p.pdp) go('pdp'); else ph(`${p.b} ${p.n}`);
+    if (p.pdp) go('pdp');
+    else if (!stack.length) go('gpdp', i);      // erster Klick ab Startseite / Für Sabine: Produktseite
+    else ph(`${p.b} ${p.n}`.trim());           // tiefer: Hinweis „Im Prototyp nicht verfügbar“
 }
 
 const PULLI = P('Bruno Banani', 'Strickpullover im modischen Look', '26,99 €', { uvp:'29,99 €', off:'-10%', ab:true, unit:'26,99 € / Stk', pct:'-10%', ph:'Strickpullover', phc:'dark', pdp:true });
@@ -1294,6 +1374,24 @@ const LISTS = {
         P('Polarino', 'Steppmantel mit Kapuze und moderner Steppung', '64,99 €', { uvp:'99,99 €', off:'-35%', deal:true, ph:'Steppmantel', phc:'cool', colors:[GRY, BLK] }),
         P('GANG', 'Slim-fit-Jeans »94MARGE« mit besonderem 4-Knopf-Verschluss', '78,95 €', { uvp:'109,95 €', off:'-28%', deal:true, img:'Jeans.jpg', colors:[BLU, NAVY], more:'+7 Farben' }),
         P('Gabor', 'Chelseaboots Blockabsatz, Stiefelette mit dekorativem Ziernieten', '85,00 €', { uvp:'120,00 €', off:'-29%', deal:true, ph:'Chelseaboots', phc:'dark', colors:[BLK] })
+    ]},
+    laurascott: { title:'Laura Scott', count:'327', items:[
+        P('Laura Scott', 'Jumpsuit aus glänzendem Satin, mit bequemer Jersey-Hose, figurbetonte Passform', '75,99 €', { unit:'75,99 € / Stk', ph:'Jumpsuit', phc:'wine', colors:[RED, BLK] }),
+        P('Laura Scott', 'Strickpullover in Streifen-Design mit Glitzersteinen', '35,74 €', { uvp:'54,99 €', off:'-35%', deal:true, unit:'35,74 € / Stk', ph:'Strickpullover', phc:'dark', colors:[NAVY, YEL] }),
+        P('Laura Scott', 'Kurzmantel perfekt für den Übergang in Wolloptik', '106,99 €', { ab:true, unit:'106,99 € / Stk', ph:'Kurzmantel', colors:[BRN, '#c9b8b0'], more:'+4 Farben' }),
+        P('Laura Scott', 'Strickkleid figurbetont und kurz - mit femininer Wellenkante', '20,14 €', { uvp:'54,99 €', off:'-63%', ab:true, unit:'20,14 € / Stk', ph:'Strickkleid', phc:'cool', colors:[GRN, BLK], more:'+3 Farben' }),
+        P('Laura Scott', 'Troyer kuscheliger Winterstrick, aus weicher Viskosemischung', '35,74 €', { uvp:'54,99 €', off:'-35%', deal:true, unit:'35,74 € / Stk', ph:'Troyer', colors:['#d9a7d6', BLK], more:'+2 Farben' }),
+        P('Laura Scott', 'Strickkleid »im festlichen Look für Weihnachten und Silvester« mit eleganten...', '40,99 €', { uvp:'49,99 €', off:'-18%', ab:true, unit:'40,99 € / Stk', ph:'Strickkleid', phc:'dark', colors:['#2c4a4a', BRN], more:'+3 Farben' }),
+        P('Laura Scott', 'Longpullover mit feinem Glanzeffekt und 3/4 Ärmeln', '33,99 €', { uvp:'39,99 €', off:'-15%', deal:true, unit:'33,99 € / Stk', ph:'Longpullover', phc:'wine', colors:[RED] }),
+        P('Laura Scott', 'Longblazer mit Schalkragen, mit 3/4-Ärmeln, figurbetonte Passform', '51,99 €', { uvp:'79,99 €', off:'-35%', deal:true, unit:'51,99 € / Stk', ph:'Longblazer', phc:'cool', colors:[GRY, '#e0458f'], more:'+6 Farben' }),
+        P('Laura Scott', 'Strickkleid mit Rollkragen und Zierknöpfen', '35,75 €', { uvp:'64,99 €', off:'-44%', deal:true, unit:'35,75 € / Stk', ph:'Strickkleid', phc:'cool', colors:[GRY, PUR] }),
+        P('Laura Scott', 'Strickkleid Länge kniebedeckt mit seitlichen Knöpfen', '36,99 €', { uvp:'49,99 €', off:'-26%', ab:true, deal:true, unit:'36,99 € / Stk', ph:'Strickkleid', phc:'wine', colors:['#4a1f2a', BLK] }),
+        P('Laura Scott', 'Strickpullover mit Kapuze und glitzernden Bändern', '27,49 €', { uvp:'49,99 €', off:'-45%', deal:true, unit:'27,49 € / Stk', ph:'Strickpullover', phc:'cool', colors:[GRY, RED], more:'+1 Farbe' }),
+        P('Laura Scott', 'Longpullover Feinstrick mit U-Boot Ausschnitt und seitlichem Schlitz', '22,74 €', { uvp:'34,99 €', off:'-35%', deal:true, unit:'22,74 € / Stk', ph:'Longpullover', phc:'green', colors:[GRN, BRN], more:'+7 Farben' }),
+        P('Laura Scott', 'Strickkleid aus Grobstrick mit Rollkragen', '42,99 €', { unit:'42,99 € / Stk', ph:'Strickkleid', phc:'green', colors:[GRN] }),
+        P('Laura Scott', 'Steppmantel mit modischem Steppmuster', '63,99 €', { uvp:'79,99 €', off:'-20%', deal:true, unit:'63,99 € / Stk', ph:'Steppmantel', phc:'dark', colors:[BLK, GRN], more:'+2 Farben' }),
+        P('Laura Scott', 'Rundhalspullover mit Spitzenärmeln und dezentem Zopfstrickmuster', '41,99 €', { uvp:'49,99 €', off:'-16%', ab:true, unit:'41,99 € / Stk', ph:'Rundhalspullover', colors:['#d9a7d6', BLK] }),
+        P('Laura Scott', 'Strickpullover Übergangspullover aus Grobstrick, mit Zierknöpfen', '25,99 €', { uvp:'39,99 €', off:'-35%', deal:true, unit:'25,99 € / Stk', ph:'Strickpullover', phc:'green', colors:['#3f5a50', '#c98a7a'], more:'+3 Farben' })
     ]},
     weihnachtssale: { title:'Weihnachtssale', count:'3.784', filter:'4 € - 1005 €', items:[
         P('LASCANA', 'Paillettenshirt mit halblangen, weiten Ärmeln, festlich', '59,99 €', { uvp:'63,99 €', off:'-6%', ph:'Paillettenshirt', phc:'cool', colors:[NAVY] }),
@@ -1453,7 +1551,7 @@ SCREENS.pdp = () => {
         <button class="btn-outline" onclick="ph('Alle Bewertungen')">Alle (3) Bewertungen anzeigen</button>
     </div>
     <div class="box" style="padding-left:0;padding-right:0"><h3 style="padding:0 12px">Ähnliche Artikel</h3>${strip(similar)}</div>
-    <div class="feedback" onclick="ph('Feedback zur Produktdetailseite')" style="margin:10px"><span class="bubble">💬</span><span><b>Wie gefällt dir die Produktdetailseite?</b><small>Hilf uns, besser zu werden!</small></span></div>
+    <div class="feedback" onclick="openFeedback('unserer Produktdetailseite')" style="margin:10px"><span class="bubble">💬</span><span><b>Wie gefällt dir die Produktdetailseite?</b><small>Hilf uns, besser zu werden!</small></span></div>
     <div class="buybar">
         <div class="row1"><div class="ph dark"></div><span><span style="color:#555">UVP 29,99 € <span class="off">-10%</span></span><br><b style="color:var(--red);font-size:15px">26,99 €</b><br>26,99 € / Stk · inkl. gesetzl. Steuer</span></div>
         <div class="row2"><button class="btn-yellow" onclick="ph(pdpSize ? 'Warenkorb: Strickpullover Größe ' + pdpSize : 'Bitte zuerst eine Größe wählen')">In den Warenkorb 🛍</button><button class="hbtn" onclick="this.textContent=this.textContent==='♡'?'♥':'♡'">♡</button></div>
@@ -1508,7 +1606,7 @@ const TAB_RECS = [
     P('Philips', 'Kaffeevollautomat »EP5443/70 5400 Series«', '439,00 €', { uvp:'799,99 €', pct:'-45%', unit:'439,00 € / Stk', ph:'Kaffeevollautomat' }),
     P('Polarino', 'Steppmantel mit Kapuze und moderner Steppung', '64,99 €', { uvp:'99,99 €', pct:'-35%', unit:'64,99 € / Stk', ph:'Steppmantel', phc:'cool' })
 ];
-const feedbackBox = what => `<div class="feedback" onclick="ph('Feedback: ${what}')" style="margin:16px 10px"><span class="bubble">💬</span><span><b>Wie gefällt dir ${what}?</b><small>Hilf uns, besser zu werden!</small></span></div>`;
+const feedbackBox = (what, dat) => `<div class="feedback" onclick="openFeedback('${dat || what}')" style="margin:16px 10px"><span class="bubble">💬</span><span><b>Wie gefällt dir ${what}?</b><small>Hilf uns, besser zu werden!</small></span></div>`;
 SCREENS.sortiment = () => {
     const ico = (t, c) => `<div class="ico-tile" style="${c}">${t}</div>`;
     const cats = [
@@ -1536,7 +1634,7 @@ SCREENS.merkzettel = () => tabHead('Merkzettel') + `
         <div style="padding:0 14px 16px"><button class="btn-outline" onclick="ph('Ähnliche Produkte')">Ähnliche Produkte</button></div>
     </div>
     <div class="white-box"><h3>Das könnte dir gefallen</h3>${strip(TAB_RECS)}</div>
-    ${feedbackBox('der Merkzettel')}`;
+    ${feedbackBox('der Merkzettel', 'dem Merkzettel')}`;
 SCREENS.warenkorb = () => `<div class="scr-head"><span class="spacer"></span><h2></h2>${ICON_SEARCH}</div>
     <div style="background:#fff;padding:4px 0 16px;text-align:center">
         <div class="steps"><i class="on"></i><i></i><i></i><i></i><i></i></div>
@@ -1557,8 +1655,9 @@ SCREENS.warenkorb = () => `<div class="scr-head"><span class="spacer"></span><h2
     ${strip(TAB_RECS)}
     <div style="height:24px"></div>`;
 SCREENS.konto = () => {
-    const row = (ico, t, dot) => `<button class="srow" onclick="ph('${t.replace(/'/g, '')}')"><span>${ico}</span><span class="lbl">${t}</span>${dot ? '<span class="dot"></span>' : ''}<span class="arr">›</span></button>`;
-    const tile = (ico, t, sub) => `<button class="acct-tile" onclick="ph('${t}')">${ico}<span><b>${t}</b><small>${sub}</small></span><span class="arr">›</span></button>`;
+    const KONTO_GO = { 'Mein PAYBACK':"go('mypb')", 'Beratung und Hilfe':"go('hilfe')", 'Zum Newsletter anmelden':"go('newsletter')", 'Wir sind PAYBACK Partner!':"go('pbpartner')" };
+    const row = (ico, t, dot) => `<button class="srow" onclick="${KONTO_GO[t] || `ph('${t.replace(/'/g, '')}')`}"><span>${ico}</span><span class="lbl">${t}</span>${dot ? '<span class="dot"></span>' : ''}<span class="arr">›</span></button>`;
+    const tile = (ico, t, sub) => `<button class="acct-tile" onclick="${KONTO_GO[t] || `ph('${t}')`}">${ico}<span><b>${t}</b><small>${sub}</small></span><span class="arr">›</span></button>`;
     const links = ['Impressum', 'Datenschutz', 'AGBs', 'Barrierefreiheit', 'App-Infos', 'Kontolöschung beantragen'];
     return tabHead('Mein Konto') + `
     <div class="acct-hello">
@@ -1577,6 +1676,316 @@ SCREENS.konto = () => {
     <div class="acct-links">${links.map(l => `<button onclick="ph('${l}')">${l}</button>`).join('')}<button onclick="ph('Vertrag widerrufen')" style="font-weight:600">Vertrag widerrufen</button></div>
     <div style="text-align:center;padding:10px 0 30px"><button class="btn-outline" style="width:auto;display:inline-block;padding:10px 22px" onclick="ph('Abmelden')">Abmelden</button></div>`;
 };
+
+/* 11.7 – ERSTE KLICK-EBENE (22.12.2026): Inhalte nach App-Screenshots IMG_3076–3120.
+   Regel: Erster Klick ab „Startseite“ oder „Für Sabine“ zeigt Inhalt, erst der nächste Klick den Hinweis.
+   Fehlende Bilder, Artikel und Preise sind als „Platzhalter“ gekennzeichnet und werden nachgeliefert. */
+const backHead = () => `<div class="scr-head"><button class="round" onclick="back()" aria-label="Zurück">‹</button><h2></h2><span class="spacer"></span><span class="spacer"></span></div>`;
+const titleHead = t => subHead(t, '<span class="spacer"></span><span class="spacer"></span>');
+const phImg = (label, cls = '', tone = '') => `<div class="ph-img ${cls}"><div class="ph ${tone}">${label}<span class="ph-note">Bild folgt (Platzhalter)</span></div></div>`;
+const PH_ITEM = b => P(b || 'Marke', 'Artikelname (Platzhalter)', '–,–– €', { ph:'Produktbild' });
+
+/* Platzhalter-Liste: go('plist', 'Titel|Marke') */
+SCREENS.plist = arg => {
+    const [t, b] = String(arg).split('|');
+    return subHead(t) + `
+    <div class="vouchers-mini">${miniVouchers()}</div>
+    <div class="count-line">Artikel für „${esc(t)}“ folgen (Platzhalter)</div>
+    <button class="filterbar" onclick="ph('Filtern & Sortieren')"><span>☰</span><u>Filtern &amp; Sortieren</u><small>keine Filter gesetzt</small></button>
+    <div class="pgrid">${[1,2,3,4,5,6].map(() => pcard(PH_ITEM(b))).join('')}</div>
+    <p class="count-line" style="padding:20px 0 30px">Artikel, Bilder und Preise werden nachgeliefert.</p>
+    <button class="filter-fab" onclick="ph('Filtern & Sortieren')">☰ Filtern &amp; Sortieren</button>`;
+};
+
+/* Produktseite ohne Größenwahl (Aufbau wie App-Screenshot MacBook, IMG_3082–3089), gefüllt mit den Daten der angeklickten Karte */
+const FASHION = /jacke|shirt|sneaker|pyjama|pullover|mantel|kleid|jeans|schuh|boots|stiefel/i;
+SCREENS.gpdp = i => {
+    const p = REG[i];
+    const num = parseFloat(String(p.price).replace(/[^\d,]/g, '').replace(',', '.'));
+    const pts = isNaN(num) ? null : Math.floor(num / 2);   // PAYBACK: 1 °Punkt pro 2 € Umsatz
+    const title = `${p.b} ${p.n}`.trim();
+    const media = p.img ? `<img src="${IMG + p.img}" alt="" style="width:100%;height:100%;object-fit:contain">` : `<div class="ph ${p.phc || ''}">${esc(p.ph || 'Produktbild')}<span class="ph-note">Bild folgt (Platzhalter)</span></div>`;
+    const recent = [P('', 'Lederjacke', '99,99 €', { img:'Jacke.jpg' }), P('', 'Bettwäsche', '34,99 €', { img:'Bettwäsche.jpg' })];
+    return subHead(title, ICON_SEARCH + `<button class="icon-btn" onclick="ph('Teilen')" aria-label="Teilen" style="font-size:18px">⇪</button>`) + `
+    <div class="pdp-img">${media}</div>
+    <div class="thumbs">${[1,2,3,4,5].map(n => `<div class="${n === 1 ? 'on' : ''}"><div class="ph cool"></div></div>`).join('')}</div>
+    <div class="box" style="margin-top:0">
+        <div style="font-size:16px;font-weight:600;line-height:1.3">${esc(title)}</div>
+        <div style="margin:6px 0"><span class="stars">☆☆☆☆☆</span> <small>(Bewertungen folgen)</small></div>
+        ${p.uvp ? `<div class="uvp" style="font-size:11px;color:#555">UVP ${p.uvp} ${p.pct || p.off ? `<span class="off">${p.pct || p.off}</span>` : ''}</div>` : ''}
+        <div style="color:${p.uvp ? 'var(--red)' : '#151515'};font-size:20px;font-weight:600">${p.ab ? 'ab ' : ''}${p.price}</div>
+        <small style="font-size:10px;color:#666">inkl. gesetzl. Steuer, zzgl. <u>Service- &amp; Versandkosten</u></small>
+        ${pts !== null ? `<div style="margin-top:10px;font-size:12px">🅿 ${pts.toLocaleString('de-DE')} PAYBACK Punkte</div>` : ''}
+        <div class="tipp-box"><span class="t">TIPP</span><span>Ratenbeispiel folgt (Platzhalter)<br><u style="font-size:11px" onclick="ph('Wunschrate berechnen')">Wunschrate berechnen</u><br><small style="color:#666;font-size:10px">Achtung! Finanzieren kostet Geld und erfordert Bonität.</small></span></div>
+    </div>
+    <div class="box"><h3>Farbe</h3><div style="font-size:12px">Farbangabe folgt (Platzhalter)</div></div>
+    ${FASHION.test(p.n) ? `<div class="box"><h3>Größe</h3><div style="font-size:12px">Größenauswahl folgt (Platzhalter)</div></div>` : ''}
+    <div class="box"><h3>Lieferinformationen</h3><div style="font-size:12px">Lieferzeit folgt (Platzhalter)</div></div>
+    <div class="sec-label" style="padding-top:12px">Produktdetails &amp; Serviceinfos</div>
+    <div class="box">
+        <h3>Artikelbeschreibung</h3>
+        <div class="desc">Art. Nr. folgt (Platzhalter)<br>Beschreibung und Produkteigenschaften folgen (Platzhalter).</div>
+        <button class="linkbtn" style="display:block;margin:12px auto 0" onclick="ph('Mehr Produkteigenschaften')">Mehr Produkteigenschaften ⌄</button>
+    </div>
+    <div class="box"><h3>Rechtliche Hinweise</h3><div class="desc">⟳ Gesetzliche Gewährleistung<br>↩ Rückgabegarantie mit kostenlosem Rückversand</div></div>
+    <div class="sec-label" style="padding-top:12px">Empfehlungen für dich</div>
+    <div class="box" style="padding-left:0;padding-right:0"><h3 style="padding:0 12px">Andere Kunden interessiert auch</h3>${strip([PH_ITEM(), PH_ITEM(), PH_ITEM()])}</div>
+    <div class="sec-label" style="padding-top:12px">Kundenbewertungen</div>
+    <div class="box">
+        <h3>Bewertungsübersicht</h3>
+        <p style="text-align:center;font-size:12px;margin:10px 0 8px">Möchtest du das Produkt bewerten?</p>
+        <button class="btn-outline" onclick="ph('Neue Bewertung schreiben')">Neue Bewertung schreiben ✎</button>
+    </div>
+    <div class="box" style="padding-left:0;padding-right:0"><h3 style="padding:0 12px">Ähnliche Artikel</h3>${strip([PH_ITEM(), PH_ITEM(), PH_ITEM()])}</div>
+    <div class="box" style="padding-left:0;padding-right:0"><h3 style="padding:0 12px">Deine zuletzt gesehenen Artikel</h3>${strip(recent)}</div>
+    <div class="feedback" onclick="openFeedback('unserer Produktdetailseite')" style="margin:10px"><span class="bubble">💬</span><span><b>Wie gefällt dir die Produktdetailseite?</b><small>Hilf uns, besser zu werden!</small></span></div>
+    <div class="buybar">
+        <div class="row1">${p.img ? `<img src="${IMG + p.img}" alt="" style="object-fit:contain">` : '<div class="ph"></div>'}<span><b style="font-size:15px;color:${p.uvp ? 'var(--red)' : '#151515'}">${p.ab ? 'ab ' : ''}${p.price}</b><br>inkl. gesetzl. Steuer, zzgl. Service- &amp; Versandkosten</span></div>
+        <div class="row2"><button class="btn-yellow" onclick="ph('In den Warenkorb: ${esc(title).replace(/'/g, '')}')">In den Warenkorb 🛍</button><button class="hbtn" onclick="this.textContent=this.textContent==='♡'?'♥':'♡'">♡</button></div>
+    </div>`;
+};
+
+/* Service-Fuß (Service-Hilfe-Baum + Shopping Tipps), wie unten auf Newsletter, Ratenzahlung, Beratung und Hilfe, PAYBACK Partner */
+const SVC = [
+    ['Service-Hilfe'], ['Service-Hilfe / FAQ', 1], ['Anmeldedaten umstellen'], ['Betrug erkennen'], ['Kontakt'],
+    ['Bestellen & Beraten', 1], ['Bezahlen & Finanzieren', ['Zahlungsarten', 'Ratenzahlung', 'Zahlpause', 'Click to Pay', 'Einkaufsschutzbrief']],
+    ['Lieferung & Montage', 1], ['Mitnahme & Verwertung', 1], ['Rücksendung'], ['Garantie & Reparatur', 1],
+    ['Shopping Vorteile', ['Versandkostenflatrate', 'PAYBACK', 'Hanseatic Bank', 'hepster', 'Readly', 'Urlaubsdeal', 'Angebote & Deals']],
+    ['Newsletter', ['Anmelden', 'Abmelden']], ['Verantwortung', 1], ['Über-uns', 1]
+];
+const SVC_LINK = { 'Service-Hilfe':"go('hilfe')", 'Ratenzahlung':"go('raten')", 'PAYBACK':"go('pbpartner')", 'Anmelden':"go('newsletter')" };
+const svcGo = t => SVC_LINK[t] || `ph('${t.replace(/'/g, '')}')`;
+function svcFooter(open, cur) {
+    const items = SVC.map(([t, kids]) => {
+        if (Array.isArray(kids)) return `<div class="it ${open === t ? 'open cur' : ''}"><button onclick="this.parentElement.classList.toggle('open')"><span class="pm">${open === t ? '–' : '+'}</span>${esc(t)}</button>
+            <div class="sub">${kids.map(k => `<button class="${cur === k ? 'cur' : ''}" onclick="${svcGo(k)}">${esc(k)}</button>`).join('')}</div></div>`;
+        return `<div class="it ${cur === t ? 'cur' : ''}"><button onclick="${svcGo(t)}"><span class="pm">${kids ? '+' : ''}</span>${esc(t)}</button></div>`;
+    }).join('');
+    const tipps = ['iPhone', 'GALLERY M', 'Fernseher', 'Boxspringbetten', 'Sofas', 'MacBook', 'Smart TVs', 'Wohnlandschaften'];
+    return `<div class="svc">${items}</div>
+    <div class="tipps"><h3>Shopping Tipps</h3><div class="cols">${tipps.map(t => `<button onclick="ph('Shopping Tipp: ${t}')">${t}</button>`).join('')}</div>
+    <button style="text-decoration:none;margin-top:22px;font-size:12px" onclick="ph('Weitere Shopping Tipps')">… mehr anzeigen</button></div>`;
+}
+const faqBox = (yellow) => `<div class="faq-box">Du hast noch Fragen? Dann schau mal in unsere FAQs.<br>Vielleicht findest du dort bereits die Antwort.<br>
+    <button class="${yellow ? 'btn-yellow' : 'btn-outline'}" onclick="ph('FAQs')">Zu den FAQs</button></div>`;
+const faq = (q, a) => `<div class="faq-q"><button onclick="this.parentElement.classList.toggle('open')"><span>${q}</span><i>+</i></button><div class="a">${a || 'Antwort ist im Prototyp nicht hinterlegt.'}</div></div>`;
+
+/* Newsletter (IMG_3091–3094) */
+const NL_TERMS = document.getElementById('tipNews') ? document.getElementById('tipNews').innerHTML : '';
+SCREENS.newsletter = () => backHead() + `
+    <div class="vouchers-mini">${miniVouchers()}</div>
+    <div class="nl-head">
+        <div class="env">✉️</div>
+        <h1>20% Rabatt* für deine Newsletter Anmeldung</h1>
+        <p>Dich erwarten: Tipps und Empfehlungen, jede Menge Trends und Inspiration sowie tolle Aktionen &amp; Rabatte!</p>
+    </div>
+    <div style="padding:18px 0 6px">
+    <div class="form-card">
+        <label style="margin-top:0">Anrede</label>
+        <div class="seg">${['weiblich', 'männlich', 'neutrale Ansprache'].map((a, k) => `<button class="${k === 0 ? 'on' : ''}" onclick="this.parentElement.querySelectorAll('button').forEach(b=>b.classList.remove('on'));this.classList.add('on')">${a}</button>`).join('')}</div>
+        <label>Vorname</label><input value="Sabine">
+        <label>Nachname</label><input value="Muster">
+        <label>E-Mail Adresse *</label><input value="sabine.muster@example.com">
+        <p style="font-size:11.5px;line-height:1.45;margin:22px 0 4px">Ich möchte in Zukunft mit dem kostenlosen Newsletter von Baur über alle Angebote und Aktionen informiert werden. Ich weiß, dass ich den Newsletter jederzeit wieder hier abbestellen kann.</p>
+    </div></div>
+    <div class="pg" style="background:none;padding-top:6px">
+        <p style="font-size:11px;color:#555;margin:0 0 16px">Pflichtfelder sind mit einem Stern markiert</p>
+        <button class="btn-yellow" style="width:100%" onclick="ph('Newsletter-Anmeldung absenden')">Anmelden</button>
+        <p class="pg-center" style="font-size:10.5px;margin-top:14px"><span class="lnk" onclick="openSheet('Rabattbedingungen', '<div class=&quot;pts-text&quot;>' + NL_TERMS + '</div>')">*Rabattbedingungen</span><br><br><span class="lnk" onclick="ph('Hinweis zum Datenschutz')">Hinweis zum Datenschutz</span></p>
+        ${faqBox(false)}
+        ${svcFooter('Newsletter')}
+    </div>`;
+
+/* Ratenzahlung (IMG_3095–3104) */
+const RATEN = {
+    cols: [3, 6, 10, 14, 20, 24, 36, 48],
+    rows: [
+        ['50', '51,34', '52,62', '54,50', '56,37', '59,10', '61,04', '66,74', '72,80'],
+        ['100', '102,67', '105,34', '109,00', '112,74', '118,20', '122,08', '133,48', '145,60'],
+        ['250', '256,63', '263,35', '272,50', '281,85', '295,50', '305,20', '333,70', '364,00'],
+        ['500', '513,35', '526,70', '545,00', '563,70', '591,00', '610,40', '667,40', '728,00'],
+        ['1000', '1.026,70', '1.053,40', '1.090,00', '1.127,40', '1.182,00', '1.220,80', '1.334,80', '1.456,00'],
+        ['1.500', '1.540,05', '1.580,10', '1.635,00', '1.691,10', '1.773,00', '1.831,20', '2.002,20', '2.184,00'],
+        ['2.500', '2.566,75', '2.633,50', '2.725,00', '2.818,50', '2.955,00', '3.052,00', '3.337,00', '3.640,00']
+    ],
+    extra: [
+        ['Monatlicher Zinsaufschlag', '0,89%', '0,89%', '0,90%', '0,91%', '0,91%', '0,92%', '0,93%', '0,95%'],
+        ['Effektiver Jahreszins ohne Zahlpause', '17,17%', '19,66%', '20,96%', '21,57%', '21,67%', '21,87%', '21,74%', '21,72%'],
+        ['Effektiver Jahreszins mit Zahlpause', '21,90%', '21,86%', '21,89%', '21,90%', '21,65%', '21,66%', '21,31%', '21,17%']
+    ]
+};
+const calcTable = rows => `<table class="calc">${rows.map(([a, b]) => `<tr><td>${a}</td><td>${b}</td></tr>`).join('')}</table>`;
+SCREENS.raten = () => backHead() + `
+    <div class="vouchers-mini">${miniVouchers()}</div>
+    <div class="pg pg-center" style="padding-bottom:12px">
+        <div class="ico-ring">%</div>
+        <h1 style="font-size:20px;margin-bottom:4px">Ratenzahlung</h1>
+        <p style="font-size:11.5px;margin:0">Achtung! Finanzieren kostet Geld und erfordert Bonität.</p>
+    </div>
+    <div class="ph-img ph-hero" style="margin:0;border-radius:0"><div class="ph" style="background:linear-gradient(120deg,#f0b48c,#f7d9c2)">Mach dein LEBEN FLEXIBEL<span class="ph-note" style="font-family:Montserrat,Arial,sans-serif">Bild folgt (Platzhalter)</span></div></div>
+    <div class="pg">
+        <p style="margin-top:0">Immer wenn größere Anschaffungen ins Haus stehen, sehnen wir uns alle nach etwas mehr <b>finanzieller Freiheit.</b> Der Ratenkauf bei BAUR ermöglicht dir genau das. Denn egal, ob die geplante Neueinrichtung deines Zuhauses oder der unerwartete Ausfall der Waschmaschine – bei uns kannst du <b>große Beträge in kleine Monatsraten* aufteilen</b> und behältst dir so genügend <b>Flexibilität</b> für die Überraschungen des Alltags.</p>
+        <div class="grey-box">
+            <h2 style="margin-top:0;font-size:22px">Deine Vorteile im Überblick</h2>
+            <p>Achtung! Finanzieren kostet Geld und erfordert Bonität.</p>
+            <ul><li>Einfache Finanzierung hoher Beträge</li><li>Flexibel zwischen 3 bis 48 Monatsraten wählen</li><li>Kein Kreditantrag bei der Bank nötig</li><li>Sofort nutzbar bei passender Bonität</li></ul>
+        </div>
+        <h2>Wie funktioniert die Ratenzahlung?</h2>
+        ${phImg('Bild: Sofa mit Smartphone (Ratenrechner)')}
+        <h3>Lieblingsartikel wählen</h3>
+        <p>Schon bei der Suche deines Wunschartikels siehst du auf der jeweiligen <b>Produktseite ein Rechenbeispiel</b> zur Finanzierung.</p>
+        <p>Möchtest du mehrere Artikel auf Raten kaufen, leg einfach alles wie gewohnt in den Warenkorb und geh zur Kasse.</p>
+        ${phImg('Bild: Smartphone mit Warenkorb und Monatsraten', 'tall')}
+        <h3>Wunschrate* finden</h3>
+        <p>Im Bestellschritt 4 kannst du die <b>Ratenzahlung als Zahlungsart</b> auswählen. Hier hilft dir auch unser Ratenrechner, ein Angebot für deinen gesamten Einkauf zu erstellen.</p>
+        <p>Wähle zwischen <b>3, 6, 10, 14, 20, 24, 36 oder 48 Monatsraten</b> aus und triff deine persönliche Ratenzahlungsvereinbarung – je nachdem, wie viel finanzielle Flexibilität du haben möchtest.</p>
+        <p style="margin-top:18px"><u onclick="ph('Ratenrechner')">Zum Ratenrechner</u></p>
+        <h2>Welche Vorteile bietet ein Kauf auf Raten*?</h2>
+        <p>Die BAUR-Ratenzahlung ist das Richtige für alle, die auch bei größeren Anschaffungen einen <b>Sicherheits-Puffer</b> behalten möchten. Besonders, wenn unerwartete Ausgaben auf dich zukommen – z. B., weil ein Gerät ersetzt werden muss und die <b>Zeit zum Sparen fehlt</b> – erleichtert dir das <b>Shoppen mit Ratenzahlung*</b> das Leben. Achtung! Finanzieren kostet Geld und erfordert Bonität. Solange deine Bonität ausreicht, gewähren wir dir deinen Ratenkredit sofort und verzichten auf langwierige Formalitäten, wie du es von der Bank kennst. So machen wir dir das Erfüllen deiner Wünsche so einfach wie möglich.</p>
+        <h2>Rechenbeispiele</h2>
+        <h3>100€ zu 3 Monatsraten ohne Zahlpause:</h3>
+        ${calcTable([['Dein Kaufpreis:', '100€'], ['Dein Zahlungswunsch:', '3 Monatsraten'], ['Der monatliche Aufpreis:', '0,89%'], ['Der Aufpreis beträgt:', '100€ x 0,89 x 3 : 100<br>= 2,67€'], ['Der Ratenkaufpreis beträgt:', '100€ + 2,67€<br>= 102,67€'], ['Erste Rate:', '34,23€'], ['2 Folgeraten je:', '34,22€'], ['Effektiver Jahreszins ohne Zahlpause:', '17,17%']])}
+        <h3>1000€ zu 36 Monatsraten mit Zahlpause:</h3>
+        ${calcTable([['Dein Kaufpreis:', '1000€'], ['Dein Zahlungswunsch:', '36 Monatsraten'], ['Der monatliche Aufpreis:', '0,93%'], ['Der Aufpreis beträgt:', '1000€ x 0,93 x 36 : 100<br>+ 59,20€ = 394,00€'], ['Der Ratenkaufpreis beträgt:', '1000€ + 334,80€ + 59,20€<br>= 1394,00€'], ['Erste Rate:', '38,80€'], ['2 Folgeraten je:', '38,72€'], ['Effektiver Jahreszins mit Zahlpause:', '21,31%']])}
+        <h2>Weitere Rechenbeispiele</h2>
+        <div class="rtab-wrap"><table class="rtab">
+            <tr><th colspan="9">Ratenzahlungspreis in €:</th></tr>
+            <tr class="hd"><td>Verkaufspreis in €</td>${RATEN.cols.map(c => `<td>${c} Monats-Raten</td>`).join('')}</tr>
+            ${RATEN.rows.concat(RATEN.extra).map(r => `<tr>${r.map(c => `<td>${c}</td>`).join('')}</tr>`).join('')}
+        </table></div>
+        <div class="grey-box" style="margin-top:18px"><p>Der Aufschlag auf den Verkaufspreis beträgt bei Rechnungskauf und Zahlpause: 5,92%.<br>Bei Zahlung mit Zahlpause in einem Betrag beträgt der effektive Jahreszins: 18,83%</p><p style="margin-top:10px">Achtung! Finanzieren kostet Geld und erfordert Bonität.</p></div>
+        <h2>Häufig gestellte Fragen zur Ratenzahlung*</h2>
+        <h3>Wie bezahle ich in Raten?</h3>
+        <p>Im Bestellprozess kannst du die Ratenzahlung* (Ratenkredit) für deine Bestellung auswählen. Bitte beachte: Wir behalten uns vor, dir nur bestimmte Zahlungsarten anzubieten. Bei der Ratenzahlung setzen wir Bonität voraus.</p>
+        <h3>Wann muss ich die erste Rate zahlen?</h3>
+        <p>Deine nächsten Zahlungstermine findest du in deinen Rechnungen oder unter <b><u onclick="ph('Meine Buchungen')">„Meine Buchungen“</u></b> im „Mein Konto“-Bereich. Hast du dich unter <b><u onclick="ph('Meine persönlichen Daten')">„Meine persönlichen Daten“</u></b> im „Mein Konto“-Bereich zu den Servicemails angemeldet, informieren wir dich auch per E-Mail über bevorstehende Zahlungstermine.</p>
+        <h3>Kann ich meine Ratenzahlung vorzeitig beenden?</h3>
+        <p>Ja, wenn du die Ratenzahlung* einer oder mehrerer Rechnungen vorzeitig beenden möchtest, schreiben wir dir die nicht genutzten Zinsen gut. Bitte kontaktiere uns dazu <b><u onclick="ph('Kontakt')">hier</u></b> oder telefonisch unter 09571 / 50 30.</p>
+        <h3>Warum kann ich bei meiner Bestellung keine Ratenzahlung oder Rechnung auswählen?</h3>
+        <p>Wir als Versandhaus behalten uns vor, dir nur bestimmte Zahlungsarten anzubieten. Bei Rechnungskauf und Ratenzahlung* setzen wir Bonität voraus.</p>
+        <h3>Kann ich als Neukunde auf Raten bestellen?</h3>
+        <p>Egal ob Kunde oder Neukunde: Du kannst dich bei uns für eine Finanzierung entscheiden und auf Raten* kaufen</p>
+        <h3>Wie ist die Definition von Ratenzahlung?</h3>
+        <p>Ratenzahlung (Ratenkredit) ist eine Zahlung in Teilbeträgen (Raten) über einen festgelegten Zeitraum</p>
+        <h3>Wo kann ich auf Raten bestellen?</h3>
+        <p>Im Bestellprozess kannst du die Ratenzahlung* (Ratenkredit) für deine Bestellung auswählen. Bitte beachte: Wir behalten uns vor, dir nur bestimmte Zahlungsarten anzubieten. Bei der Ratenzahlung setzen wir Bonität voraus.</p>
+        <h3>Gibt es Zinsen bei Ratenzahlung?</h3>
+        <p>Bei der Ratenzahlung* gibt es Zinsen. Die genauen Werte können dem Rechenbeispiel beziehungsweise dem Ratenrechner entnommen werden.</p>
+        <h3>Wie viele Ratenzahlungen darf man haben?</h3>
+        <p>Solange deine Bonität ausreichend ist, kannst du auch mehrere Ratenzahlungen parallel haben. Bei uns kannst du den Gesamtwert deiner Bestellung in 3, 6, 10, 14, 20, 24, 36 oder 48 Monatsraten* aufteilen.</p>
+        <p style="margin-top:22px"><button class="btn-outline" onclick="ph('Weitere Fragen zum Bezahlen')">Weitere Fragen zum Bezahlen</button></p>
+        <p style="font-size:11px;margin-top:22px">*Achtung! Finanzieren kostet Geld und erfordert Bonität.</p>
+        <button class="btn-outline" onclick="ph('Infos zur Ratenzahlung runterladen')">Infos zur Ratenzahlung runterladen</button>
+        ${svcFooter('Bezahlen & Finanzieren', 'Ratenzahlung')}
+    </div>`;
+
+/* Beratung und Hilfe (IMG_3105–3109) */
+SCREENS.hilfe = () => titleHead('Beratung und Hilfe') + `
+    <div class="vouchers-mini">${miniVouchers()}</div>
+    <div class="ph-img ph-hero" style="margin:0;border-radius:0"><div class="ph">Ein rundum GUTES GEFÜHL<span class="ph-note" style="font-family:Montserrat,Arial,sans-serif">Bild folgt (Platzhalter)</span></div></div>
+    <div class="pg">
+        <h2 class="pg-center" style="margin-top:6px">Häufige Fragen einfach beantwortet:</h2>
+        <div style="margin-top:22px">
+        ${faq('Wie kann ich meine Bestellung ändern (Zahlweise, Lieferanschrift, Termin) oder stornieren?')}
+        ${faq('Wie hoch sind die Versandkosten?')}
+        ${faq('Wie lautet die Bankverbindung von BAUR?')}
+        ${faq('Wie muss ich bei einer Rücksendung vorgehen?')}
+        ${faq('Was ist „Mein Konto“ und was finde ich dort?')}
+        </div>
+        <p class="pg-center" style="margin-top:22px"><button class="btn-outline" onclick="ph('Mehr Fragen und Antworten')">Mehr Fragen und Antworten</button></p>
+        <h2 class="pg-center" style="margin-top:34px">Entdecke unser großes Service-Angebot!</h2>
+        ${['Kontakt', 'Bestellen & Beraten', 'Bezahlen', 'Lieferung & Montage', 'Mitnahme & Verwertung', 'Rücksendung', 'Garantie & Reparatur', 'Shopping Vorteile', 'Newsletter', 'Verantwortung', 'Über uns']
+            .map(t => `<div class="topic"><b>${esc(t)}</b><u onclick="${t === 'Newsletter' ? "go('newsletter')" : t === 'Shopping Vorteile' ? "go('pbpartner')" : `ph('${t}')`}">Zum Thema</u></div>`).join('')}
+        ${svcFooter('', 'Service-Hilfe')}
+    </div>`;
+
+/* Mein PAYBACK (Startseite „Du vermisst deine PAYBACK Coupons?“, Für Sabine „Deine PAYBACK °Punkte“, Mein Konto „Mein PAYBACK“).
+   Neutrale Standardseite statt der Fehlermeldung aus der App (IMG_3090); Punktestand = Fantasiewert wie auf „Für Sabine“. */
+SCREENS.mypb = () => {
+    const v = vById('p4');
+    return titleHead('Mein PAYBACK') + `
+    <div class="pg" style="background:none">
+        <h1 style="font-size:19px;font-weight:500">Mein PAYBACK</h1>
+        <div class="pts-card" style="margin:0;cursor:default">
+            <div class="pts-top"><span class="pb-logo">PAYBACK</span><span class="pts-linked">✓ Mit deinem BAUR Konto verknüpft</span></div>
+            <div class="pts-balance"><strong>1.248</strong> °Punkte</div>
+            <div class="pts-worth">entspricht 12,48 € · 1 °Punkt = 1 Cent</div>
+        </div>
+        <h2 style="font-size:16px">Meine PAYBACK Coupons</h2>
+        <div class="coupon">${discHtml(v)}<div class="ctext"><b>${esc(v.title)}</b><small>${v.valid}</small></div><button class="pb-btn" onclick="drawPointsSheet()">${isOn(v) ? 'Aktiviert ✓' : 'Ansehen'}</button></div>
+        <div class="coupon"><span class="voucher-disc points">?</span><div class="ctext"><b>PAYBACK Coupon (Platzhalter)</b><small>Inhalt und Gültigkeit folgen</small></div><button class="pb-btn" onclick="ph('PAYBACK Coupon')">Ansehen</button></div>
+        <div class="coupon"><span class="voucher-disc points">?</span><div class="ctext"><b>PAYBACK Coupon (Platzhalter)</b><small>Inhalt und Gültigkeit folgen</small></div><button class="pb-btn" onclick="ph('PAYBACK Coupon')">Ansehen</button></div>
+        <p style="font-size:11px;color:#555">Bitte beachte, dass ausgewählte PAYBACK Coupons und BAUR-Rabattaktionen nicht kombinierbar sind und du dich im letzten Bestellschritt für einen der beiden Vorteile entscheiden musst.</p>
+        <div class="menu" style="margin:18px 0 0"><button class="srow" onclick="go('pbpartner')"><span class="pb-mini">PB</span><span class="lbl">Wir sind PAYBACK Partner!</span><span class="arr">›</span></button></div>
+    </div>`;
+};
+
+/* Wir sind PAYBACK Partner! (IMG_3111–3120) */
+SCREENS.pbpartner = () => titleHead('Wir sind PAYBACK Partner!') + `
+    <div class="vouchers-mini">${miniVouchers()}</div>
+    <div class="pg">
+        ${phImg('Bild: PAYBACK-Figuren mit BAUR-Paket', 'tall', 'cool')}
+        <h2 class="pb-blue pg-center">Wir sind offizieller PAYBACK Partner!</h2>
+        <p>Mit <b>PAYBACK</b>, Deutschlands größtem <b>Bonusprogramm</b>, kannst du auf baur.de mit jedem einzelnen Einkauf <b>wertvolle °Punkte</b> sammeln. Pro 2 € Umsatz erhältst du 1 PAYBACK °Punkt. Und das Beste: Während sich beim Shoppen das °Punktekonto füllt, erhältst du zusätzliche <b>eCoupons</b> für noch mehr <b>Extra°Punkte!</b></p>
+        <h2 class="pb-blue">Du vermisst deine PAYBACK Coupons?</h2>
+        <div class="payback" style="margin:0 -15px" onclick="go('mypb')">
+            <div class="pb-copy"><strong>Jetzt °Punkteboost sichern!</strong><span>Checke, ob du in deinem BAUR Konto angemeldet und mit PAYBACK verknüpft bist. Und dann ab zum °Punkte sammeln!</span></div>
+            <div class="pb-actions"><button class="pb-btn" onclick="event.stopPropagation();go('mypb')">Zu deinen Coupons</button><span class="pb-logo">PAYBACK</span></div>
+        </div>
+        ${phImg('Bild: PAYBACK-Figur auf °Punkte-Berg', '', 'cool')}
+        <h2 class="pb-blue">Was ist PAYBACK?</h2>
+        <p>PAYBACK ist ein <b>Multi-Partner-Programm</b>, mit dem du ganz <b>einfach und bequem</b> beim Einkaufen <b>°Punkte sammeln und einlösen</b> kannst. Du sammelst noch keine PAYBACK °Punkte und möchtest <b>alle Vorteile von PAYBACK nutzen</b>?</p>
+        <button class="btn-yellow" onclick="ph('Bei PAYBACK anmelden')">Melde dich jetzt hier an</button>
+        <h2 class="pb-blue">So gehst du auf °Punktejagd:</h2>
+        <ol><li>In der PAYBACK App oder auf PAYBACK.de <b>BAUR eCoupons</b> suchen und aktivieren.</li><li>Auf <b>baur.de</b> oder in der <b>BAUR App</b> shoppen.</li><li>Im Bestellvorgang <b>PAYBACK Kundennummer</b> eingeben. Falls du schon einen <b>PAYBACK Coupon-Code</b> hast, kannst du ihn auch hier eingeben.</li><li>Über <b>°Punkte</b> freuen!</li></ol>
+        <button class="btn-yellow" onclick="ph('Jetzt ausprobieren!')">Jetzt ausprobieren!</button>
+        ${phImg('Bild: PAYBACK-Figur mit Smartphone (Eingabe PAYBACK Kundennummer)', 'tall', 'cool')}
+        <p>Bitte beachte, dass ausgewählte PAYBACK Coupons und BAUR-Rabattaktionen nicht kombinierbar sind und du dich im letzten Bestellschritt für einen der beiden Vorteile entscheiden musst.</p>
+        ${phImg('Bild: PAYBACK-Figuren mit PAYBACK- und BAUR-Logo', '', 'cool')}
+        <h2 class="pb-blue">Verbinden lohnt sich!</h2>
+        <p><b>Verknüpfe</b> dein <b>PAYBACK</b> mit deinem <b>BAUR Konto</b>. Das geht ganz einfach und bringt viele zusätzliche Vorteile. <b>Aktiviere</b> ab jetzt deine <b>BAUR PAYBACK Coupons</b> direkt im „Mein Konto“ Bereich und du kannst deinen <b>PAYBACK °Punktestand</b> einsehen und verwalten.</p>
+        <p><b>Kontoverknüpfung Schritt für Schritt:</b><br>1. Klicke hier auf <u onclick="go('mypb')">baur.de/mein-konto/payback</u></p>
+        <p>2. Verknüpfe dein BAUR Konto mit PAYBACK.<br>Du hast noch kein PAYBACK? Kein Problem!<br>Jetzt ganz einfach <u onclick="ph('Bei PAYBACK anmelden')">bei PAYBACK anmelden</u>.</p>
+        <p>3. Fertig! Ab jetzt ist das °Punktesammeln noch schneller und einfacher.</p>
+        <h2 class="pb-blue">BAUR Gutscheine im PAYBACK Prämienshop</h2>
+        <p>Bereits <b>ab 200 °Punkten</b> bietet PAYBACK dir viele Möglichkeiten, deine gesammelten <b>°Punkte einzulösen</b> - zum Beispiel kannst du sie ganz bequem im PAYBACK Prämienshop in einen <b>BAUR-Gutschein</b> umwandeln!</p>
+        <button class="btn-yellow" onclick="ph('PAYBACK Prämienshop')">Zum PAYBACK Prämienshop</button>
+        ${phImg('Bild: PAYBACK-Figur mit BAUR-Gutscheinen (100 €, 50 €, 25 €, 10 €)', 'tall', 'cool')}
+        ${phImg('Bild: PAYBACK-Figur mit °P-Ballon', 'tall', 'cool')}
+        <h2 class="pb-blue">PAYBACK °Punkte einlösen</h2>
+        <p>Löse deine PAYBACK °Punkte ein und belohne dich für das Sammeln:</p>
+        <ul><li>°Punkte für Prämien einlösen: Profitiere von zahlreichen Prämien und Gutscheinen im <b><u onclick="ph('Prämienshop')">Prämienshop</u></b></li><li>Punkte spenden: Unterstütze Hilfsprojekte und tue Gutes in der <b><u onclick="ph('PAYBACK Spendenwelt')">PAYBACK Spendenwelt</u></b></li><li>°Punkte in <b><u onclick="ph('Miles & More Meilen')">Miles &amp; More Meilen</u></b> umwandeln und deinem Meilenkonto gutschreiben lassen</li></ul>
+        <h2 class="pb-blue">PAYBACK Vorteile genießen</h2>
+        <ul><li>Bei über <b><u onclick="ph('700 Online Partner')">700 Online Partnern</u></b> °punkten</li><li>Vor Ort °punkten bei Aral, Edeka, Netto, dm-Drogeriemarkt und vielen mehr</li><li>Regelmäßig exklusive Sonderangebote und eCoupons</li><li>Einfach, schnell und bequem °Punkte sammeln</li><li>Attraktive Einlösemöglichkeiten</li></ul>
+        ${phImg('Bild: zwei PAYBACK-Figuren mit Herz', '', 'cool')}
+        <div class="pb-boxblue">
+            <h2 class="pb-blue" style="margin-top:0">Mit deinen Einkäufen °punkten – aber sicher!</h2>
+            <p>PAYBACK verfügt über einen <b>TÜV-zertifizierten Datenschutz</b> und geht mit deinen Daten, die durch die Teilnahme am PAYBACK Programm erhoben werden, verantwortungsvoll und nach den Vorgaben des <b>Bundesdatenschutzgesetzes (BDSG)</b> und der <b>EU-Datenschutzgrundverordnung (EU-DSGVO)</b> um.</p>
+            <p>Für noch mehr Informationen, besuche <b><u onclick="ph('PAYBACK Datenschutz')">PAYBACK Datenschutz</u></b>.</p>
+            <p><b>Kein Adresshandel</b> – PAYBACK handelt nicht mit Adressen. Das bedeutet, dass kein Handel oder Verkauf von Kundenadressen oder Kundendaten erfolgt. Alle personenbezogenen Daten verbleiben bei PAYBACK bzw. den kartenausgebenden Unternehmen, es sei denn du hast einer Weitergabe explizit zugestimmt.</p>
+            ${phImg('Bild: PAYBACK-Figuren mit Laptop und Schloss', '', 'cool')}
+        </div>
+        ${faqBox(true)}
+        <h3>Bedingungen:</h3>
+        <p>Deine gesammelten °Punkte werden dir nach erfolgtem Kauf auf deinem °Punktekonto gutgeschrieben. Dort siehst du auch deine Extra°Punkte aus aktivierten eCoupons. Bei allen eCoupons sind Bücher, Geschenkgutscheine, Versand- und Frachtkosten, Services (z. B. Langzeitgarantie, Aufbauservice), Raten- und Zahlpausen-Aufschläge von der Bepunktung ausgenommen. Retournierte Ware und stornierte Bestellungen werden nicht bepunktet.</p>
+        <p>eCoupons mit Extra°Punkten für Mode, Schuhe und Wohnen gelten einmalig für die Sortimente Mode, Schuhe, Möbel und Heimtextilien. Ausgenommen sind neben den oben genannten Ausschlüssen Schmuck, Uhren, Beauty- &amp; Drogerieartikel, Erotik, Lampen, Haushaltswaren, Elektroartikel, Multimedia, Baumarkt.</p>
+        <p>eCoupons mit Extra°Punkten für Möbel, Mode und Schuhe gelten einmalig für die Sortimente Möbel, Mode und Schuhe. Ausgenommen sind neben den oben genannten Ausschlüssen Heimtextilien &amp; Bademäntel, Schmuck, Uhren, Beauty- &amp; Drogerieartikel, Lampen &amp; Leuchten, Matratzen, Lattenroste, Wohnaccessoires, Gartendekoration, Haushaltswaren, Elektroartikel, Multimedia, Baumarkt, Artikel der Marke Leguano und mit Bestpreis oder TOP DEALS gekennzeichnete Artikel.</p>
+        <p>Bei eCoupons mit Extra°Punkten für Technik-, Freizeit- und Baumarktartikel sind neben den oben genannten Ausschlüssen Gartenmöbel, Sportbekleidung und Sportschuhe ausgeschlossen.</p>
+        <p style="margin-top:18px">Die genauen Details zum jeweiligen eCoupon findest du außerdem direkt am Coupon, bei aktivierter Kontenverknüpfung in deinem “Mein Konto”-Bereich oder im Couponcenter bei PAYBACK.</p>
+        ${svcFooter('Shopping Vorteile', 'PAYBACK')}
+    </div>`;
+
+/* Feedback-Fenster „Hilf uns, besser zu werden!“ (IMG_3110) */
+const FB_LABELS = ['Sehr unzufrieden', 'Unzufrieden', 'Weder noch', 'Zufrieden', 'Sehr zufrieden'];
+function openFeedback(what) {
+    openSheet('Hilf uns, besser zu werden!', `<div style="background:#fff;border-radius:10px;padding:18px 10px 16px;text-align:center">
+        <div style="font-size:44px;line-height:1">💬</div>
+        <div style="font-size:10px;color:#555;margin-top:10px">Hilf uns, besser zu werden!</div>
+        <div style="font-size:14px;font-weight:600;margin-top:2px">Wie zufrieden bist du mit ${esc(what)}?</div>
+        <div class="fb-stars">${FB_LABELS.map((l, k) => `<button onclick="document.querySelectorAll('.fb-stars button').forEach((b,j)=>b.classList.toggle('on', j<=${k}));document.getElementById('fbNext').disabled=false"><span>☆</span>${l}</button>`).join('')}</div>
+        <button class="btn-outline" id="fbNext" disabled style="max-width:200px;margin:0 auto" onclick="closeModal();ph('Feedback: nächster Schritt')">Weiter</button>
+        <div class="fb-dots"><b>●</b>●</div></div>`);
+}
 
 /* 11.6 – START */
 function initHome() {

@@ -16,3 +16,7 @@ Der Bereich „Startseite“ ist nach Screenshots der BAUR-App aufgebaut. „Fü
 - Entfernt: „Persönliche Empfehlungen für dich“ und der PAYBACK-Coupon-Block (gehören künftig zur For-You-Seite).
 - **Platzhalter:** Viele Produkt- und Bannerbilder sind neutrale Flächen („Bild: …“) oder vorhandene Bilder aus `Images_Prototyp/`. Kundendaten in „Mein Konto“, Merkzettel und Suchverlauf sind Fantasiewerte.
 - Ein aktivierter Gutschein wird nicht gespeichert: Neu laden setzt ihn zurück.
+
+## Erste Klick-Ebene (Stand 22.12.2026)
+
+Jede Fläche auf „Startseite“ und „Für Sabine“ zeigt nach dem ersten Klick Inhalt; erst der nächste Klick führt zum Hinweis „Im Prototyp nicht verfügbar“. Neu: Markenseite Laura Scott, Produktseite ohne Größenwahl (für alle Artikel der beiden Startseiten), Mein PAYBACK, Wir sind PAYBACK Partner!, Newsletter, Ratenzahlung, Beratung und Hilfe, Feedback-Fenster sowie Platzhalter-Listen. Alles, was mit „Platzhalter“ markiert ist, wird noch durch echte Bilder, Artikel und Preise ersetzt. Ausnahmen (weiter Hinweis): Impressum, Datenschutz, Vertrag widerrufen, AGB, Cookie-Einstellungen.
