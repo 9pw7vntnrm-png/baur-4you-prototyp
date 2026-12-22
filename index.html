@@ -522,15 +522,12 @@ img.cover { width:100%; height:100%; object-fit:cover; display:block; }
 .pts-hint { border-radius:10px; }
 .pts-card .pb-btn { border-radius:8px; }
 
-/* 24 – VERGLEICH LIEBLINGSMARKEN-FLÄCHE (?marken=a|b|c, ohne Parameter = gelb) */
-.mk-a .yellow-box { background:var(--beige); }
-.mk-b .yellow-box { background:transparent; padding-top:0; }
-.mk-b .yellow-box .hs-title { margin-left:0 !important; }
-.mk-b .brand-strip { padding-left:0; padding-right:0; }
-.mk-b .yellow-box .menu { margin:0; }
-.mk-b .brand-tile { border:1px solid var(--line); box-shadow:none; }
-.mk-b .brand-tile .bt-pic { border-bottom:3px solid var(--yellow); }
-.mk-c .yellow-box { background:#fff4cc; }
+/* 24 – LIEBLINGSMARKEN: beige Fläche, gelber Strich unter dem Markenbild (gewählt 22.12.2026) */
+.yellow-box.brand-box { background:var(--beige); }
+.brand-box .brand-tile .bt-pic { border-bottom:3px solid var(--yellow); }
+/* PAYBACK-Punkte-Karte: gelber Strich oben wieder da */
+.pts-card { position:relative; padding-top:17px; }
+.pts-card::before { content:""; position:absolute; left:0; right:0; top:0; height:3px; background:var(--yellow); }
 </style>
 </head>
 
@@ -809,9 +806,9 @@ img.cover { width:100%; height:100%; object-fit:cover; display:block; }
             </div>
         </section>
 
-        <!-- LIEBLINGSMARKEN (gelbe Fläche, Hochformat-Kacheln zum Wischen) -->
+        <!-- LIEBLINGSMARKEN (beige Fläche, Hochformat-Kacheln zum Wischen) -->
         <section class="hs">
-            <div class="yellow-box">
+            <div class="yellow-box brand-box">
                 <h2 class="hs-title">Neues von Deinen Lieblingsmarken</h2>
                 <div class="pstrip brand-strip" aria-label="Lieblingsmarken">
                 <button class="brand-tile" onclick="ph('Neuheiten von adidas')"><span class="bt-pic"><img class="cover" src="Images_Prototyp/Sneaker.jpg" alt=""></span><b style="font-weight:800">adidas</b><small>Neuheiten ansehen</small></button>
@@ -1587,8 +1584,6 @@ function initHome() {
 }
 
 /* 10 – INITIALISIERUNG */
-// Nur zum Vergleichen der Lieblingsmarken-Fläche: ?marken=a|b|c
-(function () { const v = (new URLSearchParams(location.search).get('marken') || '').toLowerCase(); if (['a','b','c'].includes(v)) document.body.classList.add('mk-' + v); })();
 initHome();
 render();
 </script>
